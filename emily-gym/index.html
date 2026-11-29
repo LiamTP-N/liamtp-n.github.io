@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Workout Programme</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#000000">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --band-pink:#f472b6;
+            --band-purple:#a78bfa;
+            --band-teal:#2dd4bf;
+            --band-orange:#fb923c;
+            --band-yellow:#fde047;
+        }
+        *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+        body{font-family:'DM Sans',system-ui,sans-serif;overscroll-behavior-y:contain;background:#050a0f;margin:0;color:#e2e8f0;}
+        .font-mono{font-family:'Space Mono',monospace;}
+        .glass{background:rgba(15,23,42,0.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.07);}
+        .hidden{display:none !important;}
+
+        /* ---- STREAK BADGE ---- */
+        .streak-badge{
+            background:linear-gradient(135deg,rgba(251,146,60,0.2),rgba(244,114,182,0.2));
+            border:1px solid rgba(251,146,60,0.4);
+            border-radius:999px;
+            display:inline-flex;align-items:center;gap:6px;
+            padding:5px 14px;font-size:13px;font-weight:700;color:#fde047;
+        }
+        .streak-badge .streak-num{font-family:'Space Mono',monospace;font-size:17px;color:#fb923c;}
+
+        /* ---- HOME BUTTONS ---- */
+        .day-btn{
+            width:100%;padding:18px 20px;border-radius:18px;
+            background:rgba(15,23,42,0.7);border:1px solid rgba(255,255,255,0.08);
+            cursor:pointer;transition:transform 0.15s ease,border-color 0.15s ease,background 0.15s ease;
+            text-align:left;display:flex;align-items:center;gap:14px;
+        }
+        .day-btn:active{transform:scale(0.97);}
+        .day-btn .day-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+        .day-btn .day-title{font-size:16px;font-weight:700;color:#fff;}
+        .day-btn .day-sub{font-size:12px;color:#64748b;margin-top:2px;}
+        .day-btn:active .day-title{color:var(--band-teal);}
+
+        /* ---- WORKOUT SCREEN ---- */
+        #gym-workout-screen{height:100vh;height:100dvh;padding:1.5dvh 0.75rem calc(2dvh + env(safe-area-inset-bottom));overflow:hidden;display:flex;flex-direction:column;gap:clamp(4px,0.8dvh,8px);}
+        .gym-header p{font-size:clamp(9px,1.3dvh,12px);}
+        .gym-header h1{font-size:clamp(1rem,2.5dvh,1.5rem);}
+
+        /* ---- NOTE BANNER ---- */
+        .gym-note{
+            background:rgba(234,179,8,0.1);border:1px solid rgba(234,179,8,0.3);
+            color:#fde047;padding:clamp(6px,1dvh,10px) clamp(8px,2vw,14px);
+            border-radius:clamp(8px,1.2dvh,14px);font-size:clamp(10px,1.4dvh,13px);
+            font-weight:600;text-align:center;line-height:1.3;flex-shrink:0;
+        }
+
+        /* ---- REST TIMER ---- */
+        .gym-rest{
+            padding:clamp(6px,1dvh,12px) clamp(8px,1.5vw,14px);
+            border-radius:clamp(10px,1.5dvh,18px);gap:clamp(10px,2vw,20px);
+            background:rgba(45,212,191,0.07);border:1px solid rgba(45,212,191,0.2);
+            position:relative;overflow:hidden;flex-shrink:0;
+        }
+        .gym-rest-drain{position:absolute;left:0;right:0;bottom:0;height:0;background:rgba(45,212,191,0.18);z-index:0;pointer-events:none;transition:height 1s linear;}
+        .gym-rest>div{position:relative;z-index:1;}
+        .gym-rest-left{min-width:clamp(60px,14vw,90px);}
+        .gym-rest-label{font-size:clamp(9px,1.2dvh,12px);line-height:1;margin-bottom:clamp(2px,0.4dvh,4px);}
+        .gym-rest-num{font-size:clamp(2rem,5.5dvh,3.2rem);line-height:1;}
+        .gym-rest-right{gap:clamp(4px,0.8dvh,8px);}
+        .gym-rest-picks{gap:clamp(3px,0.8vw,6px);}
+        .gym-rest-pick-btn{
+            padding:clamp(4px,0.8dvh,8px) 0;font-size:clamp(9px,1.2dvh,12px);
+            flex:1 1 0;min-width:0;background:rgba(15,23,42,0.5);
+            border:1px solid rgba(51,65,85,0.3);color:#94a3b8;
+            transition:border-color 0.3s,color 0.3s;border-radius:8px;cursor:pointer;
+        }
+        .gym-rest-pick-btn.active{
+            --fill:1;
+            background-image:linear-gradient(rgba(13,148,136,1),rgba(13,148,136,1));
+            background-repeat:no-repeat;background-position:bottom left;
+            background-size:100% calc(var(--fill)*100%);
+            border-color:color-mix(in srgb,#2dd4bf calc(var(--fill)*100%),rgba(51,65,85,0.3));
+            color:color-mix(in srgb,#fff calc(var(--fill)*100%),#94a3b8);
+            transition:background-size 0.9s linear,border-color 0.9s linear,color 0.9s linear;
+        }
+        .gym-rest-actions{gap:clamp(3px,0.8vw,6px);}
+        .gym-rest-go{
+            padding:clamp(6px,1.2dvh,12px) 0;font-size:clamp(10px,1.4dvh,14px);
+            border-radius:clamp(8px,1.2dvh,14px);transition:background 0.4s;
+            flex:1;cursor:pointer;border:1px solid;font-weight:700;
+        }
+
+        /* ---- EXERCISE LIST ---- */
+        .gym-list{
+            padding:clamp(4px,0.8dvh,10px);border-radius:clamp(10px,1.5dvh,20px);
+            gap:clamp(3px,0.5dvh,6px);flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto;
+        }
+
+        /* ---- EXERCISE CARD ---- */
+        .exercise-card{
+            animation:slideIn 0.3s ease forwards;opacity:0;
+            padding:clamp(5px,0.8dvh,10px) clamp(6px,1vw,10px);
+            gap:clamp(4px,0.8vw,10px);border-radius:clamp(6px,1dvh,12px);
+            cursor:pointer;flex-shrink:0;
+            background:rgba(15,23,42,0.6);border:1px solid rgba(255,255,255,0.07);
+            transition:opacity 0.2s ease;
+        }
+        .exercise-card.done{opacity:0.35;}
+        .exercise-card.done .gym-card-name{text-decoration:line-through;text-decoration-color:rgba(255,255,255,0.25);}
+        .exercise-card.core-card .gym-card-num{background:rgba(251,146,60,0.15) !important;border-color:rgba(251,146,60,0.3) !important;}
+        .exercise-card.core-card .gym-card-num span{color:#fb923c !important;}
+        .exercise-card.cardio-card .gym-card-num{background:rgba(167,139,250,0.15) !important;border-color:rgba(167,139,250,0.3) !important;}
+        .exercise-card.cardio-card .gym-card-num span{color:#a78bfa !important;}
+        .gym-card-num{width:clamp(24px,3.8dvh,38px);height:clamp(24px,3.8dvh,38px);border-radius:clamp(5px,0.8dvh,10px);font-size:clamp(9px,1.4dvh,13px);background:rgba(45,212,191,0.12);border:1px solid rgba(45,212,191,0.25);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+        .gym-card-num span{color:#2dd4bf;font-weight:900;}
+        .gym-card-name{font-size:clamp(12px,1.8dvh,17px);font-weight:700;color:#fff;}
+        .gym-card-muscle{font-size:clamp(8px,1.1dvh,11px);color:#64748b;text-transform:uppercase;letter-spacing:0.08em;}
+        .gym-card-info-btn{
+            margin-left:auto;flex-shrink:0;width:clamp(22px,3dvh,28px);height:clamp(22px,3dvh,28px);
+            border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);
+            display:flex;align-items:center;justify-content:center;
+            font-size:clamp(9px,1.2dvh,12px);color:#64748b;font-weight:700;
+            transition:background 0.2s,color 0.2s;
+        }
+        .gym-card-info-btn:hover{background:rgba(45,212,191,0.15);color:#2dd4bf;}
+        .gym-card-mw-btn{
+            flex-shrink:0;width:clamp(22px,3dvh,28px);height:clamp(22px,3dvh,28px);
+            border-radius:50%;background:rgba(167,139,250,0.1);border:1px solid rgba(167,139,250,0.25);
+            display:flex;align-items:center;justify-content:center;
+            font-size:clamp(8px,1.1dvh,11px);color:#a78bfa;
+            transition:background 0.2s,color 0.2s;text-decoration:none;
+        }
+        .gym-card-mw-btn:hover{background:rgba(167,139,250,0.25);color:#c4b5fd;}
+        .gym-card-tip{
+            display:none;margin-top:clamp(4px,0.6dvh,8px);padding:clamp(6px,0.8dvh,10px) clamp(8px,1.2vw,12px);
+            background:rgba(45,212,191,0.07);border:1px solid rgba(45,212,191,0.18);
+            border-radius:clamp(6px,0.8dvh,10px);font-size:clamp(10px,1.3dvh,13px);color:#94a3b8;
+            line-height:1.5;
+        }
+        .gym-card-tip.open{display:block;}
+
+        @keyframes slideIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+
+        /* ---- BOTTOM BUTTONS ---- */
+        .gym-action-btn{
+            padding:clamp(9px,1.6dvh,14px) 0;font-size:clamp(11px,1.5dvh,15px);
+            border-radius:clamp(8px,1.2dvh,14px);flex-shrink:0;width:100%;
+            cursor:pointer;font-weight:700;transition:transform 0.15s,background 0.2s;border:1px solid;
+        }
+        .gym-action-btn:active{transform:scale(0.97);}
+
+        /* ---- DONE MODAL ---- */
+        #done-modal{
+            position:fixed;inset:0;z-index:100;
+            background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);
+            display:flex;align-items:center;justify-content:center;padding:24px;
+        }
+        .done-card{
+            background:linear-gradient(160deg,rgba(15,23,42,0.98),rgba(5,10,20,0.98));
+            border:1px solid rgba(255,255,255,0.1);border-radius:28px;
+            padding:32px 24px;max-width:340px;width:100%;text-align:center;
+            animation:popIn 0.4s cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+        }
+        @keyframes popIn{from{opacity:0;transform:scale(0.85);}to{opacity:1;transform:none;}}
+        .done-dog{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;margin-bottom:16px;border:2px solid rgba(244,114,182,0.4);}
+        .done-streak-big{font-family:'Space Mono',monospace;font-size:56px;font-weight:700;line-height:1;background:linear-gradient(135deg,#fb923c,#f472b6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+        .done-close-btn{
+            width:100%;padding:14px;border-radius:14px;margin-top:16px;
+            background:linear-gradient(135deg,rgba(251,146,60,0.2),rgba(244,114,182,0.2));
+            border:1px solid rgba(244,114,182,0.4);color:#fff;font-weight:700;
+            font-size:15px;cursor:pointer;transition:opacity 0.2s;
+        }
+        .done-close-btn:active{opacity:0.7;}
+
+        /* ---- CARDIO SCREEN ---- */
+        #cardio-screen{padding:1.5rem 0.75rem calc(2rem + env(safe-area-inset-bottom));min-height:100dvh;display:flex;flex-direction:column;gap:12px;}
+
+        /* ---- NUTRITION CHECKLIST ---- */
+        .nutrition-bar{
+            display:flex;gap:10px;width:100%;
+        }
+        .nutr-pill{
+            flex:1;display:flex;align-items:center;gap:10px;
+            padding:12px 14px;border-radius:16px;cursor:pointer;
+            background:rgba(15,23,42,0.7);border:1px solid rgba(255,255,255,0.08);
+            transition:background 0.2s,border-color 0.2s,transform 0.15s;
+            user-select:none;-webkit-user-select:none;
+        }
+        .nutr-pill:active{transform:scale(0.96);}
+        .nutr-pill.ticked{
+            background:rgba(34,197,94,0.12);
+            border-color:rgba(34,197,94,0.4);
+        }
+        .nutr-check{
+            width:26px;height:26px;border-radius:8px;flex-shrink:0;
+            border:2px solid rgba(255,255,255,0.15);
+            display:flex;align-items:center;justify-content:center;
+            font-size:14px;transition:background 0.2s,border-color 0.2s;
+        }
+        .nutr-pill.ticked .nutr-check{
+            background:rgba(34,197,94,0.25);border-color:rgba(34,197,94,0.6);
+        }
+        .nutr-label{font-size:13px;font-weight:700;color:#94a3b8;transition:color 0.2s;line-height:1.2;}
+        .nutr-sub{font-size:10px;color:#475569;margin-top:1px;}
+        .nutr-pill.ticked .nutr-label{color:#86efac;}
+    </style>
+</head>
+<body class="min-h-screen">
+
+<!-- DONE / REWARD MODAL -->
+<div id="done-modal" class="hidden">
+    <div class="done-card">
+        <div id="done-dog-wrap"></div>
+        <div id="done-streak-big" class="done-streak-big"></div>
+        <div id="done-streak-label" class="text-slate-300 mt-1 mb-2 font-bold text-base"></div>
+        <div id="done-msg" class="text-slate-400 text-sm leading-relaxed"></div>
+        <button class="done-close-btn" id="done-close-btn">Nice one!</button>
+    </div>
+</div>
+
+<div id="main-wrap" class="relative z-10 w-full flex flex-col items-center justify-center p-4">
+
+    <!-- HOME SCREEN -->
+    <div id="home-screen" class="w-full max-w-md space-y-4">
+        <div class="flex gap-3 justify-center">
+            <img src="emily-1.jpg" alt="" class="w-1/2 aspect-square object-cover rounded-2xl border border-white/10 shadow-lg">
+            <img src="emily-2.jpg" alt="" class="w-1/2 aspect-square object-cover rounded-2xl border border-white/10 shadow-lg">
+        </div>
+        <div class="text-center">
+            <h1 class="text-3xl font-bold text-white tracking-tight mb-2">What are we doing?</h1>
+            <div id="streak-display" class="hidden justify-center mb-1">
+                <div class="streak-badge">
+                    <span>🔥</span>
+                    <span class="streak-num" id="streak-num">0</span>
+                    <span id="streak-label">day streak</span>
+                </div>
+            </div>
+        </div>
+        <!-- NUTRITION CHECKLIST -->
+        <div class="nutrition-bar" id="nutrition-bar">
+            <div class="nutr-pill" id="nutr-protein" onclick="toggleNutrition('protein')">
+                <div class="nutr-check" id="nutr-protein-check"></div>
+                <div>
+                    <div class="nutr-label">Protein</div>
+                    <div class="nutr-sub">Today's shake / meal</div>
+                </div>
+            </div>
+            <div class="nutr-pill" id="nutr-supps" onclick="toggleNutrition('supps')">
+                <div class="nutr-check" id="nutr-supps-check"></div>
+                <div>
+                    <div class="nutr-label">Supplements</div>
+                    <div class="nutr-sub">Today's extras</div>
+                </div>
+            </div>
+        </div>
+        <div class="glass p-4 rounded-[2rem] space-y-3">
+            <button class="day-btn" data-day="fullbody">
+                <div class="day-icon" style="background:rgba(45,212,191,0.15);">💪</div>
+                <div><div class="day-title">Full Body</div><div class="day-sub">Everything, bands only</div></div>
+            </button>
+            <button class="day-btn" data-day="upper">
+                <div class="day-icon" style="background:rgba(167,139,250,0.15);">🙌</div>
+                <div><div class="day-title">Upper Body</div><div class="day-sub">Chest, back, shoulders, arms</div></div>
+            </button>
+            <button class="day-btn" data-day="lower">
+                <div class="day-icon" style="background:rgba(244,114,182,0.15);">🦵</div>
+                <div><div class="day-title">Lower Body</div><div class="day-sub">Glutes, quads, hamstrings, calves</div></div>
+            </button>
+            <button class="day-btn" data-day="cardio" id="cardio-btn">
+                <div class="day-icon" style="background:rgba(253,224,71,0.15);">🏃‍♀️</div>
+                <div><div class="day-title">Cardio</div><div class="day-sub">HIIT / active recovery circuits</div></div>
+            </button>
+        </div>
+    </div>
+
+    <!-- WORKOUT SCREEN (bands) -->
+    <div id="gym-workout-screen" class="hidden w-full max-w-md flex-col">
+        <div class="gym-header text-center flex-shrink-0">
+            <p class="font-bold uppercase tracking-[0.2em]" id="gym-day-label" style="color:#2dd4bf;">Full Body</p>
+            <h1 class="font-bold text-white tracking-tight">Today's Exercises</h1>
+        </div>
+        <div class="gym-note flex-shrink-0" role="note">Resistance bands — go to <em>forced fatigue</em> on each set, no reps to count.</div>
+        <div id="gym-rest-timer" class="gym-rest glass flex items-center flex-shrink-0">
+            <div id="gym-rest-drain" class="gym-rest-drain"></div>
+            <div class="gym-rest-left flex flex-col items-center flex-shrink-0 relative">
+                <p class="gym-rest-label font-bold uppercase tracking-widest" style="color:#2dd4bf;">Rest</p>
+                <div id="gym-rest-display" class="gym-rest-num font-black font-mono text-white">60</div>
+            </div>
+            <div class="gym-rest-right flex flex-col flex-1 min-w-0 relative">
+                <div class="gym-rest-picks flex">
+                    <button class="gym-rest-pick gym-rest-pick-btn active" data-secs="45">45s</button>
+                    <button class="gym-rest-pick gym-rest-pick-btn" data-secs="60">60s</button>
+                    <button class="gym-rest-pick gym-rest-pick-btn" data-secs="90">90s</button>
+                </div>
+                <div class="gym-rest-actions flex">
+                    <button id="btn-gym-rest-start" class="gym-rest-go" style="background:rgba(13,148,136,0.2);border-color:rgba(45,212,191,0.4);color:#fff;">Start Timer</button>
+                    <button id="btn-gym-rest-pause" class="gym-rest-go hidden" style="background:rgba(234,88,12,0.2);border-color:rgba(251,146,60,0.4);color:#fff;">Pause</button>
+                    <button id="btn-gym-rest-reset" class="gym-rest-go hidden" style="background:rgba(220,38,38,0.15);border-color:rgba(248,113,113,0.4);color:#fff;">Reset</button>
+                </div>
+            </div>
+        </div>
+        <div class="gym-list glass" id="gym-exercise-list"></div>
+        <button id="btn-gym-done" class="gym-action-btn" style="background:linear-gradient(135deg,rgba(244,114,182,0.25),rgba(167,139,250,0.25));border-color:rgba(244,114,182,0.5);color:#f9a8d4;">✓ Workout Done!</button>
+        <button id="btn-gym-shuffle" class="gym-action-btn" style="background:rgba(234,88,12,0.15);border-color:rgba(251,146,60,0.4);color:#fdba74;">Shuffle Exercises</button>
+        <button id="btn-gym-workout-back" class="gym-action-btn" style="background:rgba(220,38,38,0.12);border-color:rgba(248,113,113,0.3);color:#fca5a5;">← Back</button>
+    </div>
+
+    <!-- CARDIO SCREEN -->
+    <div id="cardio-screen" class="hidden w-full max-w-md flex-col">
+        <div class="text-center flex-shrink-0">
+            <p class="font-bold uppercase tracking-[0.2em] text-sm mb-1" style="color:#a78bfa;">Cardio Day</p>
+            <h1 class="text-2xl font-bold text-white tracking-tight mb-1">Pick a Circuit</h1>
+            <p class="text-slate-400 text-xs">No equipment needed. Do each block back-to-back.</p>
+        </div>
+        <div id="cardio-circuits" class="flex flex-col gap-3"></div>
+        <button id="btn-cardio-done" class="gym-action-btn mt-2" style="background:linear-gradient(135deg,rgba(244,114,182,0.25),rgba(167,139,250,0.25));border-color:rgba(244,114,182,0.5);color:#f9a8d4;">✓ Done! Log it</button>
+        <button id="btn-cardio-back" class="gym-action-btn" style="background:rgba(220,38,38,0.12);border-color:rgba(248,113,113,0.3);color:#fca5a5;">← Back</button>
+    </div>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+
+// =====================================================================
+// EXERCISE DATA - resistance bands only
+// =====================================================================
+const EXERCISES = {
+    push:[
+        {name:"Banded Chest Press",muscle:"Chest",type:"compound",mw:"band-standing-chest-press",tip:"Loop band behind your back, hold ends in each hand. Press forward at chest height keeping elbows at 45°. Squeeze at full extension."},
+        {name:"Banded Push-Up",muscle:"Chest / Triceps",type:"compound",mw:"band-pushup",tip:"Loop band across your upper back and hold ends in your palms on the floor. Standard push-up with added resistance at the top."},
+        {name:"Banded Chest Fly",muscle:"Chest",type:"isolation",mw:"band-chest-fly",tip:"Anchor band at chest height behind you. Step forward, arms wide. Bring hands together in a hugging arc. Slow the return."},
+        {name:"Banded Overhead Press",muscle:"Shoulders",type:"compound",mw:"band-overhead-press",tip:"Stand on the band, hold ends at shoulders. Press straight overhead until arms are fully extended. Don't flare your ribs."},
+        {name:"Banded Lateral Raise",muscle:"Side Delts",type:"isolation",mw:"band-lateral-raise",tip:"Stand on the band, both handles at sides. Raise arms out to shoulder height with a slight elbow bend. Pause at the top."},
+        {name:"Banded Front Raise",muscle:"Front Delts",type:"isolation",mw:"band-front-raise",tip:"Stand on the band, raise one or both arms forward to shoulder height. Keep arms nearly straight. Control the lowering."},
+        {name:"Banded Tricep Pushdown",muscle:"Triceps",type:"isolation",mw:"band-pushdown",tip:"Anchor band overhead. Face anchor, grip ends, elbows pinned to sides. Push hands down until arms are straight. Squeeze triceps."},
+        {name:"Banded Overhead Tricep Ext.",muscle:"Triceps",type:"isolation",mw:"band-overhead-tricep-extension",tip:"Step on band, hold ends behind head with both hands. Extend upward. Keep upper arms close to ears throughout."},
+        {name:"Banded Arnold Press",muscle:"Shoulders",type:"compound",tip:"Hold band at chin level, palms facing you. As you press up, rotate palms to face outward at the top. Reverse on the way down."},
+        {name:"Banded Upright Row",muscle:"Traps / Delts",type:"compound",mw:"band-upright-row",tip:"Stand on band, hold ends together in front. Pull upward to chin height, elbows flaring wide. Lead with the elbows."},
+    ],
+    pull:[
+        {name:"Banded Seated Row",muscle:"Back / Biceps",type:"compound",mw:"band-row",tip:"Sit on the floor, loop band around feet. Pull hands to your lower ribs, squeezing shoulder blades together at the end. Pause and control back."},
+        {name:"Banded Lat Pulldown",muscle:"Lats",type:"compound",tip:"Anchor band overhead. Kneel or sit. Pull handles down to upper chest, driving elbows toward the floor. Let lats do the work."},
+        {name:"Banded Bent-Over Row",muscle:"Back",type:"compound",mw:"band-single-arm-row",tip:"Stand on band, hinge forward ~45°. Pull handles to your hips. Lead with elbows, keep back flat. Squeeze at the top."},
+        {name:"Banded Face Pull",muscle:"Rear Delts",type:"isolation",mw:"band-high-face-pull",tip:"Anchor band at face height. Pull handles to your face with elbows high and wide, finishing with thumbs behind ears. Great posture fix."},
+        {name:"Banded Bicep Curl",muscle:"Biceps",type:"isolation",mw:"band-bayesian-curl",tip:"Stand on band, palms forward. Curl hands to shoulders, keeping elbows pinned at your sides. Lower slowly for max tension."},
+        {name:"Banded Hammer Curl",muscle:"Biceps",type:"isolation",mw:"band-bayesian-hammer-curl",tip:"Stand on band, palms facing each other (neutral grip). Curl upward without rotating the wrist. Works the brachialis."},
+        {name:"Banded Reverse Fly",muscle:"Rear Delts",type:"isolation",mw:"band-pull-apart",tip:"Hold both ends of the band crossed in front at chest height. Pull arms out wide until fully extended. Squeeze shoulder blades."},
+        {name:"Banded Shrug",muscle:"Traps",type:"isolation",mw:"band-shrug",tip:"Stand on band, hands by sides. Shrug shoulders straight up toward ears. Hold for a moment. Don't roll the shoulders."},
+        {name:"Banded Pull-Apart",muscle:"Upper Back / Rear Delts",type:"isolation",mw:"band-pull-apart",tip:"Hold band at shoulder-width in front at chest height. Pull ends apart until band touches your chest. Keep arms straight."},
+        {name:"Banded Concentration Curl",muscle:"Biceps",type:"isolation",mw:"band-bayesian-curl",tip:"Sit, anchor band under your foot. Brace elbow on inner thigh. Full range of motion curl. Maximises bicep peak."},
+    ],
+    legs:[
+        {name:"Banded Squat",muscle:"Quads / Glutes",type:"compound",group:"quad",mw:"band-squat",tip:"Stand on band, loop ends over shoulders. Squat to parallel or below. Band increases tension at the top where it's usually easiest."},
+        {name:"Banded Glute Bridge",muscle:"Glutes / Hamstrings",type:"compound",group:"hip",mw:"glute-bridge",tip:"Lie on back, loop band across hips anchored under hands. Drive hips to ceiling, squeeze glutes hard at the top. 1–2 sec hold."},
+        {name:"Banded Hip Thrust",muscle:"Glutes",type:"compound",group:"hip",tip:"Shoulders against a sofa/bench, loop band across hips. Full range hip extension. Tuck chin. One of the best glute builders."},
+        {name:"Banded Romanian Deadlift",muscle:"Hamstrings / Glutes",type:"compound",group:"hip",mw:"band-romanian-deadlift",tip:"Stand on band, hold ends in front. Hinge forward keeping a flat back, feeling stretch in hamstrings. Drive hips forward to stand."},
+        {name:"Banded Lateral Walk",muscle:"Glutes / Abductors",type:"isolation",group:"other",tip:"Band just above knees. Hinge slightly, feet shoulder-width. Step sideways — keep tension in the band. 10 steps each direction."},
+        {name:"Banded Clamshell",muscle:"Glutes / Abductors",type:"isolation",group:"other",mw:"mini-band-clamshell",tip:"Band just above knees, lie on side, knees bent. Rotate top knee open like a clamshell. Keep feet together and hips stacked."},
+        {name:"Banded Kick-Back",muscle:"Glutes",type:"isolation",group:"hip",mw:"band-glute-kickback",tip:"On all fours, loop band around ankles. Drive one heel back and up, squeezing glute at the top. Keep hips square."},
+        {name:"Banded Front Squat",muscle:"Quads",type:"compound",group:"quad",mw:"band-goblet-squat",tip:"Step on band, hold ends at shoulders, elbows high (front rack). Stay upright as you squat. Hits quads harder than back squat."},
+        {name:"Banded Reverse Lunge",muscle:"Quads / Glutes",type:"compound",group:"quad",tip:"Stand on band, loop ends over shoulders. Step one foot back into a lunge. Controlled pace — great single-leg stability work."},
+        {name:"Banded Hamstring Curl",muscle:"Hamstrings",type:"isolation",group:"hip",mw:"band-leg-curl",tip:"Anchor band low, loop around one ankle, lie face down. Curl heel toward glute. Slow the lowering phase for best results."},
+        {name:"Banded Calf Raise",muscle:"Calves",type:"isolation",group:"other",mw:"band-calf-raise",tip:"Stand on band, hold ends. Rise onto toes as high as possible, pause, lower slowly. Single leg for more challenge."},
+        {name:"Banded Sumo Squat",muscle:"Quads / Adductors",type:"compound",group:"quad",mw:"band-squat",tip:"Wide stance, toes out, stand on band. Squat down keeping knees tracking toes. Targets inner thighs more than regular squat."},
+    ]
+};
+EXERCISES.upper=[...EXERCISES.push,...EXERCISES.pull];
+EXERCISES.fullbody=[...EXERCISES.push,...EXERCISES.pull,...EXERCISES.legs];
+
+const CORE_EXERCISES=[
+    {name:"Plank Hold",muscle:"Core",mw:"hand-plank",tip:"Forearms on floor, body in a straight line from head to heels. Brace your abs and glutes. Work toward 45–60 sec holds."},
+    {name:"Dead Bug",muscle:"Core",mw:"dead-bug",tip:"Lie on back, arms up, knees at 90°. Lower opposite arm and leg toward the floor without letting your lower back arch. Slow and controlled."},
+    {name:"Bird Dog",muscle:"Core / Lower Back",mw:"bird-dog",tip:"On all fours. Extend opposite arm and leg, hold 2 sec. Keep hips level — don't let them rotate. Great for spinal stability."},
+    {name:"Hollow Body Hold",muscle:"Core",tip:"Lie on back, arms overhead, legs raised. Press lower back firmly into the floor. Hold position with everything tight."},
+    {name:"Banded Pallof Press",muscle:"Core / Obliques",mw:"band-pallof-press",tip:"Anchor band to side at chest height. Hold with both hands, step away. Press hands straight out, resist the rotation. Pause. Pull back."},
+    {name:"Side Plank",muscle:"Obliques",mw:"elbow-side-plank",tip:"Side-lying, supported on forearm and feet stacked. Keep hips lifted. Add hip dips for more burn. Hold each side."},
+    {name:"Banded Woodchop",muscle:"Obliques",mw:"band-wood-chopper",tip:"Anchor band high on one side. Pull diagonally down and across your body in a chopping motion, rotating at the torso. Control the return."},
+    {name:"Glute Bridge March",muscle:"Core / Glutes",mw:"glute-bridge",tip:"In bridge position, alternate lifting each knee to 90° without letting your hips drop. Challenges stability through the whole core."},
+    {name:"Mountain Climbers",muscle:"Core / Cardio",tip:"Plank position. Drive knees to chest alternately at a controlled pace. Keep hips level — don't let them ride up."},
+    {name:"Bicycle Crunch",muscle:"Abs / Obliques",tip:"Lie on back, hands behind head. Bring opposite elbow to knee while extending the other leg. Full rotation, no neck pulling."},
+];
+
+
+const CARDIO_CIRCUITS=[
+    {
+        title:"HIIT Blast",emoji:"⚡",duration:"20 min",
+        moves:[
+            {name:"Jumping Jacks",secs:40,rest:20,tip:"Full arm and leg extension each rep. Land softly on the balls of your feet."},
+            {name:"High Knees",secs:40,rest:20,tip:"Drive knees up to hip height alternately. Pump arms for balance."},
+            {name:"Burpees",secs:30,rest:30,tip:"Squat, kick feet back to plank, push-up optional, jump back up and clap overhead."},
+            {name:"Jump Squats",secs:40,rest:20,tip:"Squat deep, explode upward, land softly and immediately drop back into the next squat."},
+            {name:"Mountain Climbers",secs:40,rest:20,tip:"Plank position, drive knees in fast. Keep hips level."},
+            {name:"Skater Jumps",secs:40,rest:20,tip:"Leap side to side, landing on one foot. Reach opposite hand toward landing foot."},
+        ]
+    },
+    {
+        title:"Active Recovery",emoji:"🌿",duration:"15 min",
+        moves:[
+            {name:"Marching on the Spot",secs:60,rest:15,tip:"Lift knees to hip height, gentle pace. Arms swing naturally. Get the blood moving."},
+            {name:"Leg Swings",secs:30,rest:10,tip:"Hold a wall, swing one leg forward and back in a smooth arc. 15 swings then switch."},
+            {name:"Hip Circles",secs:30,rest:10,tip:"Hands on hips, rotate in large circles each direction. Loosen the hip flexors and lower back."},
+            {name:"Arm Circles",secs:30,rest:10,tip:"Large slow circles forward and backward. Warm up the shoulder joint."},
+            {name:"Cat-Cow Stretch",secs:45,rest:15,tip:"On all fours. Arch and round your spine slowly, breathing into each position. Great for the spine."},
+            {name:"Standing Side Stretch",secs:30,rest:10,tip:"Reach one arm overhead, lean to the opposite side. Hold 15 sec each side. Don't rush it."},
+        ]
+    },
+    {
+        title:"Tabata Core",emoji:"🔥",duration:"16 min",
+        moves:[
+            {name:"Plank",secs:20,rest:10,tip:"Hold tight — abs, glutes, quads all engaged. 8 rounds = 4 min. It hurts so good."},
+            {name:"Bicycle Crunches",secs:20,rest:10,tip:"Full rotation, controlled pace. Don't yank the neck."},
+            {name:"Mountain Climbers",secs:20,rest:10,tip:"Drive knees hard and fast. 8 rounds of this gets tough quickly."},
+            {name:"Hollow Body Hold",secs:20,rest:10,tip:"Lower back pressed into floor, everything tight. If it hurts, tuck knees in."},
+        ]
+    }
+];
+
+// =====================================================================
+// STREAK LOGIC (localStorage, calendar-day based)
+// =====================================================================
+const LS_STREAK='eg_streak';
+const LS_LAST='eg_last_workout';
+
+function getTodayKey(){
+    const d=new Date();
+    return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+function getStreak(){return parseInt(localStorage.getItem(LS_STREAK)||'0',10);}
+function getLastKey(){return localStorage.getItem(LS_LAST)||'';}
+
+function logWorkout(){
+    const today=getTodayKey();
+    const last=getLastKey();
+    let streak=getStreak();
+    if(last===today){return streak;} // already logged today
+    const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
+    const yKey=`${yesterday.getFullYear()}-${String(yesterday.getMonth()+1).padStart(2,'0')}-${String(yesterday.getDate()).padStart(2,'0')}`;
+    streak=(last===yKey)?streak+1:1;
+    localStorage.setItem(LS_STREAK,streak);
+    localStorage.setItem(LS_LAST,today);
+    return streak;
+}
+
+function updateStreakDisplay(){
+    const streak=getStreak();
+    const last=getLastKey();
+    const today=getTodayKey();
+    const el=document.getElementById('streak-display');
+    const numEl=document.getElementById('streak-num');
+    const labelEl=document.getElementById('streak-label');
+    if(streak>0){
+        el.classList.remove('hidden');
+        el.style.display='flex';
+        numEl.innerText=streak;
+        // grey out if not done today so she knows the current run may be at risk
+        const active=last===today;
+        el.style.opacity=active?'1':'0.5';
+        labelEl.innerText=streak===1?'day streak':`day streak${active?' 🔥':''}`;
+    }else{
+        el.classList.add('hidden');
+    }
+}
+
+// =====================================================================
+// DOG REWARD MODAL
+// =====================================================================
+async function showRewardModal(streak){
+    const modal=document.getElementById('done-modal');
+    const dogWrap=document.getElementById('done-dog-wrap');
+    const bigNum=document.getElementById('done-streak-big');
+    const label=document.getElementById('done-streak-label');
+    const msg=document.getElementById('done-msg');
+
+    bigNum.innerText=streak;
+    label.innerText=streak===1?'Day 1 done!':streak+'day streak!';
+
+    const isDogDay=(streak%3===0);
+    if(isDogDay){
+        dogWrap.innerHTML='<div style="width:100%;aspect-ratio:1;border-radius:18px;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:40px;">🐶</div>';
+        msg.innerText='Great work! Fetching your reward...';
+        modal.classList.remove('hidden');
+        try{
+            const r=await fetch('https://dog.ceo/api/breeds/image/random');
+            const data=await r.json();
+            if(data.status==='success'){
+                dogWrap.innerHTML=`<img src="${data.message}" alt="A good dog" class="done-dog">`;
+                msg.innerText=`${streak} days in a row — you earned this good dog. 🐾`;
+            }
+        }catch(e){
+            dogWrap.innerHTML='<div style="font-size:48px;margin-bottom:16px;">🐶</div>';
+            msg.innerText=`${streak} days in a row! (Couldn't fetch dog pic — maybe no internet.)`;
+        }
+    }else{
+        dogWrap.innerHTML='';
+        const next=3-((streak-1)%3)-1;
+        const remaining=(streak%3===0)?0:3-(streak%3);
+        msg.innerText=`${remaining} more day${remaining===1?'':'s'} until you get a dog pic reward! Keep going 🐕`;
+        modal.classList.remove('hidden');
+    }
+}
+
+document.getElementById('done-close-btn').onclick=()=>{
+    document.getElementById('done-modal').classList.add('hidden');
+    updateStreakDisplay();
+};
+
+
+// =====================================================================
+// AUDIO
+// =====================================================================
+let audioCtx=null,masterGain=null;
+function initAudio(){
+    if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+    if(audioCtx.state==='suspended')audioCtx.resume();
+    if(!masterGain){masterGain=audioCtx.createGain();masterGain.gain.value=3.0;masterGain.connect(audioCtx.destination);}
+}
+function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms||50);}catch(e){}}
+function playBell(){if(!audioCtx)return;haptic(100);const now=audioCtx.currentTime;[440,880,1200].forEach((f,i)=>{const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=i===0?'sine':'triangle';o.frequency.setValueAtTime(f,now);g.connect(masterGain);o.connect(g);g.gain.setValueAtTime(0.5/(i+1),now);g.gain.exponentialRampToValueAtTime(0.0001,now+(i===0?2:1));o.start(now);o.stop(now+2);});}
+function playBeep(high=false){if(!audioCtx)return;const now=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.setValueAtTime(high?1000:600,now);g.connect(masterGain);o.connect(g);g.gain.setValueAtTime(0.2,now);g.gain.exponentialRampToValueAtTime(0.0001,now+0.1);o.start(now);o.stop(now+0.1);}
+function playSoftBeep(){if(!audioCtx)return;const now=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.setValueAtTime(500,now);g.connect(masterGain);o.connect(g);g.gain.setValueAtTime(0.08,now);g.gain.exponentialRampToValueAtTime(0.0001,now+0.15);o.start(now);o.stop(now+0.15);}
+
+// =====================================================================
+// SCREEN MANAGEMENT
+// =====================================================================
+const screens={home:'home-screen',workout:'gym-workout-screen',cardio:'cardio-screen'};
+
+function showScreen(name){
+    Object.values(screens).forEach(id=>{
+        const el=document.getElementById(id);
+        el.classList.add('hidden');
+        el.style.display='';
+    });
+    const target=document.getElementById(screens[name]);
+    target.classList.remove('hidden');
+    if(name==='workout'){target.style.display='flex';}
+    if(name==='cardio'){target.style.display='flex';}
+    const wrap=document.getElementById('main-wrap');
+    if(name==='workout'){wrap.classList.remove('p-4','min-h-screen','justify-center');wrap.classList.add('p-0');}
+    else{wrap.classList.remove('p-0');wrap.classList.add('p-4','min-h-screen','justify-center');}
+}
+
+// =====================================================================
+// EXERCISE PICKER
+// =====================================================================
+function shuffle(arr){const o=arr.slice();for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}return o;}
+
+const DAY_LABELS={fullbody:'Full Body',upper:'Upper Body',lower:'Lower Body'};
+const DAY_COLORS={fullbody:'#2dd4bf',upper:'#a78bfa',lower:'#f472b6'};
+let currentGymDay=null;
+
+function pickExercises(day){
+    const pool=EXERCISES[day]||[];
+    const compounds=shuffle(pool.filter(e=>e.type==='compound'));
+    const isos=shuffle(pool.filter(e=>e.type==='isolation'));
+    const picked=[];
+
+    if(day==='fullbody'||day==='upper'){
+        const pushC=shuffle(compounds.filter(e=>EXERCISES.push.includes(e)));
+        const pullC=shuffle(compounds.filter(e=>EXERCISES.pull.includes(e)));
+        const legsC=day==='fullbody'?shuffle(compounds.filter(e=>EXERCISES.legs.includes(e))):[];
+        if(pushC.length)picked.push(pushC[0]);
+        if(pullC.length)picked.push(pullC[0]);
+        if(legsC.length)picked.push(legsC[0]);
+        const rest=shuffle(compounds.filter(e=>!picked.includes(e)));
+        const target=day==='fullbody'?5:3;
+        while(picked.length<target&&rest.length)picked.push(rest.shift());
+    }else if(day==='lower'){
+        const quadC=shuffle(compounds.filter(e=>e.group==='quad'));
+        const hipC=shuffle(compounds.filter(e=>e.group==='hip'));
+        if(quadC.length)picked.push(quadC[0]);
+        if(hipC.length)picked.push(hipC[0]);
+        const rest=shuffle(compounds.filter(e=>!picked.includes(e)));
+        while(picked.length<3&&rest.length)picked.push(rest.shift());
+    }else{
+        while(picked.length<3&&compounds.length)picked.push(compounds.shift());
+    }
+
+    const isoPool=shuffle(isos.filter(e=>!picked.includes(e)));
+    const target=day==='fullbody'?7:5;
+    while(picked.length<target&&isoPool.length)picked.push(isoPool.shift());
+    return picked;
+}
+
+function pickCore(){return shuffle([...CORE_EXERCISES]).slice(0,2);}
+
+function renderExerciseCard(e,label,isCore){
+    const c=document.createElement('div');
+    c.className='exercise-card flex flex-col'+(isCore?' core-card':'');
+    const row=document.createElement('div');
+    row.className='flex items-center gap-2';
+    row.innerHTML=`
+        <div class="gym-card-num"><span class="font-mono">${label}</span></div>
+        <div class="flex-1 min-w-0">
+            <span class="gym-card-name block">${e.name}</span>
+            <span class="gym-card-muscle block">${e.muscle}</span>
+        </div>
+        ${e.mw?`<a href="https://musclewiki.com/exercise/${e.mw}?model=f" target="_blank" rel="noopener" class="gym-card-mw-btn" title="Watch on MuscleWiki" onclick="event.stopPropagation()">&#9654;</a>`:''}
+        <button class="gym-card-info-btn" title="How to do this">?</button>
+    `;
+    const tip=document.createElement('div');
+    tip.className='gym-card-tip';
+    tip.innerText=e.tip||'';
+    c.appendChild(row);
+    c.appendChild(tip);
+
+    row.querySelector('.gym-card-info-btn').onclick=(ev)=>{
+        ev.stopPropagation();
+        tip.classList.toggle('open');
+    };
+    row.onclick=(ev)=>{
+        if(ev.target.closest('.gym-card-info-btn')||ev.target.closest('.gym-card-mw-btn'))return;
+        c.classList.toggle('done');haptic(30);
+    };
+    return c;
+}
+
+function renderGymWorkout(day){
+    currentGymDay=day;
+    const label=document.getElementById('gym-day-label');
+    label.innerText=DAY_LABELS[day];
+    label.style.color=DAY_COLORS[day];
+    const ex=pickExercises(day);
+    const core=pickCore();
+    const all=[...ex,...core];
+    const list=document.getElementById('gym-exercise-list');
+    list.innerHTML='';
+    all.forEach((e,i)=>{
+        const isCore=i>=ex.length;
+        const lbl=isCore?'C'+(i-ex.length+1):(i+1);
+        const card=renderExerciseCard(e,lbl,isCore);
+        card.style.animationDelay=`${i*0.07}s`;
+        list.appendChild(card);
+    });
+    clearGymRest();
+    showScreen('workout');
+}
+
+document.querySelectorAll('.day-btn[data-day]').forEach(b=>{
+    b.onclick=()=>{
+        if(b.dataset.day==='cardio'){renderCardio();return;}
+        renderGymWorkout(b.dataset.day);
+    };
+});
+
+document.getElementById('btn-gym-shuffle').onclick=()=>{if(currentGymDay)renderGymWorkout(currentGymDay);};
+document.getElementById('btn-gym-workout-back').onclick=()=>{clearGymRest();showScreen('home');};
+document.getElementById('btn-gym-done').onclick=async()=>{
+    haptic([100,50,100]);
+    const streak=logWorkout();
+    await showRewardModal(streak);
+};
+
+
+// =====================================================================
+// REST TIMER
+// =====================================================================
+const gymRestDisplay=document.getElementById('gym-rest-display');
+const btnGymRestStart=document.getElementById('btn-gym-rest-start');
+const btnGymRestPause=document.getElementById('btn-gym-rest-pause');
+const btnGymRestReset=document.getElementById('btn-gym-rest-reset');
+const gymRestDrainEl=document.getElementById('gym-rest-drain');
+
+let gymRestSecs=45,gymRestTimer=null,gymRestRunning=false,gymRestPaused=false;
+let gymRestCurrent=0,gymRestEndTime=0,gymRestPauseRemainingMs=0;
+
+document.querySelectorAll('.gym-rest-pick').forEach(b=>{
+    b.onclick=()=>{
+        if(gymRestRunning)return;
+        gymRestSecs=parseInt(b.dataset.secs);
+        gymRestDisplay.innerText=gymRestSecs;
+        document.querySelectorAll('.gym-rest-pick').forEach(x=>x.classList.remove('active'));
+        b.classList.add('active');
+    };
+});
+
+function updateGymRestButtons(){
+    btnGymRestStart.classList.toggle('hidden',gymRestRunning);
+    btnGymRestPause.classList.toggle('hidden',!gymRestRunning);
+    btnGymRestReset.classList.toggle('hidden',!gymRestRunning);
+    if(gymRestPaused){
+        btnGymRestPause.innerText='Resume';
+        btnGymRestPause.style.background='rgba(13,148,136,0.2)';
+        btnGymRestPause.style.borderColor='rgba(45,212,191,0.4)';
+    }else{
+        btnGymRestPause.innerText='Pause';
+        btnGymRestPause.style.background='rgba(234,88,12,0.2)';
+        btnGymRestPause.style.borderColor='rgba(251,146,60,0.4)';
+    }
+}
+
+btnGymRestStart.onclick=()=>{
+    initAudio();playSoftBeep();haptic(50);
+    gymRestRunning=true;gymRestPaused=false;
+    gymRestCurrent=gymRestSecs;
+    gymRestEndTime=Date.now()+gymRestSecs*1000;
+    gymRestDisplay.innerText=gymRestCurrent;
+    gymRestDrainEl.style.height='100%';
+    const ap=document.querySelector('.gym-rest-pick.active');
+    if(ap)ap.style.setProperty('--fill','1');
+    updateGymRestButtons();
+    gymRestTimer=setInterval(()=>{
+        if(gymRestPaused)return;
+        const prev=gymRestCurrent;
+        gymRestCurrent=Math.round((gymRestEndTime-Date.now())/1000);
+        if(gymRestCurrent===prev)return;
+        gymRestDisplay.innerText=Math.max(0,gymRestCurrent);
+        const frac=Math.max(0,Math.min(1,gymRestCurrent/gymRestSecs));
+        gymRestDrainEl.style.height=`${frac*100}%`;
+        const apick=document.querySelector('.gym-rest-pick.active');
+        if(apick)apick.style.setProperty('--fill',frac.toFixed(3));
+        if(gymRestCurrent<=3&&gymRestCurrent>0&&prev>gymRestCurrent)playBeep(gymRestCurrent===1);
+        if(gymRestCurrent<=0){playBell();clearGymRest();}
+    },1000);
+};
+
+btnGymRestPause.onclick=()=>{
+    gymRestPaused=!gymRestPaused;
+    if(gymRestPaused)gymRestPauseRemainingMs=gymRestEndTime-Date.now();
+    else gymRestEndTime=Date.now()+(gymRestPauseRemainingMs||0);
+    haptic(30);updateGymRestButtons();
+};
+
+btnGymRestReset.onclick=()=>clearGymRest();
+
+function clearGymRest(){
+    if(gymRestTimer)clearInterval(gymRestTimer);
+    gymRestTimer=null;gymRestRunning=false;gymRestPaused=false;
+    gymRestDisplay.innerText=gymRestSecs;
+    gymRestDrainEl.style.height='0%';
+    document.querySelectorAll('.gym-rest-pick').forEach(p=>p.style.removeProperty('--fill'));
+    updateGymRestButtons();
+}
+
+// =====================================================================
+// CARDIO SCREEN
+// =====================================================================
+function renderCardio(){
+    const container=document.getElementById('cardio-circuits');
+    container.innerHTML='';
+    CARDIO_CIRCUITS.forEach(circuit=>{
+        const card=document.createElement('div');
+        card.className='glass rounded-2xl p-4 space-y-3';
+        card.innerHTML=`
+            <div class="flex items-center gap-3">
+                <span style="font-size:28px">${circuit.emoji}</span>
+                <div>
+                    <div class="font-bold text-white text-base">${circuit.title}</div>
+                    <div class="text-xs" style="color:#a78bfa">${circuit.duration}</div>
+                </div>
+            </div>
+        `;
+        const moveList=document.createElement('div');
+        moveList.className='space-y-2';
+        circuit.moves.forEach((move,i)=>{
+            const row=document.createElement('div');
+            row.className='rounded-xl p-3 cursor-pointer';
+            row.style.cssText='background:rgba(15,23,42,0.7);border:1px solid rgba(255,255,255,0.07);';
+            row.innerHTML=`
+                <div class="flex items-center gap-2">
+                    <div class="cardio-num flex items-center justify-center flex-shrink-0 font-mono font-bold text-xs rounded-lg"
+                         style="width:28px;height:28px;background:rgba(167,139,250,0.15);border:1px solid rgba(167,139,250,0.3);color:#a78bfa">${i+1}</div>
+                    <div class="flex-1 min-w-0">
+                        <div class="font-bold text-white text-sm">${move.name}</div>
+                        <div class="text-xs mt-0.5" style="color:#64748b">${move.secs}s on / ${move.rest}s rest</div>
+                    </div>
+                    <button class="gym-card-info-btn">?</button>
+                </div>
+                <div class="gym-card-tip" style="margin-top:8px;">${move.tip}</div>
+            `;
+            row.querySelector('.gym-card-info-btn').onclick=ev=>{
+                ev.stopPropagation();
+                row.querySelector('.gym-card-tip').classList.toggle('open');
+            };
+            row.onclick=ev=>{
+                if(ev.target.closest('.gym-card-info-btn'))return;
+                row.style.opacity=row.style.opacity==='0.35'?'1':'0.35';
+                haptic(30);
+            };
+            moveList.appendChild(row);
+        });
+        card.appendChild(moveList);
+        container.appendChild(card);
+    });
+    showScreen('cardio');
+}
+
+document.getElementById('btn-cardio-back').onclick=()=>showScreen('home');
+document.getElementById('btn-cardio-done').onclick=async()=>{
+    haptic([100,50,100]);
+    const streak=logWorkout();
+    await showRewardModal(streak);
+};
+
+// =====================================================================
+// NUTRITION CHECKLIST (localStorage, calendar-day auto-reset)
+// =====================================================================
+const LS_NUTR='eg_nutrition';
+
+function getNutritionState(){
+    const today=getTodayKey();
+    try{
+        const raw=localStorage.getItem(LS_NUTR);
+        if(!raw)return{date:'',protein:false,supps:false};
+        const parsed=JSON.parse(raw);
+        // Auto-reset if it's a new day
+        if(parsed.date!==today)return{date:today,protein:false,supps:false};
+        return parsed;
+    }catch(e){return{date:today,protein:false,supps:false};}
+}
+
+function saveNutritionState(state){
+    state.date=getTodayKey();
+    localStorage.setItem(LS_NUTR,JSON.stringify(state));
+}
+
+function renderNutrition(){
+    const state=getNutritionState();
+    const proteinPill=document.getElementById('nutr-protein');
+    const suppsPill=document.getElementById('nutr-supps');
+    const proteinCheck=document.getElementById('nutr-protein-check');
+    const suppsCheck=document.getElementById('nutr-supps-check');
+    proteinPill.classList.toggle('ticked',state.protein);
+    suppsPill.classList.toggle('ticked',state.supps);
+    proteinCheck.innerText=state.protein?'✓':'';
+    suppsCheck.innerText=state.supps?'✓':'';
+}
+
+window.toggleNutrition=function(key){
+    const state=getNutritionState();
+    state[key]=!state[key];
+    saveNutritionState(state);
+    haptic(30);
+    renderNutrition();
+};
+
+// =====================================================================
+// INIT
+// =====================================================================
+updateStreakDisplay();
+renderNutrition();
+showScreen('home');
+
+}); // end DOMContentLoaded
+</script>
+</body>
+</html>

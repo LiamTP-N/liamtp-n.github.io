@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Shoulder Programme</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#000000">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --band-blue:#38bdf8;
+            --band-teal:#2dd4bf;
+            --band-green:#34d399;
+            --band-amber:#fbbf24;
+        }
+        *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+        body{font-family:'DM Sans',system-ui,sans-serif;overscroll-behavior-y:contain;background:#050a0f;margin:0;color:#e2e8f0;}
+        .font-mono{font-family:'Space Mono',monospace;}
+        .glass{background:rgba(15,23,42,0.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.07);}
+        .hidden{display:none !important;}
+
+        /* ---- STREAK BADGE ---- */
+        .streak-badge{
+            background:linear-gradient(135deg,rgba(56,189,248,0.2),rgba(45,212,191,0.2));
+            border:1px solid rgba(56,189,248,0.4);
+            border-radius:999px;
+            display:inline-flex;align-items:center;gap:6px;
+            padding:5px 14px;font-size:13px;font-weight:700;color:#7dd3fc;
+        }
+        .streak-badge .streak-num{font-family:'Space Mono',monospace;font-size:17px;color:#38bdf8;}
+
+        /* ---- WORKOUT SCREEN ---- */
+        #rehab-screen{height:100vh;height:100dvh;padding:1.5dvh 0.75rem calc(2dvh + env(safe-area-inset-bottom));overflow:hidden;display:flex;flex-direction:column;gap:clamp(4px,0.8dvh,8px);}
+        .rehab-header p{font-size:clamp(9px,1.3dvh,12px);}
+        .rehab-header h1{font-size:clamp(1rem,2.5dvh,1.5rem);}
+
+        /* ---- NOTE BANNER ---- */
+        .rehab-note{
+            background:rgba(56,189,248,0.1);border:1px solid rgba(56,189,248,0.3);
+            color:#7dd3fc;padding:clamp(6px,1dvh,10px) clamp(8px,2vw,14px);
+            border-radius:clamp(8px,1.2dvh,14px);font-size:clamp(10px,1.4dvh,13px);
+            font-weight:600;text-align:center;line-height:1.3;flex-shrink:0;
+        }
+
+        /* ---- EXERCISE LIST ---- */
+        .rehab-list{
+            padding:clamp(4px,0.8dvh,10px);border-radius:clamp(10px,1.5dvh,20px);
+            gap:clamp(4px,0.7dvh,8px);flex:0 0 auto;min-height:0;display:flex;flex-direction:column;overflow-y:auto;
+        }
+
+        /* ---- EXERCISE CARD ---- */
+        .exercise-card{
+            animation:slideIn 0.3s ease forwards;opacity:0;
+            padding:clamp(6px,1dvh,12px) clamp(7px,1.2vw,12px);
+            gap:clamp(4px,0.8vw,10px);border-radius:clamp(6px,1dvh,12px);
+            cursor:pointer;flex-shrink:0;
+            background:rgba(15,23,42,0.6);border:1px solid rgba(255,255,255,0.07);
+            transition:opacity 0.2s ease;
+        }
+        .exercise-card.done{opacity:0.35;}
+        .exercise-card.done .rehab-card-name{text-decoration:line-through;text-decoration-color:rgba(255,255,255,0.25);}
+        .rehab-card-num{width:clamp(26px,4dvh,40px);height:clamp(26px,4dvh,40px);border-radius:clamp(5px,0.8dvh,10px);font-size:clamp(10px,1.5dvh,14px);background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.25);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+        .rehab-card-num span{color:#38bdf8;font-weight:900;}
+        .rehab-card-name{font-size:clamp(13px,1.9dvh,18px);font-weight:700;color:#fff;}
+        .rehab-card-muscle{font-size:clamp(8px,1.1dvh,11px);color:#64748b;text-transform:uppercase;letter-spacing:0.08em;}
+        .rehab-card-dose{font-size:clamp(9px,1.2dvh,12px);color:#38bdf8;font-weight:700;margin-top:1px;}
+        .rehab-card-info-btn{
+            margin-left:auto;flex-shrink:0;width:clamp(24px,3.2dvh,30px);height:clamp(24px,3.2dvh,30px);
+            border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);
+            display:flex;align-items:center;justify-content:center;
+            font-size:clamp(10px,1.3dvh,13px);color:#64748b;font-weight:700;
+            transition:background 0.2s,color 0.2s;
+        }
+        .rehab-card-info-btn:hover{background:rgba(56,189,248,0.15);color:#38bdf8;}
+        .rehab-card-mw-btn{
+            flex-shrink:0;width:clamp(24px,3.2dvh,30px);height:clamp(24px,3.2dvh,30px);
+            border-radius:50%;background:rgba(45,212,191,0.1);border:1px solid rgba(45,212,191,0.25);
+            display:flex;align-items:center;justify-content:center;
+            font-size:clamp(9px,1.2dvh,12px);color:#2dd4bf;
+            transition:background 0.2s,color 0.2s;text-decoration:none;
+        }
+        .rehab-card-mw-btn:hover{background:rgba(45,212,191,0.25);color:#5eead4;}
+        .rehab-card-tip{
+            display:none;margin-top:clamp(4px,0.6dvh,8px);padding:clamp(6px,0.8dvh,10px) clamp(8px,1.2vw,12px);
+            background:rgba(56,189,248,0.07);border:1px solid rgba(56,189,248,0.18);
+            border-radius:clamp(6px,0.8dvh,10px);font-size:clamp(10px,1.4dvh,13px);color:#94a3b8;
+            line-height:1.5;
+        }
+        .rehab-card-tip.open{display:block;}
+
+        @keyframes slideIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+
+        /* ---- BOTTOM BUTTONS ---- */
+        .rehab-action-btn{
+            padding:clamp(10px,1.7dvh,15px) 0;font-size:clamp(12px,1.6dvh,16px);
+            border-radius:clamp(8px,1.2dvh,14px);flex-shrink:0;width:100%;
+            cursor:pointer;font-weight:700;transition:transform 0.15s,background 0.2s;border:1px solid;
+        }
+        .rehab-action-btn:active{transform:scale(0.97);}
+
+        /* ---- DONE MODAL ---- */
+        #done-modal{
+            position:fixed;inset:0;z-index:100;
+            background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);
+            display:flex;align-items:center;justify-content:center;padding:24px;
+        }
+        .done-card{
+            background:linear-gradient(160deg,rgba(15,23,42,0.98),rgba(5,10,20,0.98));
+            border:1px solid rgba(255,255,255,0.1);border-radius:28px;
+            padding:32px 24px;max-width:340px;width:100%;text-align:center;
+            animation:popIn 0.4s cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+        }
+        @keyframes popIn{from{opacity:0;transform:scale(0.85);}to{opacity:1;transform:none;}}
+        .done-streak-big{font-family:'Space Mono',monospace;font-size:56px;font-weight:700;line-height:1;background:linear-gradient(135deg,#38bdf8,#2dd4bf);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+        .done-close-btn{
+            width:100%;padding:14px;border-radius:14px;margin-top:16px;
+            background:linear-gradient(135deg,rgba(56,189,248,0.2),rgba(45,212,191,0.2));
+            border:1px solid rgba(56,189,248,0.4);color:#fff;font-weight:700;
+            font-size:15px;cursor:pointer;transition:opacity 0.2s;
+        }
+        .done-close-btn:active{opacity:0.7;}
+    </style>
+</head>
+<body class="min-h-screen">
+
+<!-- DONE / REWARD MODAL -->
+<div id="done-modal" class="hidden">
+    <div class="done-card">
+        <div id="done-streak-big" class="done-streak-big"></div>
+        <div id="done-streak-label" class="text-slate-300 mt-1 mb-2 font-bold text-base"></div>
+        <div id="done-msg" class="text-slate-400 text-sm leading-relaxed"></div>
+        <button class="done-close-btn" id="done-close-btn">Nice one!</button>
+    </div>
+</div>
+
+<div id="main-wrap" class="relative z-10 w-full flex flex-col items-center justify-center p-0">
+
+    <!-- REHAB SCREEN -->
+    <div id="rehab-screen" class="w-full max-w-md flex-col">
+        <div class="rehab-header text-center flex-shrink-0">
+            <p class="font-bold uppercase tracking-[0.2em]" style="color:#38bdf8;">Shoulder Programme</p>
+            <h1 class="font-bold text-white tracking-tight">Today's 5 Exercises</h1>
+            <div id="streak-display" class="hidden justify-center mt-1">
+                <div class="streak-badge">
+                    <span>&#128170;</span>
+                    <span class="streak-num" id="streak-num">0</span>
+                    <span id="streak-label">day streak</span>
+                </div>
+            </div>
+        </div>
+        <div class="rehab-note flex-shrink-0" role="note">Bands only. Move slowly and stay pain-free &mdash; stop if anything pinches or sharpens.</div>
+        <div class="rehab-list glass" id="rehab-exercise-list"></div>
+        <button id="btn-rehab-done" class="rehab-action-btn" style="background:linear-gradient(135deg,rgba(56,189,248,0.25),rgba(45,212,191,0.25));border-color:rgba(56,189,248,0.5);color:#7dd3fc;">&#10003; Done for Today!</button>
+        <button id="btn-rehab-shuffle" class="rehab-action-btn" style="background:rgba(251,191,36,0.12);border-color:rgba(251,191,36,0.35);color:#fcd34d;">Reshuffle Today's 5</button>
+    </div>
+
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+
+// =====================================================================
+// EXERCISE DATA - shoulder rehab, resistance bands only
+// dose = suggested sets x reps / hold (rehab-style, not to failure)
+// =====================================================================
+const EXERCISES=[
+    {name:"Band Pull-Apart",muscle:"Rear Delts / Upper Back",dose:"2 x 15",mw:"band-pull-apart",tip:"Hold the band at shoulder width in front of you at chest height, arms straight. Pull the ends apart until the band touches your chest, squeezing the shoulder blades together. Slowly return. Keep shoulders down, away from ears."},
+    {name:"Band External Rotation",muscle:"Rotator Cuff",dose:"2 x 12 each",mw:"band-external-rotation",tip:"Anchor the band at elbow height. Stand side-on, elbow tucked into your side bent at 90 degrees, forearm across your tummy. Rotate the forearm outward, keeping the elbow pinned to your ribs. Slow return. The key cuff exercise."},
+    {name:"Band Internal Rotation",muscle:"Rotator Cuff",dose:"2 x 12 each",mw:"band-internal-rotation",tip:"Anchor the band at elbow height. Stand side-on with the working arm nearest the anchor, elbow tucked in at 90 degrees. Rotate the forearm inward across your tummy. Keep the elbow glued to your side throughout."},
+    {name:"Band Face Pull",muscle:"Rear Delts / Cuff",dose:"2 x 15",mw:"band-high-face-pull",tip:"Anchor the band at face height. Pull both handles toward your face, leading with the elbows high and wide, finishing with thumbs pointing behind your ears. Excellent for posture and the back of the shoulder."},
+    {name:"Band Shoulder Flexion",muscle:"Front Delts / Cuff",dose:"2 x 12",mw:"band-front-raise",tip:"Stand on the band, arm down by your side. Raise the arm straight out in front to shoulder height, thumb leading. Keep the elbow soft and lower slowly. Stop at the point before any pinch."},
+    {name:"Band Scaption Raise",muscle:"Supraspinatus / Delts",dose:"2 x 12",tip:"Stand on the band. Raise the arm up and out at roughly a 30-45 degree angle (between straight ahead and straight to the side), thumb up, to shoulder height. The safest plane to lift the arm. Lower slowly."},
+    {name:"Band Lateral Raise",muscle:"Side Delts",dose:"2 x 12",mw:"band-lateral-raise",tip:"Stand on the band, arm by your side. Raise the arm out to the side to shoulder height with a slight elbow bend, leading with the elbow. Pause briefly. Lower under control. Keep it pain-free."},
+    {name:"Band Row",muscle:"Mid Back / Cuff",dose:"2 x 15",mw:"band-row",tip:"Anchor the band in front at chest height (or sit and loop it round your feet). Pull the handles to your lower ribs, driving the elbows back and squeezing the shoulder blades together. Control the return."},
+    {name:"Band Reverse Fly",muscle:"Rear Delts",dose:"2 x 12",mw:"band-pull-apart",tip:"Hold the band with arms crossed in front at chest height. Pull the arms out wide and back until fully extended, squeezing the shoulder blades. Keep the arms nearly straight. Slow and controlled."},
+    {name:"Band Shoulder Extension",muscle:"Lats / Posterior Shoulder",dose:"2 x 12",tip:"Anchor the band in front at chest height. With a straight arm, pull the band down and back past your hip, keeping the elbow straight. Squeeze the back of the shoulder. Slowly return forward."},
+    {name:"Band Serratus Punch",muscle:"Serratus Anterior",dose:"2 x 12",tip:"Loop the band behind your back, hold an end in your hand at shoulder height, elbow straight. Punch the hand forward, letting the shoulder blade glide forward around your ribs at the end. Great for scapular control."},
+    {name:"Band Standing W (Scap Retraction)",muscle:"Lower Traps / Cuff",dose:"2 x 12",tip:"Hold the band in front, elbows bent and tucked toward your sides forming a W shape. Pull the band apart while drawing the elbows down and back, squeezing the shoulder blades down and together. Hold 2 seconds."},
+    {name:"Band Diagonal Raise (D2)",muscle:"Cuff / Delts (PNF)",dose:"2 x 10 each",tip:"Anchor the band low on the opposite side. Start with the hand across the front of the opposite hip, then pull up and out diagonally across the body, finishing high and to the side, thumb up. A functional rehab pattern."},
+    {name:"Band Overhead Press (Light)",muscle:"Delts / Cuff",dose:"2 x 10",mw:"band-overhead-press",tip:"Stand on the band, hands at shoulder height. Press gently overhead only as far as comfortable, without flaring the ribs or shrugging. Lower slowly. Only do this once the lighter exercises feel easy and pain-free."},
+];
+
+// =====================================================================
+// DAILY SELECTION - deterministic per calendar day
+// Same 5 all day; new 5 tomorrow. Manual reshuffle adds a salt offset.
+// =====================================================================
+const LS_SALT='tsr_shuffle_salt';   // per-day manual reshuffle counter
+const LS_SALT_DATE='tsr_salt_date';
+
+function getTodayKey(){
+    const d=new Date();
+    return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+// Deterministic day number from the calendar date (days since epoch, local).
+function dayNumber(){
+    const d=new Date();
+    const utcMidnightLocal=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate());
+    return Math.floor(utcMidnightLocal/86400000);
+}
+
+// Seeded PRNG (mulberry32) so the same seed always gives the same order.
+function mulberry32(seed){
+    let a=seed>>>0;
+    return function(){
+        a|=0;a=a+0x6D2B79F5|0;
+        let t=Math.imul(a^a>>>15,1|a);
+        t=t+Math.imul(t^t>>>7,61|t)^t;
+        return ((t^t>>>14)>>>0)/4294967296;
+    };
+}
+
+function seededShuffle(arr,seed){
+    const o=arr.slice();
+    const rnd=mulberry32(seed);
+    for(let i=o.length-1;i>0;i--){
+        const j=Math.floor(rnd()*(i+1));
+        [o[i],o[j]]=[o[j],o[i]];
+    }
+    return o;
+}
+
+function getSalt(){
+    const today=getTodayKey();
+    if(localStorage.getItem(LS_SALT_DATE)!==today){
+        localStorage.setItem(LS_SALT_DATE,today);
+        localStorage.setItem(LS_SALT,'0');
+        return 0;
+    }
+    return parseInt(localStorage.getItem(LS_SALT)||'0',10);
+}
+function bumpSalt(){
+    const today=getTodayKey();
+    const next=getSalt()+1;
+    localStorage.setItem(LS_SALT_DATE,today);
+    localStorage.setItem(LS_SALT,String(next));
+    return next;
+}
+
+function pickTodaysFive(){
+    const seed=(dayNumber()*2654435761 + getSalt()*40503)>>>0;
+    return seededShuffle(EXERCISES,seed).slice(0,5);
+}
+
+// =====================================================================
+// STREAK LOGIC (localStorage, calendar-day based)
+// =====================================================================
+const LS_STREAK='tsr_streak';
+const LS_LAST='tsr_last_workout';
+
+function getStreak(){return parseInt(localStorage.getItem(LS_STREAK)||'0',10);}
+function getLastKey(){return localStorage.getItem(LS_LAST)||'';}
+
+function logWorkout(){
+    const today=getTodayKey();
+    const last=getLastKey();
+    let streak=getStreak();
+    if(last===today){return streak;}
+    const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
+    const yKey=`${yesterday.getFullYear()}-${String(yesterday.getMonth()+1).padStart(2,'0')}-${String(yesterday.getDate()).padStart(2,'0')}`;
+    streak=(last===yKey)?streak+1:1;
+    localStorage.setItem(LS_STREAK,streak);
+    localStorage.setItem(LS_LAST,today);
+    return streak;
+}
+
+function updateStreakDisplay(){
+    const streak=getStreak();
+    const last=getLastKey();
+    const today=getTodayKey();
+    const el=document.getElementById('streak-display');
+    const numEl=document.getElementById('streak-num');
+    const labelEl=document.getElementById('streak-label');
+    if(streak>0){
+        el.classList.remove('hidden');
+        el.style.display='flex';
+        numEl.innerText=streak;
+        const active=last===today;
+        el.style.opacity=active?'1':'0.5';
+        labelEl.innerText=streak===1?'day streak':`day streak${active?' \u{1F4AA}':''}`;
+    }else{
+        el.classList.add('hidden');
+    }
+}
+
+// =====================================================================
+// DONE MODAL (streak confirmation)
+// =====================================================================
+function showRewardModal(streak){
+    const modal=document.getElementById('done-modal');
+    const bigNum=document.getElementById('done-streak-big');
+    const label=document.getElementById('done-streak-label');
+    const msg=document.getElementById('done-msg');
+
+    bigNum.innerText=streak;
+    label.innerText=streak===1?'Day 1 done!':streak+' day streak!';
+    msg.innerText=streak===1
+        ?'Logged for today. Come back tomorrow to start a streak.'
+        :`${streak} days in a row \u2014 lovely consistency. Keep it going.`;
+    modal.classList.remove('hidden');
+}
+
+document.getElementById('done-close-btn').onclick=()=>{
+    document.getElementById('done-modal').classList.add('hidden');
+    updateStreakDisplay();
+};
+
+// =====================================================================
+// HAPTICS
+// =====================================================================
+function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms||50);}catch(e){}}
+
+// =====================================================================
+// RENDER
+// =====================================================================
+function renderExerciseCard(e,label){
+    const c=document.createElement('div');
+    c.className='exercise-card flex flex-col';
+    const row=document.createElement('div');
+    row.className='flex items-center gap-2';
+    row.innerHTML=`
+        <div class="rehab-card-num"><span class="font-mono">${label}</span></div>
+        <div class="flex-1 min-w-0">
+            <span class="rehab-card-name block">${e.name}</span>
+            <span class="rehab-card-muscle block">${e.muscle}</span>
+            <span class="rehab-card-dose block">${e.dose}</span>
+        </div>
+        ${e.mw?`<a href="https://musclewiki.com/exercise/${e.mw}?model=f" target="_blank" rel="noopener" class="rehab-card-mw-btn" title="Watch on MuscleWiki" onclick="event.stopPropagation()">&#9654;</a>`:''}
+        <button class="rehab-card-info-btn" title="How to do this">?</button>
+    `;
+    const tip=document.createElement('div');
+    tip.className='rehab-card-tip';
+    tip.innerText=e.tip||'';
+    c.appendChild(row);
+    c.appendChild(tip);
+
+    row.querySelector('.rehab-card-info-btn').onclick=(ev)=>{
+        ev.stopPropagation();
+        tip.classList.toggle('open');
+    };
+    row.onclick=(ev)=>{
+        if(ev.target.closest('.rehab-card-info-btn')||ev.target.closest('.rehab-card-mw-btn'))return;
+        c.classList.toggle('done');haptic(30);
+    };
+    return c;
+}
+
+function renderToday(){
+    const five=pickTodaysFive();
+    const list=document.getElementById('rehab-exercise-list');
+    list.innerHTML='';
+    five.forEach((e,i)=>{
+        const card=renderExerciseCard(e,i+1);
+        card.style.animationDelay=`${i*0.07}s`;
+        list.appendChild(card);
+    });
+}
+
+document.getElementById('btn-rehab-shuffle').onclick=()=>{
+    bumpSalt();
+    renderToday();
+    haptic(40);
+};
+
+document.getElementById('btn-rehab-done').onclick=()=>{
+    haptic([100,50,100]);
+    const streak=logWorkout();
+    showRewardModal(streak);
+};
+
+// =====================================================================
+// INIT
+// =====================================================================
+updateStreakDisplay();
+renderToday();
+
+}); // end DOMContentLoaded
+</script>
+</body>
+</html>

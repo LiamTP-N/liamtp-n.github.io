@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="current-page" content="jobs">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Job Tracker | Dr. Liam T. Pearson-Noseworthy</title>
+    <meta name="description" content="Daily-updated job board across sport science, biomechanics, data science, health tech, FE/HE teaching, research management, and lab technician roles. Scraped from Jobs.ac.uk, Adzuna, Reed, Indeed, THEunijobs, HigherEdJobs, AcademicWork.ca, and Bluesky.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Job Tracker | Dr. Liam T. Pearson-Noseworthy">
+    <meta property="og:description" content="Daily-updated job board across sport science, biomechanics, data science, health tech, FE/HE teaching, research management, and lab technician roles.">
+    <meta property="og:url" content="https://liamtp-n.github.io/jobs.html">
+    <link rel="canonical" href="https://liamtp-n.github.io/jobs.html">
+    <script src="assets/tailwind.cdn.js"></script>
+    <style>
+        .source-badge { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; }
+        .source-indeed      { background: #1e3a5f; color: #60a5fa; }
+        .source-linkedin    { background: #0d3330; color: #34d399; }
+        .source-jobsac      { background: #1e3350; color: #67e8f9; }
+        .source-bluesky     { background: #0a1a3d; color: #60a5fa; }
+        .source-thejobs     { background: #1a1a3d; color: #a78bfa; }
+        .source-highered    { background: #1a2f1a; color: #86efac; }
+        .source-uaffairs    { background: #2d1a1a; color: #fca5a5; }
+        .source-academicwork { background: #1a2d2a; color: #5eead4; }
+        .source-adzuna      { background: #2d2a1a; color: #fde68a; }
+        .source-reed        { background: #2a1a2d; color: #f0abfc; }
+        .source-greenhouse  { background: #1a3a1a; color: #86efac; }
+        .source-lever       { background: #3a2a1a; color: #fdba74; }
+        .source-ashby       { background: #2a1a3a; color: #c4b5fd; }
+        .source-smartrec    { background: #1a2a3a; color: #7dd3fc; }
+        .source-recruitee   { background: #3a1a2a; color: #f9a8d4; }
+        .source-workable    { background: #1a3a2a; color: #6ee7b7; }
+        .source-orc         { background: #2a1f3a; color: #c4b5fd; }
+        .source-cambridge   { background: #1f2a3a; color: #93c5fd; }
+        .country-badge { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; margin-left: 4px; }
+        .country-uk     { background: #1e3050; color: #93c5fd; }
+        .country-ca     { background: #2d1818; color: #fca5a5; }
+        .cat-badge { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 5px; border-radius: 3px; margin-right: 3px; margin-top: 3px; display: inline-block; }
+        .cat-academic_sport     { background: #1e3050; color: #93c5fd; }
+        .cat-academic_adjacent  { background: #1a2f4a; color: #a5b4fc; }
+        .cat-technician         { background: #2d2418; color: #fcd34d; }
+        .cat-data_science       { background: #1f2937; color: #6ee7b7; }
+        .cat-health_tech        { background: #1a3030; color: #5eead4; }
+        .cat-fe_he_teaching     { background: #2d1a3a; color: #c4b5fd; }
+        .cat-research_mgmt      { background: #1a2d30; color: #67e8f9; }
+        .cat-industry_applied   { background: #3a1a2d; color: #f9a8d4; }
+        .cat-research_postdoc   { background: #1a1a3a; color: #a5b4fc; }
+        .fit-score { font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 4px; display: inline-block; min-width: 36px; text-align: center; }
+        .fit-high   { background: #064e3b; color: #6ee7b7; }
+        .fit-med    { background: #1e3a5f; color: #93c5fd; }
+        .fit-low    { background: #374151; color: #9ca3af; }
+        th.sortable { cursor: pointer; user-select: none; }
+        th.sortable:hover { color: #60a5fa; }
+        th.sorted { color: #60a5fa; }
+        .filter-active { background: #1e40af !important; color: #fff !important; border-color: #1e40af !important; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-between">
+
+    <nav id="main-nav"></nav>
+
+    <header class="pt-28 pb-8 px-4 bg-gradient-to-br from-slate-900 to-slate-800 animate-fade-in">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-slate-100 tracking-tight mb-2">
+                <span class="bg-gradient-to-r from-blue-500 to-cyan-500 text-transparent bg-clip-text">Job Tracker</span>
+            </h1>
+            <p class="text-slate-400 text-sm mb-6">UK &amp; Canada &middot; broadened across sport science, biomechanics, data science, health tech, FE/HE teaching, research management, and lab technician roles &middot; scraped twice daily at 07:00 and 13:00 UTC. Showing roles posted in the last 20 days, newest first.</p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-6">
+                <div class="bg-slate-800 border border-slate-700 rounded-lg p-4">
+                    <div class="text-2xl font-extrabold text-blue-400" id="stat-total">-</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Total Jobs</div>
+                </div>
+                <div class="bg-slate-800 border border-slate-700 rounded-lg p-4">
+                    <div class="text-2xl font-extrabold text-blue-400" id="stat-today">-</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Added Today</div>
+                </div>
+                <div class="bg-slate-800 border border-slate-700 rounded-lg p-4">
+                    <div class="text-2xl font-extrabold text-slate-400 text-xs pt-1" id="stat-updated">-</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Last Scraped</div>
+                </div>
+            </div>
+            <p id="stale-warning" role="status" class="hidden text-xs text-amber-400 mb-6 -mt-3"></p>
+
+            
+            <div class="flex flex-wrap gap-2 items-center mb-3">
+                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold mr-1">Country:</span>
+                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-country="all">All</button>
+                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="uk">UK</button>
+                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="canada">Canada</button>
+            </div>
+
+            
+            <div class="flex flex-wrap gap-2 items-center mb-3">
+                <select id="source-filter" aria-label="Filter by source" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 bg-slate-800 text-slate-300 focus:outline-none focus:border-blue-500">
+                    <option value="all">All sources</option>
+                    <option value="Jobs.ac.uk">Jobs.ac.uk</option>
+                    <option value="Adzuna">Adzuna</option>
+                    <option value="Reed">Reed</option>
+                    <option value="Indeed">Indeed</option>
+                    <option value="Greenhouse">Greenhouse (industry)</option>
+                    <option value="Lever">Lever (industry)</option>
+                    <option value="Ashby">Ashby (industry)</option>
+                    <option value="SmartRecruiters">SmartRecruiters (industry, F1)</option>
+                    <option value="Recruitee">Recruitee (industry)</option>
+                    <option value="Workable">Workable (industry)</option>
+                    <option value="Oracle ORC">University ATS (Oracle)</option>
+                    <option value="Cambridge">Cambridge</option>
+                    <option value="THEunijobs">THEunijobs</option>
+                    <option value="HigherEdJobs">HigherEdJobs</option>
+                    <option value="AcademicWork">AcademicWork.ca (CAUT)</option>
+                    <option value="Bluesky">Bluesky</option>
+                </select>
+                <select id="minfit-filter" aria-label="Minimum fit score" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 bg-slate-800 text-slate-300 focus:outline-none focus:border-blue-500">
+                    <option value="0">Any fit score</option>
+                    <option value="20">Fit &ge; 20</option>
+                    <option value="40">Fit &ge; 40</option>
+                    <option value="60">Fit &ge; 60</option>
+                    <option value="80">Fit &ge; 80</option>
+                </select>
+                <select id="minsalary-filter" aria-label="Minimum salary" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 bg-slate-800 text-slate-300 focus:outline-none focus:border-blue-500">
+                    <option value="0">Any salary</option>
+                    <option value="39999">&pound;39,999+ (incl. unstated)</option>
+                    <option value="39999s">&pound;39,999+ (stated only)</option>
+                    <option value="49999">&pound;49,999+ (incl. unstated)</option>
+                    <option value="49999s">&pound;49,999+ (stated only)</option>
+                </select>
+                <input id="search" type="text" aria-label="Search jobs by title or organisation" placeholder="Search title or organisation..." class="px-3 py-1.5 rounded-lg text-xs border border-slate-600 bg-slate-800 text-slate-300 placeholder-slate-400 focus:outline-none focus:border-blue-500 flex-1 min-w-[180px]">
+            </div>
+
+            
+            <div class="flex flex-wrap gap-2 items-center mb-2">
+                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold mr-1">Category:</span>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-cat="all">All</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="academic_sport">Academic - Sport/Biomech</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="academic_adjacent">Academic - Adjacent</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="research_postdoc">Postdoc / Fellow</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="technician">Technician / RSE</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="data_science">Data / ML</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="health_tech">Health Tech</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="fe_he_teaching">FE/HE Teaching</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="research_mgmt">Research Mgmt</button>
+                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="industry_applied">Industry / Applied</button>
+            </div>
+            <p class="text-xs text-slate-400 mb-4">Fit score weights multi-category roles higher. Default sort is newest first; tap Fit to sort by score.</p>
+        </div>
+    </header>
+
+    <main class="flex-1 px-4 py-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="overflow-x-auto rounded-lg border border-slate-700">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="bg-slate-800 text-slate-400 text-xs uppercase tracking-wider">
+                            <th class="sortable px-4 py-3 text-left" data-col="fit_score">Fit <span class="sort-arrow">&#8597;</span></th>
+                            <th class="sortable px-4 py-3 text-left" data-col="title">Role <span class="sort-arrow">&#8597;</span></th>
+                            <th class="sortable px-4 py-3 text-left hidden md:table-cell" data-col="organisation">Organisation <span class="sort-arrow">&#8597;</span></th>
+                            <th class="sortable px-4 py-3 text-left hidden sm:table-cell" data-col="salary_max">Salary <span class="sort-arrow">&#8597;</span></th>
+                            <th class="sortable px-4 py-3 text-left" data-col="source">Source <span class="sort-arrow">&#8597;</span></th>
+                            <th class="sortable px-4 py-3 text-left sorted" data-col="date_posted">Posted <span class="sort-arrow">&#8595;</span></th>
+                        </tr>
+                    </thead>
+                    <tbody id="jobs-body">
+                        <tr><td colspan="6" class="px-4 py-12 text-center text-slate-400 text-sm">Loading jobs.json...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            
+            <div id="load-more-wrap" class="hidden mt-4 text-center">
+                <button id="load-more-btn" class="px-6 py-2.5 rounded-lg text-sm font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 hover:bg-slate-800 transition">
+                    Show more jobs
+                </button>
+                <p id="load-more-count" class="text-xs text-slate-400 mt-2"></p>
+            </div>
+
+            <div class="mt-8 p-5 bg-slate-800 border border-slate-700 rounded-lg">
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Live Search Links (always current)</p>
+                <div class="flex flex-wrap gap-2">
+                    <a href="https://www.jobs.ac.uk/search/?keywords=sport+science&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Sport Science</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=biomechanics&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Biomechanics</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=research+software+engineer&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - RSE</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=data+scientist&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Data Scientist</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=digital+health&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Digital Health</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=lecturer&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Lecturer</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=research+manager&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Research Manager</a>
+                    <a href="https://www.jobs.ac.uk/search/?keywords=laboratory+technician&sort=date" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Jobs.ac.uk - Lab Tech</a>
+                    <a href="https://www.adzuna.co.uk/search?q=sport+science" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Adzuna UK</a>
+                    <a href="https://www.adzuna.ca/search?q=kinesiology" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Adzuna Canada</a>
+                    <a href="https://www.universityaffairs.ca/search-jobs/" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">University Affairs (browse)</a>
+                    <a href="https://www.academicwork.ca/" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">AcademicWork.ca</a>
+                    <a href="https://www.timeshighereducation.com/unijobs/listings/canada/" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">THEunijobs - Canada</a>
+                    <a href="https://www.higheredjobs.com/faculty/search.cfm?JobCat=161" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">HigherEdJobs - Kinesiology</a>
+                    <a href="https://bsky.app/profile/jobsinsportscience.bsky.social" target="_blank" rel="noopener" class="text-xs px-3 py-1.5 rounded border border-slate-600 text-slate-400 hover:border-blue-500 hover:text-blue-400 transition">Bluesky - Jobs in Sport Science</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="main-footer"></footer>
+
+    <script src="assets/js/includes.js" defer></script>
+    <script>
+    const MAX_AGE_DAYS = 20;
+    const PAGE_SIZE = 30;
+
+    let allJobs = [];
+    let sortCol = 'date_posted';
+    let sortDir = 1;
+    let searchTerm = '';
+    let sourceFilter = 'all';
+    let countryFilter = 'all';
+    let categoryFilter = 'all';
+    let minFit = 0;
+    // Salary filter. `minSalary` is the threshold in GBP; `salaryStatedOnly`
+    // decides what happens to a job with no published figure. Default is to
+    // SHOW unstated jobs, because most sources publish no salary at all and
+    // hiding them would quietly remove most of the board.
+    let minSalary = 0;
+    let salaryStatedOnly = false;
+    let visibleCount = PAGE_SIZE;
+
+    const CATEGORY_LABELS = {
+        academic_sport:     'Acad-Sport',
+        academic_adjacent:  'Acad-Adj',
+        research_postdoc:   'Postdoc',
+        technician:         'Tech/RSE',
+        data_science:       'Data/ML',
+        health_tech:        'HealthTech',
+        fe_he_teaching:     'Teaching',
+        research_mgmt:      'Res-Mgmt',
+        industry_applied:   'Industry',
+    };
+
+    function escHtml(str) {
+        if (str === null || str === undefined) return '';
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function safeUrl(u) {
+        if (!u) return '#';
+        try {
+            const parsed = new URL(u, window.location.href);
+            if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
+                return parsed.href;
+            }
+        } catch (e) {  }
+        return '#';
+    }
+
+    function matchesCategory(j, cat) {
+        if (cat === 'all') return true;
+        const cats = j.categories || [];
+        return cats.includes(cat);
+    }
+
+    function matchesCountry(j, filter) {
+        if (filter === 'all') return true;
+        const c = (j.country || '').toLowerCase();
+        if (filter === 'canada') return c === 'canada';
+        return c === 'uk' || c === '' || !j.country;
+    }
+
+    function deduplicateJobs(jobs) {
+        const seen = new Map();
+        const out = [];
+        jobs.forEach(j => {
+            const key = `${(j.title || '').trim().toLowerCase()}|${(j.organisation || '').trim().toLowerCase()}|${(j.source || '').trim().toLowerCase()}`;
+            if (seen.has(key)) {
+                const existing = seen.get(key);
+                const merged = new Set([...(existing.categories || []), ...(j.categories || [])]);
+                existing.categories = Array.from(merged);
+                
+                if ((j.fit_score || 0) > (existing.fit_score || 0)) existing.fit_score = j.fit_score;
+                return;
+            }
+            seen.set(key, j);
+            out.push(j);
+        });
+        return out;
+    }
+
+    // Local date-only helper (audit FE1): job dates are "YYYY-MM-DD" strings, and
+    // new Date("YYYY-MM-DD") parses as UTC midnight. Comparing that to a local
+    // `new Date()` can shift the day boundary by one in negative-UTC zones, so we
+    // compare date-only strings built in local time instead. (Nil effect for a UK
+    // viewer; correct everywhere.)
+    function localDateStr(dt) {
+        const y = dt.getFullYear();
+        const m = String(dt.getMonth() + 1).padStart(2, '0');
+        const d = String(dt.getDate()).padStart(2, '0');
+        return `${y}-${m}-${d}`;
+    }
+
+    function isRecent(dateStr) {
+        if (!dateStr) return false;
+        const cutoff = new Date();
+        cutoff.setDate(cutoff.getDate() - MAX_AGE_DAYS);
+        return dateStr.slice(0, 10) >= localDateStr(cutoff);
+    }
+
+    function isToday(d) {
+        if (!d) return false;
+        return d.slice(0, 10) === localDateStr(new Date());
+    }
+
+    function fmtDate(d) {
+        if (!d) return '-';
+        const p = new Date(d);
+        if (isNaN(p)) return d;
+        return p.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: '2-digit' });
+    }
+
+    function srcClass(s) {
+        if (!s) return '';
+        const l = s.toLowerCase();
+        if (l.includes('indeed'))              return 'source-indeed';
+        if (l.includes('linkedin'))            return 'source-linkedin';
+        if (l.includes('jobs.ac'))             return 'source-jobsac';
+        if (l.includes('bluesky') || l.includes('bsky')) return 'source-bluesky';
+        if (l.includes('thejobs') || l.includes('unijobs') || l.includes('times higher')) return 'source-thejobs';
+        if (l.includes('highered'))            return 'source-highered';
+        if (l.includes('university affairs'))  return 'source-uaffairs';
+        if (l.includes('academicwork') || l.includes('academic work')) return 'source-academicwork';
+        if (l.includes('adzuna'))              return 'source-adzuna';
+        if (l.includes('reed'))                return 'source-reed';
+        if (l.includes('greenhouse'))          return 'source-greenhouse';
+        if (l.includes('lever'))               return 'source-lever';
+        if (l.includes('ashby'))               return 'source-ashby';
+        if (l.includes('smartrecruiters'))     return 'source-smartrec';
+        if (l.includes('recruitee'))           return 'source-recruitee';
+        if (l.includes('workable'))            return 'source-workable';
+        if (l.includes('oracle') || l.includes('orc')) return 'source-orc';
+        if (l.includes('cambridge'))           return 'source-cambridge';
+        return '';
+    }
+
+    function countryBadgeHtml(j) {
+        const c = (j.country || '').toLowerCase();
+        if (c === 'canada') return '<span class="country-badge country-ca">CA</span>';
+        if (c === 'uk')     return '<span class="country-badge country-uk">UK</span>';
+        return '';
+    }
+
+    function categoryBadgesHtml(j) {
+        const cats = j.categories || [];
+        if (!cats.length) return '';
+        return cats.map(c =>
+            `<span class="cat-badge cat-${escHtml(c)}">${escHtml(CATEGORY_LABELS[c] || c)}</span>`
+        ).join('');
+    }
+
+    function fitScoreHtml(j) {
+        const s = j.fit_score || 0;
+        let cls = 'fit-low';
+        if (s >= 60) cls = 'fit-high';
+        else if (s >= 30) cls = 'fit-med';
+        return `<span class="fit-score ${cls}">${s}</span>`;
+    }
+
+    // Salary cell. `salary_max` is the top of the advertised range, normalised
+    // to annual GBP by the scraper; null means the advert did not state one.
+    // Only Jobs.ac.uk, Adzuna (UK) and Reed publish a figure, so a blank here
+    // means "not stated", never "low paid".
+    function salaryHtml(j) {
+        const hi = j.salary_max;
+        if (hi === null || hi === undefined) {
+            return `<span class="text-slate-400 text-xs italic" title="This source does not publish a salary">not stated</span>`;
+        }
+        const lo = (j.salary_min === null || j.salary_min === undefined) ? hi : j.salary_min;
+        const fmt = n => '£' + Math.round(n / 1000) + 'k';
+        const label = lo === hi ? fmt(hi) : `${fmt(lo)}-${fmt(hi)}`;
+        const cls = hi >= 39999 ? 'text-emerald-400' : 'text-slate-400';
+        return `<span class="${cls} text-xs font-semibold" title="${escHtml(j.salary_text || '')}">${label}</span>`;
+    }
+
+    // Threshold test, using the agreed rule: a RANGE passes when its TOP clears
+    // the threshold, so a £38,249-£45,413 spine point is not filtered out on
+    // its starting salary alone.
+    function matchesSalary(j) {
+        if (!minSalary) return true;
+        const hi = j.salary_max;
+        if (hi === null || hi === undefined) return !salaryStatedOnly;
+        return hi >= minSalary;
+    }
+
+    function getFilteredJobs() {
+        let jobs = allJobs.filter(j => {
+            if (!isRecent(j.date_posted)) return false;
+            if (!matchesCountry(j, countryFilter)) return false;
+            if (sourceFilter !== 'all' && j.source !== sourceFilter) return false;
+            if (!matchesCategory(j, categoryFilter)) return false;
+            if ((j.fit_score || 0) < minFit) return false;
+            if (!matchesSalary(j)) return false;
+            const hay = `${j.title} ${j.organisation} ${j.type}`.toLowerCase();
+            if (searchTerm && !hay.includes(searchTerm)) return false;
+            return true;
+        });
+
+        jobs.sort((a, b) => {
+            let va = a[sortCol], vb = b[sortCol];
+            if (sortCol === 'date_posted') {
+                va = va ? new Date(va).getTime() : 0;
+                vb = vb ? new Date(vb).getTime() : 0;
+            } else if (sortCol === 'fit_score') {
+                va = a.fit_score || 0;
+                vb = b.fit_score || 0;
+                
+                if (va === vb) {
+                    const da = a.date_posted ? new Date(a.date_posted).getTime() : 0;
+                    const db = b.date_posted ? new Date(b.date_posted).getTime() : 0;
+                    return da < db ? sortDir : da > db ? -sortDir : 0;
+                }
+            } else if (sortCol === 'salary_max') {
+                // Unstated sorts to the bottom in both directions, because a
+                // missing figure is unknown rather than zero and should not
+                // masquerade as the lowest-paid job on the board.
+                const na = a.salary_max, nb = b.salary_max;
+                const ma = (na === null || na === undefined);
+                const mb = (nb === null || nb === undefined);
+                if (ma && mb) return 0;
+                if (ma) return 1;
+                if (mb) return -1;
+                return na < nb ? sortDir : na > nb ? -sortDir : 0;
+            } else {
+                va = (va || '').toString().toLowerCase();
+                vb = (vb || '').toString().toLowerCase();
+            }
+            return va < vb ? sortDir : va > vb ? -sortDir : 0;
+        });
+
+        return jobs;
+    }
+
+    function renderTable() {
+        const jobs = getFilteredJobs();
+        const page = jobs.slice(0, visibleCount);
+        const tbody = document.getElementById('jobs-body');
+
+        if (!jobs.length) {
+            tbody.innerHTML = `<tr><td colspan="6" class="px-4 py-12 text-center text-slate-400 text-sm">No jobs match this filter.</td></tr>`;
+            updateLoadMore(0, 0);
+            updateStats();
+            return;
+        }
+
+        tbody.innerHTML = page.map(j => {
+            return `<tr class="border-b border-slate-700/50 hover:bg-slate-800/60 transition-colors">
+                <td class="px-4 py-3 whitespace-nowrap align-top">${fitScoreHtml(j)}</td>
+                <td class="px-4 py-3">
+                    <div>
+                        <a href="${escHtml(safeUrl(j.url))}" target="_blank" rel="noopener"
+                           class="font-semibold text-slate-200 hover:text-blue-400 transition-colors text-sm">${escHtml(j.title)}</a>
+                        ${isToday(j.date_posted) ? `<span class="ml-2 text-xs bg-blue-600/30 text-blue-400 px-2 py-0.5 rounded font-semibold">New</span>` : ''}
+                        ${j.type ? `<div class="text-xs text-slate-400 mt-0.5">${escHtml(j.type)}</div>` : ''}
+                        <div class="mt-1">${categoryBadgesHtml(j)}</div>
+                    </div>
+                </td>
+                <td class="px-4 py-3 text-slate-400 text-xs hidden md:table-cell align-top">${escHtml(j.organisation) || '-'}</td>
+                <td class="px-4 py-3 whitespace-nowrap hidden sm:table-cell align-top">${salaryHtml(j)}</td>
+                <td class="px-4 py-3 whitespace-nowrap align-top">
+                    <span class="source-badge ${srcClass(j.source)}">${escHtml(j.source) || '-'}</span>${countryBadgeHtml(j)}
+                </td>
+                <td class="px-4 py-3 text-slate-400 text-xs whitespace-nowrap align-top">${fmtDate(j.date_posted)}</td>
+            </tr>`;
+        }).join('');
+
+        updateLoadMore(page.length, jobs.length);
+        updateStats();
+    }
+
+    function updateLoadMore(shown, total) {
+        const wrap = document.getElementById('load-more-wrap');
+        const countEl = document.getElementById('load-more-count');
+        if (shown < total) {
+            wrap.classList.remove('hidden');
+            countEl.textContent = `Showing ${shown} of ${total} jobs`;
+        } else {
+            wrap.classList.add('hidden');
+        }
+    }
+
+    function updateStats() {
+        const recent = allJobs.filter(j => isRecent(j.date_posted));
+        document.getElementById('stat-total').textContent = recent.length;
+        document.getElementById('stat-today').textContent = recent.filter(j => isToday(j.date_posted)).length;
+    }
+
+    async function loadJobs() {
+        try {
+            const res = await fetch('scraper/jobs.json', { cache: 'no-cache' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            allJobs = deduplicateJobs(data.jobs || []);
+            let upd = 'Never';
+            const updDate = data.last_updated ? new Date(data.last_updated) : null;
+            if (updDate && !isNaN(updDate)) {
+                const hrs = Math.max(0, Math.floor((Date.now() - updDate.getTime()) / 3600000));
+                const age = hrs < 1 ? 'just now' : hrs < 48 ? hrs + 'h ago' : Math.floor(hrs / 24) + 'd ago';
+                upd = updDate.toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' · ' + age;
+                if (hrs > 36) {
+                    const warn = document.getElementById('stale-warning');
+                    warn.textContent = "Heads up: the listings haven't refreshed since " +
+                        updDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) +
+                        " — the scraper may have stalled.";
+                    warn.classList.remove('hidden');
+                }
+            }
+            document.getElementById('stat-updated').textContent = upd;
+            const recent = allJobs.filter(j => isRecent(j.date_posted));
+            if (!recent.length) {
+                document.getElementById('jobs-body').innerHTML =
+                    `<tr><td colspan="6" class="px-4 py-12 text-center text-slate-400 text-sm">No jobs in the last ${MAX_AGE_DAYS} days - check back after the next scrape (07:00 / 13:00 UTC).</td></tr>`;
+            } else {
+                renderTable();
+            }
+        } catch (e) {
+            const tbody = document.getElementById('jobs-body');
+            tbody.innerHTML = `<tr><td colspan="6" class="px-4 py-12 text-center text-slate-400 text-sm">Couldn't load the job list right now — try again shortly.<br><span class="text-xs text-slate-400" id="err-msg"></span></td></tr>`;
+            const errEl = document.getElementById('err-msg');
+            if (errEl) errEl.textContent = /^HTTP \d+$/.test(e.message) ? 'Server responded: ' + e.message : '';
+            console.error('loadJobs failed:', e);
+        }
+        updateStats();
+    }
+
+    document.getElementById('search').addEventListener('input', e => {
+        searchTerm = e.target.value.toLowerCase().trim();
+        visibleCount = PAGE_SIZE;
+        renderTable();
+    });
+
+    document.getElementById('source-filter').addEventListener('change', e => {
+        sourceFilter = e.target.value;
+        visibleCount = PAGE_SIZE;
+        renderTable();
+    });
+
+    document.getElementById('minfit-filter').addEventListener('change', e => {
+        minFit = parseInt(e.target.value, 10) || 0;
+        visibleCount = PAGE_SIZE;
+        renderTable();
+    });
+
+    document.getElementById('minsalary-filter').addEventListener('change', e => {
+        // Values are either "0", "39999" or "39999s"; the trailing "s" means
+        // stated-only, so unstated salaries are excluded rather than shown.
+        const v = e.target.value;
+        salaryStatedOnly = v.endsWith('s');
+        minSalary = parseInt(v, 10) || 0;
+        visibleCount = PAGE_SIZE;
+        renderTable();
+    });
+
+    document.querySelectorAll('.country-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.country-btn').forEach(b => b.classList.remove('filter-active'));
+            btn.classList.add('filter-active');
+            countryFilter = btn.dataset.country;
+            visibleCount = PAGE_SIZE;
+            renderTable();
+        });
+    });
+
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('filter-active'));
+            btn.classList.add('filter-active');
+            categoryFilter = btn.dataset.cat;
+            visibleCount = PAGE_SIZE;
+            renderTable();
+        });
+    });
+
+    document.getElementById('load-more-btn').addEventListener('click', () => {
+        visibleCount += PAGE_SIZE;
+        renderTable();
+    });
+
+    document.querySelectorAll('th.sortable').forEach(th => {
+        th.addEventListener('click', () => {
+            const col = th.dataset.col;
+            sortDir = sortCol === col ? sortDir * -1 : 1;
+            sortCol = col;
+            document.querySelectorAll('th.sortable').forEach(t => {
+                t.classList.remove('sorted');
+                t.querySelector('.sort-arrow').innerHTML = '&#8597;';
+            });
+            th.classList.add('sorted');
+            th.querySelector('.sort-arrow').innerHTML = sortDir === 1 ? '&#8595;' : '&#8593;';
+            visibleCount = PAGE_SIZE;
+            renderTable();
+        });
+    });
+
+    loadJobs();
+    </script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="current-page" content="strength">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Just Enough: a starter strength programme for older adults | The Older Adult Strength Resource</title>
+    <meta name="description" content="Just Enough is a friendly, low-pressure way for older adults to find out how little strength training it takes to start getting stronger.">
+    <link rel="canonical" href="https://liamtp-n.gitlab.io/older-adult-strength-resource/">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <script src="/assets/tailwind.cdn.js"></script>
+    <style>
+        @keyframes pulse-ring-green { 0% { box-shadow: 0 0 0 0 rgba(34,197,94,.6); } 70% { box-shadow: 0 0 0 14px rgba(34,197,94,0); } 100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); } }
+        @keyframes pulse-ring-orange { 0% { box-shadow: 0 0 0 0 rgba(249,115,22,.6); } 70% { box-shadow: 0 0 0 14px rgba(249,115,22,0); } 100% { box-shadow: 0 0 0 0 rgba(249,115,22,0); } }
+        .pulse-green { animation: pulse-ring-green 2s infinite; }
+        .pulse-orange { animation: pulse-ring-orange 2s infinite; }
+        @keyframes pulse-ring-blue { 0% { box-shadow: 0 0 0 0 rgba(59,130,246,.6); } 70% { box-shadow: 0 0 0 14px rgba(59,130,246,0); } 100% { box-shadow: 0 0 0 0 rgba(59,130,246,0); } }
+        .pulse-blue { animation: pulse-ring-blue 2s infinite; }
+        @keyframes arrow-glow { 0%, 100% { opacity: 1; filter: drop-shadow(0 0 2px rgba(34,197,94,.5)); } 50% { opacity: .65; filter: drop-shadow(0 0 8px rgba(34,197,94,1)); } }
+        .arrow-pulse { animation: arrow-glow 1.6s ease-in-out infinite; }
+        @media (prefers-reduced-motion: reduce) { .pulse-green, .pulse-orange, .pulse-blue, .arrow-pulse { animation: none; } }
+        .name-gradient {
+            background: linear-gradient(to right, #60a5fa, #22d3ee, #34d399);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-between">
+
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-blue-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>
+
+    <nav id="main-nav" aria-label="Liam Pearson-Noseworthy"></nav>
+
+    <main id="main" tabindex="-1" class="flex-1">
+
+    <!-- A. WHAT JUST ENOUGH IS -->
+    <header class="pt-20 pb-7 px-4 bg-gradient-to-br from-slate-900 to-slate-800" aria-label="Introduction">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-6 md:gap-8 items-center">
+            <div class="md:col-span-7 md:text-left text-center animate-fade-in">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-green-400 mb-3 border border-green-500/30 px-3 py-1 rounded-full">Planned for January 2027</span>
+                <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-3 leading-tight">
+                    <span class="name-gradient"><em>"Just Enough"</em></span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 font-medium mb-4">A starter strength programme for older adults</p>
+                <p class="text-base md:text-lg text-slate-400 mb-5 max-w-3xl md:mx-0 mx-auto leading-relaxed">A little strength is a good start. A friendly, low-pressure way to find out how little it takes to start getting stronger, whatever your age and wherever you're starting from.</p>
+                <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+<a href="#take-part" class="inline-flex items-center gap-2 bg-green-700 hover:bg-green-600 text-white px-7 py-3.5 rounded-lg text-lg font-bold tracking-wide transition-colors shadow-md pulse-green border border-black [-webkit-text-stroke:2px_#000] [text-shadow:0_0_8px_rgba(0,0,0,0.85),0_2px_4px_rgba(0,0,0,0.9)] [paint-order:stroke_fill]">I'd like to take part</a>
+                    <a href="#get-involved" class="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-600 text-white px-7 py-3.5 rounded-lg text-lg font-bold tracking-wide transition-colors shadow-md pulse-blue border border-black [-webkit-text-stroke:2px_#000] [text-shadow:0_0_8px_rgba(0,0,0,0.85),0_2px_4px_rgba(0,0,0,0.9)] [paint-order:stroke_fill]">Host this at your gym</a>
+                </div>
+            </div>
+            <div class="md:col-span-5">
+                <figure class="rounded-2xl bg-slate-800 border border-slate-700 shadow-xl p-6 max-w-md mx-auto animate-fade-in">
+                    <svg viewBox="0 40 360 190" role="img" aria-label="Illustration: six steps rising from left to right, one step for each week of the programme." class="w-full h-auto">
+                        <defs>
+                            <linearGradient id="stepGrad" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0" stop-color="#60a5fa"/><stop offset="0.55" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="8"   y="170" width="48" height="50"  rx="8" fill="url(#stepGrad)"/>
+                        <rect x="66"  y="150" width="48" height="70"  rx="8" fill="url(#stepGrad)"/>
+                        <rect x="124" y="128" width="48" height="92"  rx="8" fill="url(#stepGrad)"/>
+                        <rect x="182" y="104" width="48" height="116" rx="8" fill="url(#stepGrad)"/>
+                        <rect x="240" y="78"  width="48" height="142" rx="8" fill="url(#stepGrad)"/>
+                        <rect x="298" y="50"  width="48" height="170" rx="8" fill="url(#stepGrad)"/>
+                        <g fill="#0f172a" font-size="22" font-weight="800" text-anchor="middle" font-family="system-ui, sans-serif">
+                            <text x="32"  y="209">1</text><text x="90"  y="209">2</text><text x="148" y="209">3</text>
+                            <text x="206" y="209">4</text><text x="264" y="209">5</text><text x="322" y="209">6</text>
+                        </g>
+                    </svg>
+                    <figcaption class="mt-3 text-center text-sm text-slate-400"><strong class="block text-slate-100 text-base">One step a week</strong>Start small. Build at your own pace.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-8 px-4 bg-slate-800 border-y border-slate-700" id="what" aria-labelledby="h-what">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h2 id="h-what" class="text-2xl md:text-3xl font-bold text-slate-100 mb-3">How much, is <em>Just Enough</em>?</h2>
+                <div class="space-y-3 text-slate-400 leading-relaxed">
+                    <p>Just Enough is a short, supervised starter programme of strength training for people in later life who haven't done any, or haven't for a long time. It's built on one idea from a PhD called "How much is just enough": a little goes a long way, and starting small beats not starting at all.</p>
+                    <p>It's for people who feel gyms aren't for them. You don't need to be fit, you don't need to be confident, and nobody expects you to know what you're doing.</p>
+                </div>
+                <div class="mt-5">
+                    <div class="rounded-2xl bg-slate-900 border border-blue-500/30 shadow-xl p-6">
+                    <p class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-2">The message</p>
+                    <p class="text-2xl md:text-3xl font-extrabold tracking-tight leading-tight mb-3"><span class="name-gradient">A little is a start, more is better.</span></p>
+                    <p class="text-slate-400 leading-relaxed">Just Enough is a first step towards the UK guidance of strength activities on at least two days a week, not a replacement for it.</p>
+                </div>
+                </div>
+            </div>
+            <img src="images/older-man-barbell.jpg" width="1536" height="1024" loading="lazy" alt="An older man in a gym getting ready to lift a barbell from the floor." class="w-full h-auto aspect-[3/2] object-cover rounded-2xl border border-slate-700 shadow-xl">
+        </div>
+    </section>
+
+    <!-- B. THE FUN STUFF -->
+    <section class="py-8 px-4 bg-slate-900" id="how" aria-labelledby="h-how">
+        <div class="max-w-7xl mx-auto">
+            <h2 id="h-how" class="text-2xl md:text-3xl font-bold text-slate-100 mb-3">What taking part is like</h2>
+            <p class="text-slate-400 leading-relaxed mb-6 max-w-3xl">A friendly induction, then one short session a week. Here's how it will work.</p>
+            <div class="rounded-2xl bg-slate-800 border border-slate-700 p-6">
+                <ol class="grid gap-0 lg:grid-cols-5 lg:gap-4" role="list">
+                    <li class="relative pl-12 pb-6 lg:pl-0 lg:pb-0 lg:pt-12">
+                        <span class="lg:hidden absolute left-4 top-8 -bottom-0 w-px bg-slate-600" aria-hidden="true"></span><span class="hidden lg:block absolute top-4 left-10 -right-4 h-px bg-slate-600" aria-hidden="true"></span>
+                        <span class="absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-blue-400 to-green-400 text-sm font-bold text-slate-900" aria-hidden="true">1</span>
+                        <span class="block text-xs font-bold uppercase tracking-widest text-orange-400 mb-1">Before you start</span>
+                        <h4 class="font-bold text-slate-100">Check you're ready</h4><p class="text-slate-400 text-sm leading-relaxed">A short set of health questions. If you answer yes to any, you'll be asked to have a word with your GP first.</p>
+                    </li>
+                    <li class="relative pl-12 pb-6 lg:pl-0 lg:pb-0 lg:pt-12">
+                        <span class="lg:hidden absolute left-4 top-8 -bottom-0 w-px bg-slate-600" aria-hidden="true"></span><span class="hidden lg:block absolute top-4 left-10 -right-4 h-px bg-slate-600" aria-hidden="true"></span>
+                        <span class="absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-blue-400 to-green-400 text-sm font-bold text-slate-900" aria-hidden="true">2</span>
+                        <span class="block text-xs font-bold uppercase tracking-widest text-orange-400 mb-1">Before you start</span>
+                        <h4 class="font-bold text-slate-100">Get shown the ropes</h4><p class="text-slate-400 text-sm leading-relaxed">A friendly induction at a host gym, so you know how to set up the machine and what a moderate weight feels like.</p>
+                    </li>
+                    <li class="relative pl-12 pb-6 lg:pl-0 lg:pb-0 lg:pt-12">
+                        <span class="lg:hidden absolute left-4 top-8 -bottom-0 w-px bg-slate-600" aria-hidden="true"></span><span class="hidden lg:block absolute top-4 left-10 -right-4 h-px bg-slate-600" aria-hidden="true"></span>
+                        <span class="absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-blue-400 to-green-400 text-sm font-bold text-slate-900" aria-hidden="true">3</span>
+                        <span class="block text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Week 1</span>
+                        <h4 class="font-bold text-slate-100">Find your weight</h4><p class="text-slate-400 text-sm leading-relaxed">Learn the machine and find your weight. Don't worry about getting it perfect.</p>
+                    </li>
+                    <li class="relative pl-12 pb-6 lg:pl-0 lg:pb-0 lg:pt-12">
+                        <span class="lg:hidden absolute left-4 top-8 -bottom-0 w-px bg-slate-600" aria-hidden="true"></span><span class="hidden lg:block absolute top-4 left-10 -right-4 h-px bg-slate-600" aria-hidden="true"></span>
+                        <span class="absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-blue-400 to-green-400 text-sm font-bold text-slate-900" aria-hidden="true">4</span>
+                        <span class="block text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Weeks 2 to 5</span>
+                        <h4 class="font-bold text-slate-100">Same again</h4><p class="text-slate-400 text-sm leading-relaxed">Same session, same weight, every week. In our study, strength and everyday function were already higher on average by week three. It may start to feel easier, and that's normal.</p>
+                    </li>
+                    <li class="relative pl-12 pb-6 lg:pl-0 lg:pb-0 lg:pt-12">
+                        
+                        <span class="absolute left-0 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-blue-400 to-green-400 text-sm font-bold text-slate-900" aria-hidden="true">5</span>
+                        <span class="block text-xs font-bold uppercase tracking-widest text-blue-400 mb-1">Week 6</span>
+                        <h4 class="font-bold text-slate-100">Take stock</h4><p class="text-slate-400 text-sm leading-relaxed">Same again, then take stock. Is getting out of a chair easier? Can you walk further without stopping?</p>
+                    </li>
+                    </ol>
+                <p class="text-slate-400 leading-relaxed mt-5 pt-5 border-t border-slate-700">Try to go on the same day and time each week. We did in the study, and it helps to make it a habit.</p>
+            </div>
+
+            <div id="six-weeks" class="grid md:grid-cols-2 gap-6 items-stretch mt-8">
+                <div class="flex flex-col gap-4">
+                    <h3 class="text-xl md:text-2xl font-bold text-slate-100">What a session looks like</h3>
+                    <p class="text-slate-400 leading-relaxed">One session a week. For about six weeks, roughly 30 to 40 minutes, built around the leg press with a few simple optional moves.</p>
+                    <div class="relative h-56 md:h-auto md:flex-1 md:min-h-64 rounded-2xl border border-slate-700 shadow-xl overflow-hidden">
+                        <img src="images/older-woman-leg-press.jpg" width="1200" height="800" loading="lazy" alt="An older woman using a seated leg press machine in a gym." class="absolute inset-0 w-full h-full object-cover object-top">
+                    </div>
+                </div>
+                <div class="rounded-2xl bg-slate-800 border border-slate-700 p-6">
+                    <h3 class="text-xl font-bold text-slate-100 mb-3">Your session</h3>
+                    <ol class="list-decimal pl-5 space-y-2 text-slate-400 leading-relaxed marker:text-blue-400 marker:font-bold">
+                        <li><strong class="text-slate-200">Warm up:</strong> Ten minutes on the exercise bike. Keep it easy, at a pace where you could still chat.</li>
+                        <li><strong class="text-slate-200">Do two practice sets:</strong> Do 3 reps with a light weight, then 3 reps with a little more. (A rep is one full push and return.) This gets your legs, and you, used to the machine.</li>
+                        <li><strong class="text-slate-200">Choose your weight:</strong> Ask a member of staff to help you pick a moderate weight, well short of the most you could lift. Five reps should feel steady and controlled, never a struggle. You should feel you could keep going for many more.</li>
+                        <li><strong class="text-slate-200">Do 3 sets of 5 reps:</strong> Take three seconds to lower the weight and three seconds to push it back up. Breathe out as you push, and stop just short of locking your knees straight. Rest for three minutes between sets.</li>
+                        <li><strong class="text-slate-200">Write down your weight:</strong> Next week, use the same one, as we did in the study.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 items-start mt-6">
+                <details class="group rounded-2xl bg-slate-800 border border-slate-700 p-6" id="need">
+                    <summary class="cursor-pointer list-none flex items-center justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                        <h3 class="text-xl font-bold text-slate-100">What you'll need</h3>
+                        <svg class="w-5 h-5 text-green-400 shrink-0 transition-transform group-open:rotate-180 arrow-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </summary>
+                    <ul class="space-y-2 mt-4 text-slate-400 leading-relaxed" role="list">
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>A gym with a seated leg press machine. Most leisure centres have one.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>A member of staff to show you how it works. Ask for an induction before your first session.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>An exercise bike for the warm-up.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>Flat, supportive shoes.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>Roughly 30 to 40 minutes, once a week.</span></li>
+                    </ul>
+                </details>
+                <details class="group rounded-2xl bg-slate-800 border border-slate-700 p-6" id="good-to-know">
+                    <summary class="cursor-pointer list-none flex items-center justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                        <h3 class="text-xl font-bold text-slate-100">Good to know</h3>
+                        <svg class="w-5 h-5 text-green-400 shrink-0 transition-transform group-open:rotate-180 arrow-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </summary>
+                    <div class="mt-4"><div class="space-y-3 text-slate-400 leading-relaxed text-sm md:text-base">
+                    <p>In our study, some people pushed up as fast as they could instead. We didn't see a clear difference, but the study was too small to be sure there wasn't one. Start slow and steady until the machine feels familiar.</p>
+                    <p>In our study, everyone kept the same weight for all six weeks, and that's what this plan follows. It's what we tested, not a rule you have to stick to.</p>
+                    <p>If you miss a week, carry on the week after. If you've had a long break or been unwell, ask the gym staff to help you restart gently.</p>
+                    <p><strong class="text-slate-200">After six weeks:</strong> Aim to work up to twice a week, as UK guidance suggests, at a pace that suits you.</p>
+                    <p><strong class="text-slate-200">Not tested in our study:</strong> if the sets feel easy by week 6, ask a member of staff to add the smallest step up in weight, and aim to finish each set feeling "somewhat hard". Our study didn't test this. Guidelines suggest doing more than we did: 2 to 3 days a week, 1 to 3 sets of 8 to 12 reps, starting light and building to moderate to hard effort (Izquierdo et al., 2025).</p>
+                    <p>This plan follows our study closely, but the gym version hasn't been tested itself.</p>
+                </div></div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- IS IT FOR ME + WHEN TO STOP: kept in front of the sign-ups -->
+    <section class="py-8 px-4 bg-slate-900" id="you" aria-labelledby="h-you">
+        <div class="max-w-7xl mx-auto">
+            <h2 id="h-you" class="text-2xl md:text-3xl font-bold text-slate-100 mb-3">Is it for me?</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="rounded-2xl bg-slate-800 border border-slate-700 p-6">
+                    <h3 class="text-xl font-bold text-slate-100 mb-3">A good fit if</h3>
+                    <ul class="space-y-2 text-slate-400 leading-relaxed" role="list">
+                        <li class="flex"><span class="text-green-400 mr-2" aria-hidden="true">&#10003;</span><span>You're in later life, usually 60 or over.</span></li>
+                        <li class="flex"><span class="text-green-400 mr-2" aria-hidden="true">&#10003;</span><span>You haven't done regular strength training, or have stopped.</span></li>
+                        <li class="flex"><span class="text-green-400 mr-2" aria-hidden="true">&#10003;</span><span>You'd like a gentle, supported start.</span></li>
+                    </ul>
+                </div>
+                <div class="rounded-2xl bg-slate-800 border border-slate-700 p-6">
+                    <h3 class="text-xl font-bold text-slate-100 mb-3">Speak to your GP first if</h3>
+                    <ul class="space-y-2 text-slate-400 leading-relaxed" role="list">
+                        <li class="flex"><span class="text-amber-400 mr-2" aria-hidden="true">&#10003;</span><span>You have a heart, lung or joint condition.</span></li>
+                        <li class="flex"><span class="text-amber-400 mr-2" aria-hidden="true">&#10003;</span><span>You've had a recent operation or fall.</span></li>
+                        <li class="flex"><span class="text-amber-400 mr-2" aria-hidden="true">&#10003;</span><span>You have new symptoms that haven't been checked.</span></li>
+                        <li class="flex"><span class="text-amber-400 mr-2" aria-hidden="true">&#10003;</span><span>You're not sure exercise is right for you.</span></li>
+                        <li class="flex"><span class="text-amber-400 mr-2" aria-hidden="true">&#10003;</span><span>You're not sure whether your medicines affect it.</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rounded-2xl bg-red-950/30 border border-red-500/40 p-6 mt-6">
+                <h3 class="text-xl font-bold text-slate-100 mb-3">When to stop</h3>
+                <div class="space-y-3 text-slate-300 leading-relaxed">
+                    <p>Stop and sit down if you feel chest pain, severe breathlessness, dizziness or faintness. If it doesn't ease quickly, or you have chest pain, call <a href="tel:999" class="text-blue-400 hover:text-blue-300 underline">999</a>.</p>
+                    <p>Tired or achy muscles for a day or two afterwards are normal and expected. Pain that is sharp, is in a joint, or lasts longer than that isn't normal: stop and check with a GP, a physio or <a href="tel:111" class="text-blue-400 hover:text-blue-300 underline">NHS 111</a>.</p>
+                </div>
+            </div>
+            <div class="mt-8 flex justify-center">
+                <a href="#take-part" class="inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white px-10 py-4 rounded-xl text-xl font-bold transition-colors shadow-md [-webkit-text-stroke:2px_#000] [paint-order:stroke_fill]">Ready? Take part with one short form</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- C. SIGN-UPS -->
+    <section class="py-8 px-4 bg-slate-800 border-y border-slate-700" id="get-involved" aria-labelledby="h-gyms">
+        <div class="max-w-7xl mx-auto">
+            <h2 id="h-gyms" class="text-2xl md:text-3xl font-bold text-slate-100 mb-3">Get involved</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="rounded-2xl bg-slate-900 border border-green-500/60 shadow-[0_0_24px_rgba(34,197,94,0.25)] p-6" id="take-part">
+                    <h3 class="text-xl font-bold text-slate-100 mb-3">I'd like to take part</h3>
+                    <p class="text-slate-400 leading-relaxed mb-4">Just Enough is planned for January 2027. It's one short form. It starts with a one-minute health check that doesn't ask for your name, and only if nothing on the list applies to you does it let you carry on and sign up.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5">You then pick a gym and a weekly time near you. If there isn't one near you yet, you join the waiting list and we'll email you automatically when a gym opens nearby. We'll email you your participant ID. Before and after the programme, gym staff will take a few simple measures: grip strength, sit-to-stand and a 3-minute walk.</p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfO3pgFta0eyPbw6XAxxudfp_gQy69b3ISVFuwb8m06et10jw/viewform" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-green-700 hover:bg-green-600 text-white px-6 py-3 rounded-lg text-base font-bold transition-colors shadow-md border border-black">Start the form</a>
+                </div>
+                <div class="rounded-2xl bg-slate-900 border border-blue-500/60 shadow-[0_0_24px_rgba(59,130,246,0.3)] p-6" id="gyms">
+                    <h3 class="text-xl font-bold text-slate-100 mb-3">Host this at your gym</h3>
+                    <p class="text-slate-400 leading-relaxed mb-3">Just Enough is designed to be hosted by local gyms and leisure centres. Hosting means:</p>
+                    <ul class="space-y-2 text-slate-400 leading-relaxed mb-4" role="list">
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>One or more weekly slots with qualified staff on the floor. You tick the times you can offer and how many places each slot has.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>Your own public liability insurance in place.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>A leg press machine.</span></li>
+                        <li class="flex"><span class="text-blue-500 mr-2" aria-hidden="true">&#10003;</span><span>Following a short induction and screening process.</span></li>
+                    </ul>
+                    <p class="text-slate-400 leading-relaxed mb-4">Once your gym is approved it appears automatically on the sign-up form, so people nearby can book a slot, you get an email for every booking, and anyone already waiting in your area is emailed.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf-PyGHaySbIet5w3er10SJNdYBJjIV6hfAoe2xkCHgIbW-8w/viewform" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-colors shadow-md">Host sign-up form</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- D. THE SCIENCE -->
+    <section class="py-8 px-4 bg-slate-900" id="evidence" aria-labelledby="h-evidence">
+        <div class="max-w-7xl mx-auto">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-400">The science</span>
+            <h2 id="h-evidence" class="text-2xl md:text-3xl font-bold text-slate-100 mt-1 mb-3">Why a little can be enough</h2>
+            <p class="text-slate-400 leading-relaxed mb-6 max-w-3xl">In a study of 31 healthy adults in their 60s and 70s, none of whom had done any structured strength training in the previous six months, one short leg press session a week for six weeks was followed by:</p>
+            <ul class="grid md:grid-cols-3 gap-4 mb-6" role="list">
+                <li class="rounded-2xl bg-slate-800 border border-slate-700 p-6 text-slate-400"><span class="block text-xl font-extrabold tracking-tight mb-1"><span class="name-gradient">About a third stronger legs</span></span>81 kg to 107 kg on the leg press, on average.</li>
+                <li class="rounded-2xl bg-slate-800 border border-slate-700 p-6 text-slate-400"><span class="block text-xl font-extrabold tracking-tight mb-1"><span class="name-gradient">69 metres further</span></span>in a six-minute walk.</li>
+                <li class="rounded-2xl bg-slate-800 border border-slate-700 p-6 text-slate-400"><span class="block text-xl font-extrabold tracking-tight mb-1"><span class="name-gradient">Nearly 4 more stands</span></span>from a chair in 30 seconds.</li>
+            </ul>
+            <p class="text-slate-400 leading-relaxed mb-6 max-w-3xl">Changes were already showing after three weeks, and scores for physical functioning, energy and pain improved too.</p>
+            <div class="rounded-2xl bg-slate-800 border border-blue-500/30 p-6">
+                <p class="text-slate-300 leading-relaxed"><strong class="text-slate-100">How sure can we be? Early evidence.</strong> It was one small study with no group that didn't exercise, in healthy people living independently, doing one exercise, the leg press, under supervision. It's a promising start, not proof.</p>
+            </div>
+
+
+            <div class="rounded-2xl bg-slate-800 border border-slate-600 p-6 mt-6" role="note" aria-label="Disclaimer">
+                <p class="text-slate-300 leading-relaxed"><strong class="text-slate-100">Not medical advice.</strong> This site shares general information about strength training in later life. It isn't medical advice and doesn't replace advice from your GP, physiotherapist or another health professional. If you have a heart, lung or joint condition, have had a recent operation or fall, or are unsure whether exercise is right for you, please speak to your GP first. Stop and sit down if you feel chest pain, severe breathlessness, dizziness or faintness. If it doesn't ease quickly, or you have chest pain, call 999.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-6 px-4 bg-slate-800 border-t border-slate-700 text-center text-sm text-slate-400" aria-label="Urgent help">
+        <div class="max-w-7xl mx-auto space-y-1">
+            <p>The Older Adult Strength Resource is an independent project by Dr Liam Pearson-Noseworthy.</p>
+            <p>Urgent help: <a href="tel:999" class="text-blue-400 hover:text-blue-300 underline">999</a> &middot; Health advice: <a href="tel:111" class="text-blue-400 hover:text-blue-300 underline">NHS 111</a></p>
+        </div>
+    </section>
+
+    </main>
+
+    <footer id="main-footer"></footer>
+    <script>
+        // Open a collapsed section when a link or redirect points at it (for example #rating).
+        function openTarget() {
+            var el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+            var d = el && (el.tagName === 'DETAILS' ? el : el.closest('details'));
+            if (d) { d.open = true; el.scrollIntoView(); }
+        }
+        window.addEventListener('hashchange', openTarget);
+        window.addEventListener('DOMContentLoaded', openTarget);
+    </script>
+    <script src="/assets/js/includes.js" defer></script>
+</body>
+</html>

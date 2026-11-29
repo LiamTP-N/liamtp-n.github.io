@@ -1,0 +1,44 @@
+[
+    {
+        "title": "Home",
+        "url": "index.html",
+        "description": "Dr. Liam T. Pearson-Noseworthy, PhD. Applied health and exercise scientist. Senior Laboratory Technician at Northumbria University and peer reviewer for multiple journals.",
+        "keywords": "home liam pearson-noseworthy applied health exercise science data science PhD researcher senior lab technician peer reviewer northumbria"
+    },
+    {
+        "title": "Portfolio",
+        "url": "portfolio.html",
+        "description": "Research, consultancy and data analytics portfolio. Strategic governance, grant-funded AI projects, and peer-reviewed publications.",
+        "keywords": "portfolio research publications papers biomechanics weightlifting machine learning grants BBSRC older adults"
+    },
+    {
+        "title": "Media",
+        "url": "media.html",
+        "description": "Articles for The Conversation, BBC Radio Newcastle, university features, and where my research has been cited.",
+        "keywords": "media press articles the conversation bbc radio newcastle interview feature citation acsm position stand"
+    },
+    {
+        "title": "CV & Credentials",
+        "url": "cv.html",
+        "description": "Professional CV featuring expertise in Applied Health and Exercise Science, Data Analysis, University Lecturing, and Sports Consultancy.",
+        "keywords": "CV qualifications PhD MRes BSc Northumbria employment experience awards grants SFHEA phlebotomy coaching"
+    },
+    {
+        "title": "LIVE Research & Studies",
+        "url": "live-research.html",
+        "description": "Browse current research studies recruiting participants in sport science, physiology, biomechanics, nutrition, and more.",
+        "keywords": "research studies participants recruiting physiology biomechanics nutrition sport science"
+    },
+    {
+        "title": "Jobs Board",
+        "url": "jobs.html",
+        "description": "Automated job board for sport science, exercise science, physiotherapy, and related health disciplines.",
+        "keywords": "jobs careers vacancies sport science exercise physiology physiotherapy lecturing research assistant PhD"
+    },
+    {
+        "title": "ROM-Based Exercise App",
+        "url": "app.html",
+        "description": "Free home exercise tool that adapts to your mobility in real time using pose estimation. Built on doctoral research.",
+        "keywords": "app ROM range of motion exercise home training older adults squat pose estimation"
+    }
+]
