@@ -258,16 +258,47 @@ CATEGORY_KEYWORDS = {
 # health-tech crossover (Liam's strongest narratives), with FE teaching
 # and pure industry weighted lower.
 CATEGORY_WEIGHTS = {
-    "academic_sport":    25,
-    "academic_adjacent": 22,  # Phase 8: 18 -> 22, rehab/clinical/ageing IS the research
-    "research_postdoc":  18,  # Phase 8: 15 -> 18, research trajectory is the logged gap
-    "technician":        14,  # Phase 8: 20 -> 14, stays visible, stops topping the board
-    "data_science":      18,  # Phase 8: 22 -> 18, a method not a destination
-    "health_tech":       20,  # Phase 8: 22 -> 20, RBE app, MediaPipe, NHS pathway
-    "fe_he_teaching":    18,  # Phase 8: 15 -> 18, SFHEA + DTF + ~500 students
-    "research_mgmt":     10,  # Phase 8: 12 -> 10
-    "industry_applied":  15,  # Phase 3: bumped from 10 (sport/health-tech industry weight)
+    # Phase 9 (2 Dec 2026): re-weighted from application history. Every
+    # interview so far (UWS, Durham, Heriot-Watt, Lancaster) was an HE
+    # sport/exercise lecturer or assistant professor post; industry, data,
+    # postdoc and leadership posts were mostly withdrawn or rejected at sift.
+    "academic_sport":    30,  # Phase 9: 25 -> 30
+    "fe_he_teaching":    25,  # Phase 9: 18 -> 25
+    "academic_adjacent": 20,  # Phase 9: 22 -> 20
+    "research_postdoc":  14,  # Phase 9: 18 -> 14
+    "health_tech":       15,  # Phase 9: 20 -> 15
+    "industry_applied":  12,  # Phase 9: 15 -> 12
+    "data_science":      10,  # Phase 9: 18 -> 10 (Sunderland PRF: needs CS PhD)
+    "technician":        10,  # Phase 9: 14 -> 10
+    "research_mgmt":      6,  # Phase 9: 10 -> 6
 }
+
+# Phase 9: the strongest category scores in full, each extra one adds only
+# this fraction, so loose multi-category matches stop outranking a clean
+# "Lecturer in Sport and Exercise Science".
+EXTRA_CATEGORY_FACTOR = 0.5
+
+# Phase 9: bonus when the TITLE names an academic post in Liam's field.
+ACADEMIC_TITLE_TERMS = [
+    "lecturer", "assistant professor", "associate professor",
+    "teaching fellow", "career development fellow",
+]
+FIELD_TITLE_TERMS = [
+    "sport", "sports", "exercise", "biomechanics", "physiology",
+    "kinesiology", "rehabilitation", "human movement", "strength and conditioning",
+]
+ACADEMIC_TITLE_BONUS = 30
+
+# Phase 9: junior/support roles that slip in on sport wording are capped.
+LOW_TITLE_TERMS = [
+    "teaching assistant", "cover supervisor", "coordinator",
+    "mentor", "graduate", "club", "pe teacher", "physical education teacher",
+]
+LOW_TITLE_CAP = 20
+
+# Phase 9: every US post so far was parked over relocation.
+US_PENALTY = 15
+US_LOCATION_TERMS = ["usa", "united states", ", us", "u.s."]
 
 # Cap to keep fit_score visually clean (0-100 scale)
 FIT_SCORE_CAP = 100
@@ -328,6 +359,10 @@ TITLE_ONLY_KEYWORDS = {
     # engineering posts. Both are meaningful in a TITLE ("Lecturer in Clinical
     # Exercise Physiology", "Research Fellow, Exercise in Older Adults").
     "older adults", "clinical exercise",
+    # Phase 9: "physical activity" sits in the blurb of nearly every sport
+    # job (TA, cover supervisor, club coordinator posts were scoring 47).
+    "physical activity", "sport and physical activity",
+    "head of physical activity",
 }
 
 # Jobs.ac.uk (UK).
@@ -746,15 +781,23 @@ def categorise(job: dict) -> list:
     return matched
 
 
-def compute_fit_score(categories: list) -> int:
-    """Sum the weights of all matched categories, cap at FIT_SCORE_CAP.
-    A single strong match scores ~20-25; a multi-tagged crossover role
-    (e.g. RSE on rehab apps tagged data_science + health_tech + technician)
-    scores 60+."""
+def compute_fit_score(categories: list, job: dict = None) -> int:
+    """Phase 9: strongest category in full plus EXTRA_CATEGORY_FACTOR of
+    each other one, then title bonus / caps from application history."""
     if not categories:
         return 0
-    total = sum(CATEGORY_WEIGHTS.get(c, 0) for c in categories)
-    return min(total, FIT_SCORE_CAP)
+    ws = sorted((CATEGORY_WEIGHTS.get(c, 0) for c in set(categories)), reverse=True)
+    total = ws[0] + EXTRA_CATEGORY_FACTOR * sum(ws[1:])
+    if job:
+        title = (job.get("title", "") or "").lower()
+        if any(kw_in(t, title) for t in ACADEMIC_TITLE_TERMS) and                 any(kw_in(t, title) for t in FIELD_TITLE_TERMS):
+            total += ACADEMIC_TITLE_BONUS
+        loc = f"{job.get('location', '')} {job.get('country', '')}".lower()
+        if job.get("country", "") in ("USA", "US") or any(t in loc for t in US_LOCATION_TERMS):
+            total -= US_PENALTY
+        if any(kw_in(t, title) for t in LOW_TITLE_TERMS):
+            total = min(total, LOW_TITLE_CAP)
+    return max(0, min(int(round(total)), FIT_SCORE_CAP))
 
 
 def passes_filter(job: dict) -> bool:
@@ -775,7 +818,7 @@ def passes_filter(job: dict) -> bool:
     if not cats:
         return False
     job["categories"] = cats
-    job["fit_score"] = compute_fit_score(cats)
+    job["fit_score"] = compute_fit_score(cats, job)
     return True
 
 
@@ -831,7 +874,7 @@ def backfill_categories(jobs: list) -> list:
         if not cats:
             continue  # no longer relevant under current rules -> drop
         j["categories"] = cats
-        j["fit_score"] = compute_fit_score(cats)
+        j["fit_score"] = compute_fit_score(cats, j)
         # Salary normalisation runs on EVERY entry each time, for the same
         # reason categories do: when the parser is tightened, the whole store
         # self-heals on the next scrape rather than keeping stale figures.
@@ -862,7 +905,7 @@ def deduplicate(jobs: list) -> list:
             new_cats = set(j.get("categories", []))
             merged = sorted(existing_cats | new_cats)
             seen[key]["categories"] = merged
-            seen[key]["fit_score"] = compute_fit_score(merged)
+            seen[key]["fit_score"] = compute_fit_score(merged, seen[key])
             # Salary: a duplicate from a source that publishes a figure fills a
             # gap left by one that does not. Never overwrite an existing figure,
             # so the first source to state one wins and the value is stable.
@@ -2572,7 +2615,7 @@ def main():
             if j["id"] not in existing_ids:
                 cats = categorise(j)
                 j["categories"] = cats if cats else ["industry_applied"]
-                j["fit_score"] = compute_fit_score(j["categories"])
+                j["fit_score"] = compute_fit_score(j["categories"], j)
                 new_jobs.append(j)
                 existing_ids.add(j["id"])
                 added += 1
