@@ -781,6 +781,111 @@ def categorise(job: dict) -> list:
     return matched
 
 
+# ---------------------------------------------------------------------------
+# Phase 9 (2 Dec 2026): closing-date normalisation and possible-gap flags.
+# ---------------------------------------------------------------------------
+_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def parse_closing(raw: str, ref: datetime.date = None):
+    """Return ISO yyyy-mm-dd or None. Handles 2026-12-09, 09/12/2026,
+    '06 Dec', '6 December 2026'. A day-month with no year takes the next
+    occurrence on or after (ref - 30 days)."""
+    raw = (raw or "").strip()
+    if not raw:
+        return None
+    ref = ref or datetime.date.today()
+    try:
+        m = re.match(r"(\d{4})-(\d{2})-(\d{2})", raw)
+        if m:
+            return datetime.date(*map(int, m.groups())).isoformat()
+        m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", raw)
+        if m:
+            d, mo, y = map(int, m.groups())
+            return datetime.date(y, mo, d).isoformat()
+        m = re.match(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3})[a-z]*\.?(?:\s+(\d{4}))?", raw)
+        if m and m.group(2).lower() in _MONTHS:
+            d, mo = int(m.group(1)), _MONTHS[m.group(2).lower()]
+            if m.group(3):
+                return datetime.date(int(m.group(3)), mo, d).isoformat()
+            y = ref.year
+            cand = datetime.date(y, mo, d)
+            if cand < ref - datetime.timedelta(days=30):
+                cand = datetime.date(y + 1, mo, d)
+            return cand.isoformat()
+    except ValueError:
+        return None
+    return None
+
+
+# Requirements Liam does not hold, learned from withdrawn applications
+# (Sunderland PRF: CS/AI PhD; UKHSA: lab registration; US posts: work
+# authorisation). Matched on title + description; most sources only give a
+# snippet, so a missing flag is not a clean bill.
+GAP_FLAGS = [
+    (r"hcpc", "HCPC registration"),
+    (r"qts|qualified teacher status", "QTS"),
+    (r"phd in (computer science|machine learning|artificial intelligence|ai|statistics|health informatics|data science)"
+     r"|(computer science|machine learning|ai) phd", "CS/AI PhD"),
+    (r"(bases|cases)[- ]accredit|accredited sport and exercise scientist", "BASES/CASES accreditation"),
+    (r"gmc|mbbs|medical degree|medically qualified", "Medical qualification"),
+    (r"security clearance|sc clearance|dv clearance", "Security clearance"),
+    (r"(authori[sz]ed|eligible|authorization) to work in the (us|united states)|us work authori[sz]ation", "US work authorisation"),
+    (r"(fluen\w+|proficien\w+) in (french|german|spanish|dutch|italian|arabic|mandarin|welsh)"
+     r"|welsh (language )?(is )?essential|bilingual", "Language requirement"),
+    (r"(nmc|hcpc)[- ]registered|registered (nurse|physiotherapist|dietitian)", "Professional registration"),
+]
+_GAP_RX = [(re.compile(rx, re.I), label) for rx, label in GAP_FLAGS]
+
+
+def gap_flags(job: dict) -> list:
+    text = f"{job.get('title', '')} {job.get('description', '')}"
+    out = []
+    for rx, label in _GAP_RX:
+        if label not in out and rx.search(text):
+            out.append(label)
+    return out
+
+
+# Phase 9: most sources only give a snippet, so for strong matches fetch the
+# advert page once and scan the full text for gap flags. Stored separately as
+# advert_flags so the per-run snippet rescan does not wipe it.
+ADVERT_CHECK_MIN_FIT = 50
+ADVERT_CHECK_MAX_PER_RUN = 60
+
+
+def check_full_adverts(jobs: list) -> None:
+    todo = [j for j in jobs
+            if (j.get("fit_score") or 0) >= ADVERT_CHECK_MIN_FIT
+            and not j.get("advert_checked") and j.get("url", "").startswith("http")]
+    todo.sort(key=lambda j: -(j.get("fit_score") or 0))
+    done = 0
+    for j in todo[:ADVERT_CHECK_MAX_PER_RUN]:
+        try:
+            r = requests.get(j["url"], headers=HEADERS, timeout=15)
+            if r.status_code != 200:
+                continue
+            text = BeautifulSoup(r.text, "lxml").get_text(" ", strip=True)[:60000]
+            j["advert_flags"] = gap_flags({"title": j.get("title", ""), "description": text})
+            j["advert_checked"] = datetime.date.today().isoformat()
+            if not j.get("closing_iso"):
+                m = re.search(r"(?i)closing date[:\s]*([0-9]{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+\s+[0-9]{4}|[0-9]{1,2}/[0-9]{1,2}/[0-9]{4})", text)
+                if m:
+                    j["closing_iso"] = parse_closing(m.group(1))
+            done += 1
+            time.sleep(0.5)
+        except Exception as e:
+            print(f"  advert check failed: {j.get('url')}: {e}")
+    print(f"  Full-advert gap check: {done} of {len(todo)} pending")
+
+
+def enrich(job: dict) -> dict:
+    job["closing_iso"] = parse_closing(job.get("closing_date", ""))
+    job["flags"] = gap_flags(job)
+    return job
+
+
 def compute_fit_score(categories: list, job: dict = None) -> int:
     """Phase 9: strongest category in full plus EXTRA_CATEGORY_FACTOR of
     each other one, then title bonus / caps from application history."""
@@ -882,6 +987,7 @@ def backfill_categories(jobs: list) -> list:
         # come out as None, which the board shows as "not stated".
         j.setdefault("salary_text", "")
         attach_salary(j)
+        enrich(j)  # Phase 9: closing_iso + gap flags, re-run on every entry
         cleaned.append(j)
     return cleaned
 
