@@ -2735,6 +2735,10 @@ def main():
     all_jobs.sort(key=lambda j: j.get("date_posted") or "", reverse=True)
 
     print(f"\nTotal jobs: {len(all_jobs)} ({len(new_jobs)} new)")
+    for j in all_jobs:
+        if "closing_iso" not in j or "flags" not in j:
+            enrich(j)
+    check_full_adverts(all_jobs)  # Phase 9
     save({"jobs": all_jobs})
 
 
