@@ -22,7 +22,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "19771a250f8c90c7",
@@ -46,7 +48,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "807691119c559c59",
@@ -219,7 +223,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 50733,
+      "salary_max": 59484,
+      "closing_iso": "2027-01-06",
+      "flags": []
     },
     {
       "id": "0a2a1995cf45d897",
@@ -237,7 +245,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 36320,
+      "salary_max": 36320,
+      "closing_iso": "2027-01-08",
+      "flags": []
     },
     {
       "id": "a04c2264b2a9fd98",
@@ -255,7 +267,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 44352,
+      "salary_max": 44352,
+      "closing_iso": "2026-12-16",
+      "flags": []
     },
     {
       "id": "53c8e95251797e6e",
@@ -273,7 +289,11 @@
       "categories": [
         "technician"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_min": 45399,
+      "salary_max": 48876,
+      "closing_iso": "2027-01-07",
+      "flags": []
     },
     {
       "id": "139c1dbd508e6b72",
@@ -291,7 +311,11 @@
       "categories": [
         "technician"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_min": 36360,
+      "salary_max": 42434,
+      "closing_iso": "2026-12-16",
+      "flags": []
     },
     {
       "id": "9130a3d24f882329",
@@ -309,7 +333,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 40704,
+      "salary_max": 52095,
+      "closing_iso": "2026-12-13",
+      "flags": []
     },
     {
       "id": "34c0deafeba3f96f",
@@ -327,7 +355,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2027-01-08",
+      "flags": []
     },
     {
       "id": "b9dbab38f9d457b9",
@@ -345,7 +377,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2027-01-11",
+      "flags": []
     },
     {
       "id": "a82c5b6612a9074f",
@@ -363,7 +399,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 37369,
+      "salary_max": 39560,
+      "closing_iso": "2027-01-03",
+      "flags": []
     },
     {
       "id": "adadb3c078698c67",
@@ -381,7 +421,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 50733,
+      "salary_max": 59484,
+      "closing_iso": "2027-01-08",
+      "flags": []
     },
     {
       "id": "4cb8bf3a6bc5f824",
@@ -399,7 +443,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 50733,
+      "salary_max": 59484,
+      "closing_iso": "2027-01-03",
+      "flags": []
     },
     {
       "id": "585ce875c51bb93e",
@@ -417,7 +465,11 @@
       "categories": [
         "technician"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_min": 34630,
+      "salary_max": 34630,
+      "closing_iso": "2026-12-14",
+      "flags": []
     },
     {
       "id": "e56c3f3263cff625",
@@ -435,7 +487,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2027-01-06",
+      "flags": []
     },
     {
       "id": "5586a7b2efc13814",
@@ -453,7 +509,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 45591,
+      "salary_max": 76852,
+      "closing_iso": "2027-01-03",
+      "flags": []
     },
     {
       "id": "5df57e860838e15d",
@@ -472,7 +532,11 @@
         "technician",
         "data_science"
       ],
-      "fit_score": 15
+      "fit_score": 15,
+      "salary_min": 45399,
+      "salary_max": 59484,
+      "closing_iso": "2026-12-21",
+      "flags": []
     },
     {
       "id": "10aea877284a6a03",
@@ -490,7 +554,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2027-01-04",
+      "flags": []
     },
     {
       "id": "0f4d541f2ba176ab",
@@ -509,7 +577,11 @@
         "data_science",
         "research_postdoc"
       ],
-      "fit_score": 19
+      "fit_score": 19,
+      "salary_min": 5000,
+      "salary_max": 26805,
+      "closing_iso": "2027-01-17",
+      "flags": []
     },
     {
       "id": "b7662858c089a344",
@@ -527,7 +599,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 38448,
+      "salary_max": 46970,
+      "closing_iso": "2027-01-04",
+      "flags": []
     },
     {
       "id": "75cb2e83e4692539",
@@ -545,7 +621,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 5000,
+      "salary_max": 26805,
+      "closing_iso": "2027-01-17",
+      "flags": []
     },
     {
       "id": "f7241b904d2821cd",
@@ -564,7 +644,11 @@
         "health_tech",
         "fe_he_teaching"
       ],
-      "fit_score": 32
+      "fit_score": 32,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2026-12-14",
+      "flags": []
     },
     {
       "id": "be7f17a9a52918fc",
@@ -582,7 +666,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 50733,
+      "salary_max": 59484,
+      "closing_iso": "2026-12-15",
+      "flags": []
     },
     {
       "id": "0ece3669a1f2d24a",
@@ -600,7 +688,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 45399,
+      "salary_max": 59484,
+      "closing_iso": "2026-12-10",
+      "flags": []
     },
     {
       "id": "6529a31a3f0665ff",
@@ -618,7 +710,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": 35302,
+      "salary_max": 35302,
+      "closing_iso": "2026-12-16",
+      "flags": []
     },
     {
       "id": "254895546d829438",
@@ -636,7 +732,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": 48337,
+      "salary_max": 57666,
+      "closing_iso": "2026-12-14",
+      "flags": []
     },
     {
       "id": "4d0cd1d5ab93f1ba",
@@ -654,7 +754,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": 46936,
+      "salary_max": 64890,
+      "closing_iso": "2026-12-14",
+      "flags": []
     },
     {
       "id": "d54a372bc756758e",
@@ -672,7 +776,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2026-12-13",
+      "flags": []
     },
     {
       "id": "d96b3d9e5506d4b6",
@@ -690,7 +798,11 @@
       "categories": [
         "research_mgmt"
       ],
-      "fit_score": 6
+      "fit_score": 6,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "1d46a86827f2c01b",
@@ -708,7 +820,11 @@
       "categories": [
         "health_tech"
       ],
-      "fit_score": 15
+      "fit_score": 15,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "3a782a0ead74dd04",
@@ -726,7 +842,11 @@
       "categories": [
         "health_tech"
       ],
-      "fit_score": 15
+      "fit_score": 15,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "ae5da7bb8b54920f",
@@ -744,7 +864,11 @@
       "categories": [
         "academic_adjacent"
       ],
-      "fit_score": 20
+      "fit_score": 20,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "cdafaaa0e151c246",
@@ -762,7 +886,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "7e3f152d743e2959",
@@ -780,7 +908,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "94fb7ed5a69bd9f1",
@@ -798,7 +930,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "c227cd5a78e019bc",
@@ -816,7 +952,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "aafeb3cffa660ce6",
@@ -834,7 +974,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "c9428df147fa0e03",
@@ -852,7 +996,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "e8de74869fd38798",
@@ -870,7 +1018,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "73497dae59c0840d",
@@ -888,7 +1040,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "f1ec97947dbc10c9",
@@ -906,7 +1062,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "a0bbbd3e721ba6fc",
@@ -924,7 +1084,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "a947c3221aef82a9",
@@ -943,7 +1107,11 @@
         "fe_he_teaching",
         "research_mgmt"
       ],
-      "fit_score": 28
+      "fit_score": 28,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "54cbd4190c4627dc",
@@ -961,7 +1129,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "a788d0b38414a6ae",
@@ -979,7 +1151,11 @@
       "categories": [
         "fe_he_teaching"
       ],
-      "fit_score": 25
+      "fit_score": 25,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "a908efdd1ab076a1",
@@ -998,7 +1174,11 @@
         "data_science",
         "health_tech"
       ],
-      "fit_score": 20
+      "fit_score": 20,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "13fa15f034c3e024",
@@ -1016,7 +1196,11 @@
       "categories": [
         "health_tech"
       ],
-      "fit_score": 15
+      "fit_score": 15,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "91e173916e40f42d",
@@ -1034,7 +1218,11 @@
       "categories": [
         "health_tech"
       ],
-      "fit_score": 15
+      "fit_score": 15,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "9fa2c04559a58724",
@@ -1052,7 +1240,11 @@
       "categories": [
         "academic_sport"
       ],
-      "fit_score": 20
+      "fit_score": 20,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": "2027-01-13",
+      "flags": []
     },
     {
       "id": "62b364f1f32b4f7c",
@@ -1070,7 +1262,11 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_min": 70000,
+      "salary_max": 85000,
+      "closing_iso": "2027-01-13",
+      "flags": []
     },
     {
       "id": "0725fdd794c3ab3b",
@@ -1087,7 +1283,12 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "ffa4b7dea94efbb8",
@@ -1104,7 +1305,12 @@
       "categories": [
         "technician"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "60f3e370c75c113e",
@@ -1121,7 +1327,12 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "dde0bc83ca42a8f0",
@@ -1143,7 +1354,9 @@
       "salary_min": 41885,
       "salary_max": 57666,
       "closing_iso": "2026-12-06",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "9b763318eb6b3487",
@@ -4163,7 +4376,11 @@
       "categories": [
         "research_postdoc"
       ],
-      "fit_score": 14
+      "fit_score": 14,
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "75073e91f1f4468b",
@@ -4180,7 +4397,12 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "b535eac3dd983475",
@@ -4197,7 +4419,12 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "dff494c94cfc542a",
@@ -4214,7 +4441,12 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "5c7141a1e1d1dadc",
@@ -4231,7 +4463,12 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 10
+      "fit_score": 10,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "eed572b20827cbd2",
@@ -4807,7 +5044,9 @@
       "salary_min": 40704,
       "salary_max": 45641,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "85a887e56c679d52",
@@ -5580,7 +5819,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "2de6b2a4402f2521",
@@ -6910,7 +7151,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "0bbf7f7b392e3a20",
@@ -7636,7 +7879,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "d64a81a4c04bab2b",
@@ -10110,7 +10355,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "fd17bdac7af9f908",
@@ -10906,8 +11153,10 @@
       "salary_text": "",
       "salary_min": null,
       "salary_max": null,
-      "closing_iso": null,
-      "flags": []
+      "closing_iso": "2026-12-08",
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "298674abb0681121",
@@ -12938,7 +13187,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "c50345c4e6eba9c5",
@@ -12960,7 +13211,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "b993b33e7c5f656a",
@@ -14441,7 +14694,9 @@
       "salary_min": 40704,
       "salary_max": 45641,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "65d482e6e89299bd",
@@ -16476,7 +16731,9 @@
       "salary_min": 46970,
       "salary_max": 59390,
       "closing_iso": "2026-12-06",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "6e115c7d3a9b78db",
@@ -17228,7 +17485,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "f7481187bbc72a3f",
@@ -18400,7 +18659,9 @@
       "salary_min": 33662,
       "salary_max": 39560,
       "closing_iso": "2026-12-01",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "2b4d1136c6511cc0",
@@ -19766,7 +20027,12 @@
       "categories": [
         "data_science"
       ],
-      "fit_score": 0
+      "fit_score": 0,
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null,
+      "closing_iso": null,
+      "flags": []
     },
     {
       "id": "d30151a8291ef2c2",
@@ -19789,7 +20055,9 @@
       "salary_min": 41688,
       "salary_max": 48928,
       "closing_iso": "2026-11-27",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "3e9023b9ec068683",
@@ -20143,7 +20411,9 @@
       "salary_min": 39560,
       "salary_max": 46970,
       "closing_iso": "2026-11-30",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "1e2ee2254a69457e",
@@ -21734,7 +22004,9 @@
       "salary_min": 37635,
       "salary_max": 59972,
       "closing_iso": "2026-12-06",
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "f79746f3b42b32a4",
@@ -23304,7 +23576,9 @@
       "salary_min": null,
       "salary_max": null,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-02"
     },
     {
       "id": "cb944bd8d3dea7c5",
@@ -26092,5 +26366,5 @@
       "flags": []
     }
   ],
-  "last_updated": "2026-12-02T11:05:27.431130Z"
+  "last_updated": "2026-12-02T11:12:07.769879Z"
 }
