@@ -261,10 +261,10 @@
                     </div>
                 </li>
                 <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-purple-600 text-white text-xs font-black flex items-center justify-center">4</span>
+                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-purple-600 text-white text-xs font-black flex items-center justify-center">+</span>
                     <div>
-                        <p class="text-sm font-bold text-white">Food</p>
-                        <p class="text-xs text-slate-400">Log whether you had protein with each meal today. Protein supports recovery.</p>
+                        <p class="text-sm font-bold text-white">Protein (optional)</p>
+                        <p class="text-xs text-slate-400">Tick whether you had protein with each meal today. It's optional and never stops you training.</p>
                     </div>
                 </li>
                 <li class="flex items-start gap-3">
@@ -276,7 +276,7 @@
                 </li>
             </ol>
 
-            <p class="text-xs text-slate-400 text-center mb-5">Work through steps 1 to 3 in order each day. Steps 4 and 5 can be done at any time.</p>
+            <p class="text-xs text-slate-400 text-center mb-5">Work through steps 1 to 3 in order each day; the short questions come at the end of step 3. Protein and Progress can be used at any time.</p>
 
             <button onclick="closeOnboarding()" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl transition-all">
                 Got it - let's start &#8594;
@@ -296,7 +296,7 @@
                 <p id="readiness-retry-line"></p>
 <p>Do not use the exercises in this app until they say it is safe for you.</p>
                 <p>If you need advice now, call <a href="tel:111" class="tel-link">NHS 111</a>. If you have chest pain right now, call <a href="tel:999" class="tel-link">999</a>.</p>
-                <p>If your doctor or physiotherapist says it is fine to exercise, tell the research team. Contact: [TO CONFIRM: research team contact].</p>
+                <p>If your doctor or physiotherapist says it is fine to exercise, tell the study team. Contact: [TO CONFIRM: study team contact].</p>
             </div>
             <label id="readiness-tick-label" class="flex items-start gap-3 p-3 mb-5 rounded-xl border-2 border-slate-600 bg-slate-900/60 cursor-pointer">
                 <input type="checkbox" id="readiness-tick" class="w-6 h-6 mt-0.5 flex-shrink-0 accent-blue-500" onchange="updateReadiness()">
@@ -326,7 +326,7 @@
                 <button type="button" onclick="closeStopReason()" class="w-full min-h-[48px] text-base text-slate-300 hover:text-white underline underline-offset-4 py-2">Close without answering</button>
             </div>
             <div id="stop-reason-done" class="hidden" role="status">
-                <p class="text-base text-amber-50 bg-amber-950/60 border-2 border-amber-400 rounded-xl px-4 py-3 mb-4 leading-relaxed">Thanks. Please rest. If you have chest pain, call <a href="tel:999" class="tel-link">999</a> now. If the pain doesn't settle, or you're worried, contact the study team: [TO CONFIRM: research team contact]. If you need advice, call <a href="tel:111" class="tel-link">NHS 111</a>.</p>
+                <p class="text-base text-amber-50 bg-amber-950/60 border-2 border-amber-400 rounded-xl px-4 py-3 mb-4 leading-relaxed">Thanks. Please rest. If you have chest pain, call <a href="tel:999" class="tel-link">999</a> now. If the pain doesn't settle, or you're worried, contact the study team: [TO CONFIRM: study team contact]. If you need advice, call <a href="tel:111" class="tel-link">NHS 111</a>.</p>
                 <button type="button" onclick="closeStopReason()" class="w-full min-h-[48px] bg-blue-600 hover:bg-blue-500 text-white text-lg font-bold py-3 rounded-xl transition-all">OK</button>
             </div>
         </div>
@@ -363,7 +363,7 @@
                 <button onclick="closePrivacy()" aria-label="Close" class="flex-shrink-0 min-w-[48px] min-h-[48px] text-slate-200 hover:text-white text-3xl leading-none rounded-lg">&times;</button>
             </div>
 
-            <p class="text-base text-amber-100 bg-amber-950/60 border border-amber-600/50 rounded-xl px-4 py-3 mb-5"><strong>Draft notice.</strong> Anything marked [TO CONFIRM] still has to be filled in by the research team before this app is used more widely.</p>
+            <p class="text-base text-amber-100 bg-amber-950/60 border border-amber-600/50 rounded-xl px-4 py-3 mb-5"><strong>Draft notice.</strong> Anything marked [TO CONFIRM] still has to be filled in by the study team before this app is used more widely.</p>
 
             <div class="space-y-5 text-base text-slate-200 leading-relaxed">
                 <section>
@@ -402,7 +402,7 @@
 
                 <section>
                     <h3 class="text-lg font-bold text-white mb-2">Who can see it</h3>
-                    <p>The research team can see your data. [TO CONFIRM: who is in the team, and whether anyone else, such as a university or funder, can see it.] The team does not check your answers straight away. If you need help, please do not wait to hear from us. Call <a href="tel:111" class="tel-link">NHS 111</a>, or <a href="tel:999" class="tel-link">999</a> in an emergency.</p>
+                    <p>The study team can see your data. [TO CONFIRM: who is in the team, and whether anyone else, such as a university or funder, can see it.] The team does not check your answers straight away. If you need help, please do not wait to hear from us. Call <a href="tel:111" class="tel-link">NHS 111</a>, or <a href="tel:999" class="tel-link">999</a> in an emergency.</p>
                 </section>
 
                 <section>
@@ -533,7 +533,7 @@
                         <p>Some muscle ache or stiffness for a day or two after exercise is normal.</p>
                         <p>Pause the programme and get advice if the pain is sharp, is in a joint, is getting worse, or hasn't settled after 2 days. Speak to your GP or physiotherapist, or call <a href="tel:111" class="tel-link">NHS 111</a>.</p>
                         <p><strong>Call <a href="tel:999" class="tel-link">999</a></strong> if you have chest pain or tightness, severe breathlessness, or feel faint.</p>
-                        <p>Your answer goes to the research team, but it isn't checked straight away, so don't wait to hear from us if you need help.</p>
+                        <p>Your answer goes to the study team, but it isn't checked straight away, so don't wait to hear from us if you need help.</p>
                     </div>
                 </div>
             </div>
@@ -564,7 +564,7 @@
     <section id="auth-screen" class="flex-grow flex flex-col items-center justify-center p-6 min-h-screen">
         <div class="w-full max-w-sm">
             <div class="text-center mb-8">
-                <h1 class="text-3xl font-bold text-white tracking-tight mb-2">ROM-based exercise / RBE</h1>
+                <h1 class="text-3xl font-bold text-white tracking-tight mb-2">ROM-Based Exercise (RBE)</h1>
                 <p class="text-slate-400 text-sm">Dr. Pearson-Noseworthy</p>
             </div>
 
@@ -725,7 +725,7 @@
     <header id="app-nav" class="hidden flex-col bg-slate-950 border-b border-slate-800 sticky top-0 z-50">
         <div class="flex justify-between items-center px-4 py-3 bg-slate-900/80 backdrop-blur-sm">
             <div>
-                <h1 class="text-lg font-bold text-white tracking-tight">ROM-based exercise / RBE</h1>
+                <h1 class="text-lg font-bold text-white tracking-tight">ROM-Based Exercise (RBE)</h1>
                 <p class="text-xs text-slate-400" id="user-email-display"></p>
                 <!-- v0.13.1 (Liam, 23 Nov 2026): tester start screen. Anonymous testers get this button in place of an email address. -->
                 <button id="add-email-btn" onclick="openAddEmail()" class="hidden min-h-[48px] -ml-1 px-1 text-sm text-blue-400 hover:text-blue-300 underline underline-offset-4">Add my email</button>
@@ -758,8 +758,8 @@
                 <span>Training</span>
             </button>
             <button onclick="switchView('food')" id="nav-food" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
-                <span class="text-xs text-slate-300 font-normal">Step 4</span>
-                <span>Food</span>
+                <span class="text-xs text-slate-300 font-normal">Optional</span>
+                <span>Protein</span>
             </button>
             <button onclick="switchView('home')" id="nav-home" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
                 <span class="text-xs text-slate-300 font-normal">Step 5</span>
@@ -1138,7 +1138,7 @@
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-slate-900/30 border border-blue-500/20 p-5 rounded-2xl">
-                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-2">Smart Progression</h3>
+                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-2">How your target progresses</h3>
                 <p class="text-slate-300 text-base leading-relaxed">
                     Your target depth moves gradually closer to your own comfortable depth. You started with a <strong class="text-white">20% allowance</strong> in week 1. This usually goes down by 2 percentage points each week.
                     Current allowance: <span id="stat-allowance" class="text-blue-400 font-bold font-mono-display">20%</span>.
@@ -2087,7 +2087,7 @@
                     out[key] = qs.docs.map(d => ({ id: d.id, ...d.data() }));
                 } catch (e) {
                     console.warn(`Export: could not read ${name}:`, e);
-                    notes.push(`Your entries in "${name}" could not be read, so they are not in this file. Ask the research team for them.`);
+                    notes.push(`Your entries in "${name}" could not be read, so they are not in this file. Ask the study team for them.`);
                 }
             }
             try {
@@ -2104,7 +2104,7 @@
                     (notes.length ? ' Some parts could not be included. See "notes" in the file.' : ''));
             } catch (e) {
                 console.error('Export failed:', e);
-                say('Sorry, the file could not be made. Please try again, or ask the research team.');
+                say('Sorry, the file could not be made. Please try again, or ask the study team.');
             }
             if (btn) btn.disabled = false;
         };
@@ -2127,7 +2127,7 @@
             if (window.userData) window.userData.readiness = record;
             const ref = doc(db, "users", window.currentUserId);
             updateDoc(ref, { readiness: record })
-                .catch(e => reportSaveProblem(e, 'Pre-exercise answers'));
+                .catch(e => reportSaveProblem(e, 'readiness answers'));
         };
     </script>
 
@@ -2158,7 +2158,7 @@
         // a painful day, any other stop is ignored by the rules); pain counts once per day.
         // v0.13.1-alpha (23 Nov 2026): a day with only skipped-question sessions no longer breaks the
         // consecutive-pain run; the missed-weeks message shows again when the participant returns.
-        const APP_VERSION = 'v0.13.1-alpha';
+        const APP_VERSION = 'v0.13.2-alpha';
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
@@ -2716,7 +2716,7 @@
 
         // v0.13: the participant message for the end-of-programme review flag.
         // Wording approved by Liam, 23 Nov 2026
-        const END_OF_PROGRAMME_MESSAGE = 'Well done, you\'ve reached the end of the training programme. Please contact the study team to arrange your end-of-programme review. Contact: [TO CONFIRM: research team contact]. You can keep training in the meantime.';
+        const END_OF_PROGRAMME_MESSAGE = 'Well done, you\'ve reached the end of the training programme. Please contact the study team to arrange your end-of-programme review. Contact: [TO CONFIRM: study team contact]. You can keep training in the meantime.';
 
         // v0.13: participant messages for the clinical-review triggers. Each is shown while its
         // trigger is recent (REVIEW_NOTE_DAYS), so a message about a trigger from months ago does
@@ -2727,9 +2727,9 @@
         // Wording approved by Liam, 23 Nov 2026
         const REVIEW_NOTE_DAYS = 14;
         const REVIEW_MESSAGES = {
-            consecutive_pain: 'You\'ve told us about pain or discomfort on two training days in a row. Please contact the study team so we can talk it through. Contact: [TO CONFIRM: research team contact]. You can keep training, but never push through pain.',
-            missed_weeks: 'You\'ve missed two weeks of training in a row. Please contact the study team so we can check how you\'re getting on. Contact: [TO CONFIRM: research team contact]. You can pick your training up again whenever you\'re ready.',
-            allowance_cap: 'Your target has been eased as far as it goes. Please contact the study team so we can review your programme with you. Contact: [TO CONFIRM: research team contact]. You can keep training in the meantime.'
+            consecutive_pain: 'You\'ve told us about pain or discomfort on two training days in a row. Please contact the study team so we can talk it through. Contact: [TO CONFIRM: study team contact]. You can keep training, but never push through pain.',
+            missed_weeks: 'You\'ve missed two weeks of training in a row. Please contact the study team so we can check how you\'re getting on. Contact: [TO CONFIRM: study team contact]. You can pick your training up again whenever you\'re ready.',
+            allowance_cap: 'Your target has been eased as far as it goes. Please contact the study team so we can review your programme with you. Contact: [TO CONFIRM: study team contact]. You can keep training in the meantime.'
         };
 
         function updateReviewNotes(endOfProgramme, triggers, sessions) {
