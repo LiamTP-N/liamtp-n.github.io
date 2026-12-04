@@ -1,6 +1,1953 @@
 {
   "jobs": [
     {
+      "id": "e5ed5e0dc06ed74a",
+      "title": "Senior Lecturer in Sport Performance Analysis",
+      "organisation": "University of Stirling",
+      "location": "Stirling",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW247/senior-lecturer-in-sport-performance-analysis",
+      "date_posted": "2026-12-04",
+      "closing_date": "05 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£59,390 to £68,817",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 55,
+      "closing_iso": "2027-01-05",
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "f467d7aa47f5e648",
+      "title": "Lecturer in Sports Therapy (HE)",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW194/lecturer-in-sports-therapy-he",
+      "date_posted": "2026-12-04",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £44,352",
+      "categories": [
+        "academic_adjacent",
+        "fe_he_teaching"
+      ],
+      "fit_score": 65,
+      "closing_iso": "2027-01-10",
+      "flags": [],
+      "advert_flags": [
+        "Professional registration"
+      ],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "3777f3054b62e031",
+      "title": "Lecturer in Health Foundation Year",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW165/lecturer-in-health-foundation-year",
+      "date_posted": "2026-12-04",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £44,352",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "be60633905bbab56",
+      "title": "Computational Biology Research Software Engineer",
+      "organisation": "University of Liverpool",
+      "location": "Liverpool, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW275/computational-biology-research-software-engineer",
+      "date_posted": "2026-12-04",
+      "closing_date": "18 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£40,704 to £46,970",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2026-12-18",
+      "flags": []
+    },
+    {
+      "id": "282ddc063562d995",
+      "title": "Research Fellow in Microbiology",
+      "organisation": "University of Southampton",
+      "location": "Southampton",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW228/research-fellow-in-microbiology",
+      "date_posted": "2026-12-04",
+      "closing_date": "01 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£37,369 to £44,352",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-01",
+      "flags": []
+    },
+    {
+      "id": "1aa33643dc7271c0",
+      "title": "Research Assistant - Rare Disease Functional Genomics - Temporary: 22 months",
+      "organisation": "University College Dublin",
+      "location": "Dublin",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW170/research-assistant-rare-disease-functional-genomics-temporary-22-months",
+      "date_posted": "2026-12-04",
+      "closing_date": "05 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£29,685.27 to £30,413.29",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-05",
+      "flags": []
+    },
+    {
+      "id": "f25cd5b8cd594de7",
+      "title": "Research Assistant (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW141/research-assistant-fixed-term",
+      "date_posted": "2026-12-04",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£33,662 to £36,320",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "b2e5a6082e739493",
+      "title": "Research Fellow in In Vitro Models of Human Disease",
+      "organisation": "University of Southampton",
+      "location": "Southampton",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW132/research-fellow-in-in-vitro-models-of-human-disease",
+      "date_posted": "2026-12-04",
+      "closing_date": "31 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£36,636 to £41,064",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-31",
+      "flags": []
+    },
+    {
+      "id": "fd4dd70c575c31ac",
+      "title": "Lecturer/Senior Lecturer in RNA Structural Biology and Cryo-Electron Microscopy",
+      "organisation": "King's College London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW129/lecturer-senior-lecturer-in-rna-structural-biology-and-cryo-electron-microscopy",
+      "date_posted": "2026-12-04",
+      "closing_date": "29 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£53,947 to £74,613",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-29",
+      "flags": []
+    },
+    {
+      "id": "c4188a929d7d29af",
+      "title": "Research Assistant/Associate",
+      "organisation": "Newcastle University",
+      "location": "Newcastle upon Tyne",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW080/research-assistant-associate",
+      "date_posted": "2026-12-04",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£34,630 to £40,704",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "f8d98556261765d0",
+      "title": "Senior Research Fellow",
+      "organisation": "Royal Holloway, University of London",
+      "location": "Egham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW091/senior-research-fellow",
+      "date_posted": "2026-12-04",
+      "closing_date": "11 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£50,927 to £57,666",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-11",
+      "flags": []
+    },
+    {
+      "id": "14afda4ab1f25e22",
+      "title": "Senior Laboratory Research Scientist (Cell Science)",
+      "organisation": "The Francis Crick Institute",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW064/senior-laboratory-research-scientist-cell-science",
+      "date_posted": "2026-12-04",
+      "closing_date": "18 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "From £47,080",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2026-12-18",
+      "flags": []
+    },
+    {
+      "id": "2308dfe363759029",
+      "title": "Research Technician",
+      "organisation": "The University of Manchester",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW253/research-technician",
+      "date_posted": "2026-12-04",
+      "closing_date": "17 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£30,180 to £31,861",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2026-12-17",
+      "flags": []
+    },
+    {
+      "id": "2c5f8d5c30de7c9f",
+      "title": "Research Associate in Human Factors",
+      "organisation": "Imperial College London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW241/research-associate-in-human-factors",
+      "date_posted": "2026-12-04",
+      "closing_date": "20 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£50,733 to £67,351",
+      "categories": [
+        "industry_applied",
+        "research_postdoc"
+      ],
+      "fit_score": 20,
+      "closing_iso": "2026-12-20",
+      "flags": []
+    },
+    {
+      "id": "eacd60a79f766bb3",
+      "title": "Research Fellow - School of Psychology - Grade 7",
+      "organisation": "University of Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW150/research-fellow-school-of-psychology-grade-7",
+      "date_posted": "2026-12-04",
+      "closing_date": "07 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£37,369 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-07",
+      "flags": []
+    },
+    {
+      "id": "9934b89eeefb62be",
+      "title": "Senior Research Associate (Part Time, Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+      "date_posted": "2026-12-04",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£43,099 to £57,666",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "2806cfb0ff1ca32c",
+      "title": "Lecturer/Associate Professor in Post Registration Education (Pharmacists) (1 Post, 0.4 FTE)",
+      "organisation": "University of East Anglia",
+      "location": "Norwich, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW163/lecturer-associate-professor-in-post-registration-education-pharmacists-1-post-04-fte",
+      "date_posted": "2026-12-04",
+      "closing_date": "04 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£48,822 to £58,225",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-04",
+      "flags": []
+    },
+    {
+      "id": "55766ba85b572b58",
+      "title": "Lecturer (Below the Bar) in Medical Imaging & Radiation Therapy (0.5 FTE)",
+      "organisation": "University College Cork",
+      "location": "Cork",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTU771/lecturer-below-the-bar-in-medical-imaging-and-radiation-therapy-05-fte",
+      "date_posted": "2026-12-04",
+      "closing_date": "05 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "€43,028 - €73,909 (Scale B) / €45,116 - €70,327 (Scale A) (pro-rata)",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-05",
+      "flags": []
+    },
+    {
+      "id": "801ddb49cd0d1ebf",
+      "title": "Lecturer in Physiotherapy Practice",
+      "organisation": "University of Stirling",
+      "location": "Stirling",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW121/lecturer-in-physiotherapy-practice",
+      "date_posted": "2026-12-04",
+      "closing_date": "05 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£48,337 to £57,666",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-05",
+      "flags": []
+    },
+    {
+      "id": "f199c6db22b98b8d",
+      "title": "Senior Lecturer (Teaching and Learning) in Occupational Therapy",
+      "organisation": "Liverpool Hope University",
+      "location": "Liverpool",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW116/senior-lecturer-teaching-and-learning-in-occupational-therapy",
+      "date_posted": "2026-12-04",
+      "closing_date": "08 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£47,389 to £56,536",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-08",
+      "flags": []
+    },
+    {
+      "id": "6c618cddc69550e0",
+      "title": "Lecturer in Health Data Science",
+      "organisation": "King's College London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW093/lecturer-in-health-data-science",
+      "date_posted": "2026-12-04",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£54,923 to £64,515",
+      "categories": [
+        "data_science",
+        "fe_he_teaching"
+      ],
+      "fit_score": 30,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "0f0870e7fc25965a",
+      "title": "Research Fellow (IMS342R)",
+      "organisation": "University of Aberdeen",
+      "location": "Aberdeen",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW090/research-fellow-ims342r",
+      "date_posted": "2026-12-04",
+      "closing_date": "18 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £43,099",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-18",
+      "flags": []
+    },
+    {
+      "id": "988be82e8a7f53eb",
+      "title": "Senior Lecturer for Transnational Education (CEBE)",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW224/senior-lecturer-for-transnational-education-cebe",
+      "date_posted": "2026-12-04",
+      "closing_date": "27 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£45,641 to £57,666",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-27",
+      "flags": []
+    },
+    {
+      "id": "249a8ae0f46ed5cc",
+      "title": "Assistant Professor of Philosophy",
+      "organisation": "Frankfurt School of Finance & Management",
+      "location": "Frankfurt an der Oder",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV704/assistant-professor-of-philosophy",
+      "date_posted": "2026-12-04",
+      "closing_date": "15 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Competitive",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "343e3e2f90595d68",
+      "title": "PhD Studentship - High-Throughput Formulation and AI-Guided Optimisation of Advanced Thermal Interface Materials for Offshore Wind Generators",
+      "organisation": "The University of Manchester",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW182/phd-studentship-high-throughput-formulation-and-ai-guided-optimisation-of-advanced-thermal-interface-materials-for-offshore-wind-generators",
+      "date_posted": "2026-12-04",
+      "closing_date": "04 Mar",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-03-04",
+      "flags": []
+    },
+    {
+      "id": "15545c8c7012a644",
+      "title": "Research Fellow in the Sociology of AI and Work",
+      "organisation": "London School of Economics and Political Science",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW160/research-fellow-in-the-sociology-of-ai-and-work",
+      "date_posted": "2026-12-04",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£55,028 to £63,404",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "20a5c927fd079589",
+      "title": "Assistant or Associate Professorial Research Fellow in Urban Data Science and Geospatial Analytics",
+      "organisation": "London School of Economics and Political Science",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW156/assistant-or-associate-professorial-research-fellow-in-urban-data-science-and-geospatial-analytics",
+      "date_posted": "2026-12-04",
+      "closing_date": "07 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Assistant Professorial Research Fellow salary is no less than £71,476 per annum. Associate Professorial Research Fellow salary is no less than £84,962 per annum. The salary scale can be found on the LSE Website",
+      "categories": [
+        "data_science",
+        "research_postdoc"
+      ],
+      "fit_score": 19,
+      "closing_iso": "2027-01-07",
+      "flags": []
+    },
+    {
+      "id": "1b33c7e2e09588d8",
+      "title": "Research Associate in Diagrammatic Interactive Theorem Proving",
+      "organisation": "University of Oxford",
+      "location": "Oxford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW117/research-associate-in-diagrammatic-interactive-theorem-proving",
+      "date_posted": "2026-12-04",
+      "closing_date": "14 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£40,178 to £48,700",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "caa0d18437031c86",
+      "title": "Research Associate",
+      "organisation": "University of East London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTU155/research-associate",
+      "date_posted": "2026-12-04",
+      "closing_date": "15 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£47,403",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-15",
+      "flags": []
+    },
+    {
+      "id": "3373d138bc1cea26",
+      "title": "PhD Studentship: Reliable Policy Evaluation and Continual Adaptation for Network Resource Orchestration - PhD Studentship (Faculty Funded)",
+      "organisation": "University of Exeter",
+      "location": "Exeter",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW054/phd-studentship-reliable-policy-evaluation-and-continual-adaptation-for-network-resource-orchestration-phd-studentship-faculty-funded",
+      "date_posted": "2026-12-04",
+      "closing_date": "07 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "UK tuition fees and an annual tax-free stipend of at least £21,805 per year",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-07",
+      "flags": []
+    },
+    {
+      "id": "cf4387e848c36b73",
+      "title": "PhD Studentship: Robust Bayesian Experimental Design and Inference",
+      "organisation": "University of Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV959/phd-studentship-robust-bayesian-experimental-design-and-inference",
+      "date_posted": "2026-12-04",
+      "closing_date": "04 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "The scholarship will cover home tuition fees, training support, and a stipend at standard rates for 3-3.5 years.",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-04",
+      "flags": []
+    },
+    {
+      "id": "f0c1afee48da00ea",
+      "title": "Lecturer in Civil Engineering",
+      "organisation": "Abertay University",
+      "location": "Dundee",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW284/lecturer-in-civil-engineering",
+      "date_posted": "2026-12-04",
+      "closing_date": "24 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560.18 to £46,969.76",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-24",
+      "flags": []
+    },
+    {
+      "id": "f7d5c2025be4a612",
+      "title": "PhD Studentship: Suppressing Incoherent Scatter in THz Communications",
+      "organisation": "University of Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV183/phd-studentship-suppressing-incoherent-scatter-in-thz-communications",
+      "date_posted": "2026-12-04",
+      "closing_date": "15 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Not Specified",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "4915b2099a42d1bf",
+      "title": "PhD Studentship: Underpinning Biological Macromolecule Science with Terahertz and Infrared Waves",
+      "organisation": "University of Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV171/phd-studentship-underpinning-biological-macromolecule-science-with-terahertz-and-infrared-waves",
+      "date_posted": "2026-12-04",
+      "closing_date": "15 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Not Specified",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "21dd8cb0b9fabdc1",
+      "title": "PhD Studentship: Optical-pump TeraHertz-probe Near-field Microscopy and Space-time Metasurfaces",
+      "organisation": "University of Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV164/phd-studentship-optical-pump-terahertz-probe-near-field-microscopy-and-space-time-metasurfaces",
+      "date_posted": "2026-12-04",
+      "closing_date": "15 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Please see advert for details",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "481e9b6f924d0369",
+      "title": "PhD Studentship: Development of an integrated EMAT-laser system for in-process quality monitoring in harsh manufacturing environments",
+      "organisation": "University of Bristol",
+      "location": "Bristol",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW255/phd-studentship-development-of-an-integrated-emat-laser-system-for-in-process-quality-monitoring-in-harsh-manufacturing-environments",
+      "date_posted": "2026-12-04",
+      "closing_date": "08 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£20,119 to £21,792",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-08",
+      "flags": []
+    },
+    {
+      "id": "abdae9842c9742b7",
+      "title": "PhD Studentship - AI-Enabled 4D Imaging of Defect-Sensitive Damage in Metal Matrix Composites for Space Structures",
+      "organisation": "The University of Manchester",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW189/phd-studentship-ai-enabled-4d-imaging-of-defect-sensitive-damage-in-metal-matrix-composites-for-space-structures",
+      "date_posted": "2026-12-04",
+      "closing_date": "04 Mar",
+      "type": "",
+      "description": "",
+      "salary_text": "Not Specified",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-03-04",
+      "flags": []
+    },
+    {
+      "id": "50bc87abbe4f7ac9",
+      "title": "Research Fellow in Fibre Optics for Quantum Applications",
+      "organisation": "University of Southampton",
+      "location": "Southampton",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW075/research-fellow-in-fibre-optics-for-quantum-applications",
+      "date_posted": "2026-12-04",
+      "closing_date": "31 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£37,369 to £45,641",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-31",
+      "flags": []
+    },
+    {
+      "id": "4407f62de9ee44fd",
+      "title": "PhD Studentship: Nonlinear Dynamics/Vibration Attenuation: Shock and Vibration Mitigation in Rotary Steerable Tools",
+      "organisation": "Swansea University",
+      "location": "Swansea",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW046/phd-studentship-nonlinear-dynamics-vibration-attenuation-shock-and-vibration-mitigation-in-rotary-steerable-tools",
+      "date_posted": "2026-12-04",
+      "closing_date": "01 Feb",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-02-01",
+      "flags": []
+    },
+    {
+      "id": "1e92ff654ba8ce99",
+      "title": "PhD Studentship: Dynamic THz Wavefront Shaping Using 3D Photo-Activated Metamaterials – Industrial PhD in Physics (Fully-Funded Studentship with Enhanced Stipend)",
+      "organisation": "University of Exeter",
+      "location": "Exeter",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW044/phd-studentship-dynamic-thz-wavefront-shaping-using-3d-photo-activated-metamaterials-industrial-phd-in-physics-fully-funded-studentship-with-enhanced-stipend",
+      "date_posted": "2026-12-04",
+      "closing_date": "18 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "UK tuition fees, training budget, and an annual tax-free uplifted stipend.",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-18",
+      "flags": []
+    },
+    {
+      "id": "3e1c5e457ad31daa",
+      "title": "Postdoctoral Research Associate in Theoretical Particle Physics",
+      "organisation": "University of Liverpool",
+      "location": "Liverpool",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW260/postdoctoral-research-associate-in-theoretical-particle-physics",
+      "date_posted": "2026-12-04",
+      "closing_date": "25 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£40,704 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-25",
+      "flags": []
+    },
+    {
+      "id": "37434de2f0ea0bff",
+      "title": "Postdoctoral Research Associate/ Fellow for Project BREATHE",
+      "organisation": "University of Exeter",
+      "location": "Exeter",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW231/postdoctoral-research-associate-fellow-for-project-breathe",
+      "date_posted": "2026-12-04",
+      "closing_date": "12 Feb",
+      "type": "",
+      "description": "",
+      "salary_text": "£35,302 to £44,352",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-02-12",
+      "flags": []
+    },
+    {
+      "id": "af2f87f0518e29d4",
+      "title": "Research Associate in Probability/Combinatorics",
+      "organisation": "King's College London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW060/research-associate-in-probability-combinatorics",
+      "date_posted": "2026-12-04",
+      "closing_date": "07 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£46,004 to £48,399",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-07",
+      "flags": []
+    },
+    {
+      "id": "a16c415eb2d8f313",
+      "title": "Postdoctoral Research Associate in Combinatorics",
+      "organisation": "University of Oxford",
+      "location": "Oxford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW089/postdoctoral-research-associate-in-combinatorics",
+      "date_posted": "2026-12-04",
+      "closing_date": "06 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£42,434 to £48,700",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-06",
+      "flags": []
+    },
+    {
+      "id": "2241260da852e8be",
+      "title": "Postdoctoral Research Associate in Amplitudes and Holography",
+      "organisation": "University of Oxford",
+      "location": "Oxford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW079/postdoctoral-research-associate-in-amplitudes-and-holography",
+      "date_posted": "2026-12-04",
+      "closing_date": "06 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£42,434 to £48,700",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-06",
+      "flags": []
+    },
+    {
+      "id": "51ac3211aff2ac8d",
+      "title": "Senior Research Associate in Pure Mathematics",
+      "organisation": "University of Bristol",
+      "location": "Bristol",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW078/senior-research-associate-in-pure-mathematics",
+      "date_posted": "2026-12-04",
+      "closing_date": "17 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£45,641 to £51,258",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-17",
+      "flags": []
+    },
+    {
+      "id": "0f6fc3a3e5f8fd96",
+      "title": "Lecturer in Psychology",
+      "organisation": "Abertay University",
+      "location": "Dundee",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW283/lecturer-in-psychology",
+      "date_posted": "2026-12-04",
+      "closing_date": "14 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560.18 to £46,969.76",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "d2a3bb1e42942920",
+      "title": "Lecturer in Psychology - FTC for 2 years (2 Posts Available: 1 x 1.0FTE and 1 x 0.6FTE)",
+      "organisation": "University of Chester",
+      "location": "Chester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW199/lecturer-in-psychology-ftc-for-2-years-2-posts-available-1-x-10fte-and-1-x-06fte",
+      "date_posted": "2026-12-04",
+      "closing_date": "17 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£40,704 to £44,352",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-17",
+      "flags": []
+    },
+    {
+      "id": "a39416377e9e60ad",
+      "title": "Assistant Professorial Research Fellow in AI and Society",
+      "organisation": "London School of Economics and Political Science",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW180/assistant-professorial-research-fellow-in-ai-and-society",
+      "date_posted": "2026-12-04",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£71,476 to £88,722",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "7280ce41900c6038",
+      "title": "PhD Studentship: Classifying and modifying cognitive states",
+      "organisation": "University of Surrey",
+      "location": "Guildford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW113/phd-studentship-classifying-and-modifying-cognitive-states",
+      "date_posted": "2026-12-04",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Four years of full-time funding, including tuition fees at the UK rate and a UKRI-rate stipend (currently £21,805 per annum for the 2026/27 academic year, subject to annual uprating).",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "1700a8a422aaab4f",
+      "title": "Lecturer - Mental Health and Wellbeing",
+      "organisation": "UCLan London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTN515/lecturer-mental-health-and-wellbeing",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "",
+      "salary_text": "Competitive",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d753a569cd19aefe",
+      "title": "Limited Term Appointment: Teaching Lecturer or Assistant Teaching Professor – Physical Geography",
+      "organisation": "Saint Mary's University",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "AcademicWork",
+      "url": "https://www.academicwork.ca/jobs/limited-term-appointment-teaching-lecturer-or-assistant-teaching-professor-physical-geography-saint-mary-s-university",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Limited Term Appointment: Teaching Lecturer or Assistant Teaching Professor – Physical Geography Skip to main content Canadian Association of University Teachers Association canadienne des professeures et professeurs d'université Français CAUT’s online source for professionals looking for a job in higher education or trying to fill a position. Job Seeker Notification CAUT.ca Post a Job Post Commercial Ad Contact Back Print Limited Term Appointment: Teaching Lecturer or Assistant Teaching Profess...",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a0a02361fbb09315",
+      "title": "Assistant or Associate Professor of Planning",
+      "organisation": "University of Calgary",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "AcademicWork",
+      "url": "https://www.academicwork.ca/jobs/assistant-or-associate-professor-of-planning-university-of-calgary",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Assistant or Associate Professor of Planning Skip to main content Canadian Association of University Teachers Association canadienne des professeures et professeurs d'université Français CAUT’s online source for professionals looking for a job in higher education or trying to fill a position. Job Seeker Notification CAUT.ca Post a Job Post Commercial Ad Contact Back Print Assistant or Associate Professor of Planning University of Calgary Region Alberta Posting Date December 3, 2026 Advertised un...",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5681365b293325f7",
+      "title": "Assistant Professor of Architecture (2 FT positions)",
+      "organisation": "University of Calgary",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "AcademicWork",
+      "url": "https://www.academicwork.ca/jobs/assistant-professor-of-architecture-2-ft-positions-university-of-calgary",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Assistant Professor of Architecture (2 FT positions) Skip to main content Canadian Association of University Teachers Association canadienne des professeures et professeurs d'université Français CAUT’s online source for professionals looking for a job in higher education or trying to fill a position. Job Seeker Notification CAUT.ca Post a Job Post Commercial Ad Contact Back Print Assistant Professor of Architecture (2 FT positions) University of Calgary Region Alberta Posting Date December 3, 20...",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d7a8a96825f83f53",
+      "title": "Assistant Professor of Architecture (History and Theory)",
+      "organisation": "University of Calgary",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "AcademicWork",
+      "url": "https://www.academicwork.ca/jobs/assistant-professor-of-architecture-history-and-theory-university-of-calgary",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Assistant Professor of Architecture (History and Theory) Skip to main content Canadian Association of University Teachers Association canadienne des professeures et professeurs d'université Français CAUT’s online source for professionals looking for a job in higher education or trying to fill a position. Job Seeker Notification CAUT.ca Post a Job Post Commercial Ad Contact Back Print Assistant Professor of Architecture (History and Theory) University of Calgary Region Alberta Posting Date Decemb...",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8fd8c443acbb0979",
+      "title": "Senior Research Data Scientist",
+      "organisation": "University Hospitals Plymouth NHS Trust",
+      "location": "Plymouth, South West England",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989410050?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job summary The post holder will act as a specialist health data scientist and technical lead within the Research & Development department at University Hospitals Plymouth NHS Trust (UHP). They will provide advanced analytical, machine learning, governance, reporting and service-development expertise across diverse medical and clinical datasets.Working at Band 6, the post holder will work with a degree of autonomy within defined operational policies, exercising independent judgement on complex …",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "45c04323e9231f0c",
+      "title": "Manager, Quality Clinical Risk Management",
+      "organisation": "Johnson & Johnson",
+      "location": "High Wycombe, Buckinghamshire",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989403087?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn …",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a2b612db5bae2087",
+      "title": "Data Scientist",
+      "organisation": "NHS South Yorkshire Integrated Care Board",
+      "location": "Norton, Sheffield",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989384959?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job summary All applicants will be notified of the outcome of their application in the new year. This is an opportunity to apply advanced analytical and data science techniques to complex health and care challenges across South Yorkshire. Working within a multidisciplinary Data & Analytics team, you will develop practical solutions using statistical modelling, machine learning, time-series analysis, optimisation and simulation. You will use tools such as Python, R and SQL to explore and model c…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "dacf20fd7ffef49f",
+      "title": "Senior Director - Digital Health",
+      "organisation": "Nordic Consulting Partners",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989417795?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Make a difference. Be happy. Grow your career. •Responsible for the project management and delivery of IT business strategy consulting services •Assists clients in defining and formulating their IT strategy through the review of business objectives and value proposition •Advises senior management on future business direction and aligns IT with business/corporate priorities, strategies, and operating models •Recommends long-term improvements and changes to organization’s IT systems to support fu…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4e0374c90a8a1ecc",
+      "title": "Clinical Specialist, Youth Mental Health",
+      "organisation": "Google",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989417500?se=qFPBcPjv8RG6ncyjZIJ8OA&utm_medium=api&utm_source=8de31de0&v=21F73B89A34F70CA493EA02477B1FD850426FFCA",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Minimum qualifications: Doctoral degree in a clinical field (e.g. MD, PsyD, PhD, etc.), or equivalent practical experience. 3 years of clinical experience (including training) after the completion of a doctoral degree, or equivalent. 3 years of experience in suicide prevention either through hotlines or specific clinical work. 1 year of experience with evaluation of AI products or digital health product development. Preferred qualifications: Experience with generative AI, including safety appro…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "0a1c47316c4e08fb",
+      "title": "Senior Research Fellow",
+      "organisation": "University of Exeter",
+      "location": "St. Thomas, Exeter",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989415684?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "About The Role Senior Research Fellow T his Engineering and Physical Sciences Research Council (EPSRC) funded full-time post is available immediately till 31st October 2028 in the first instance with a possibility of extension, subject to funding and approval. If further funding may be available but not guaranteed or known at the offset, the following can be included in the advert: In line with the University’s fair employment for all principles , any further funding opportunities identified wi…",
+      "salary_text": "",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "89b326d384d14e0f",
+      "title": "Pe Teacher",
+      "organisation": "ABC Teachers",
+      "location": "Finchfield, Wolverhampton",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989662563?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "We are seeking a dedicated and enthusiastic PE Teacher to join our team. The ideal candidate will have a strong background in physical education, a passion for sports and fitness, and the ability to engage students in a variety of physical activities. You will play a crucial role in promoting a healthy lifestyle and physical fitness among students. Assistance with the completion of ECT may be available for the right candidate Key Responsibilities: Plan, prepare, and deliver comprehensive physic…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "9c918072adfc1fc8",
+      "title": "Sports Graduate Learning Mentor - Sunderland",
+      "organisation": "Protocol Education",
+      "location": "Sunderland Bridge, Durham",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989662510?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Sports Graduate Learning Mentor - Sunderland Have you studied Sports Coaching, Sports Science, Physical Education, Exercise Science, or a related subject? We are recruiting a Sports Graduate Learning Mentor to support pupils who benefit from positive role models and relationship-based support. The successful candidate will use their sporting background to engage students, encourage confidence, and support them throughout the school day. Your Role Supporting pupils during lessons Encouraging eng…",
+      "salary_text": "",
+      "categories": [
+        "academic_sport",
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8203e635b8dc8a09",
+      "title": "First Team Performance Coach",
+      "organisation": "Fulham FC",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989416865?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Description Fulham Football Club, a club rich in history and ambition, offers a unique opportunity to work within one of England’s most admired footballing institutions. With a reputation for fostering talent and embracing innovation, we pride ourselves on delivering excellence both on and off the pitch. Joining our Performance Team means becoming part of a forward-thinking environment committed to optimising player performance at the highest level. Position Purpose The Performance Coach will s…",
+      "salary_text": "",
+      "categories": [
+        "industry_applied"
+      ],
+      "fit_score": 12,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4c92c3b00a113776",
+      "title": "Lecturer in Sports Therapy",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham, West Midlands",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5988881803?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Title: Lecturer in Sports Therapy Location: Birmingham Salary: £39,560 - £44,352 per annum - AC2 Job type: Permanent, Full-time UCB is an equal opportunities employer. We are TEF rated Silver, with a Good Ofsted rating. The Role: Inspire the Future of Sports Therapy - Join us as a Lecturer! Are you a graduate Sports Therapist with credible professional experience and a passion for helping students succeed? We are looking for a Lecturer in Sports Therapy to deliver inspiring teaching within …",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent",
+        "fe_he_teaching"
+      ],
+      "fit_score": 65,
+      "closing_iso": null,
+      "flags": [],
+      "advert_flags": [
+        "Professional registration"
+      ],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "25184c13ffe081b9",
+      "title": "Wellbeing Exercise Referral Instructor",
+      "organisation": "University of Salford",
+      "location": "Salford, Greater Manchester",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989409656?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Description Opportunity Overview The University of Salford has an exciting opportunity available for a Wellbeing Exercise Instructor to join our Physical Activity Team. This is a new team within the sports centre and will give the successful candidate the opportunity to make a meaningful impact on wellbeing both within our organisation and in the wider community. The operation of the Sports Centre is managed by the Head of Sport and Residential Services and the position of Wellbeing Exercise Re…",
+      "salary_text": "",
+      "categories": [
+        "academic_sport",
+        "fe_he_teaching"
+      ],
+      "fit_score": 42,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a21d89c47af16c31",
+      "title": "Sport Lecturer – 0.9",
+      "organisation": "Dudley College of Technology",
+      "location": "Dudley, West Midlands",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989053774?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Sport Lecturer – 0.9 £30,112 - £42,273 per annum Dudley College of Technology is one of the most successful further education colleges in the UK, providing a wide range of education and training programmes across the West Midlands. With a Large estate centred on the Dudley and Brierley Hill Learning Quarters, it provides inspirational facilities, in which students can access world-leading technology at the forefront of Further Education. Graded ‘Good’ by Ofsted in our most recent inspection in …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 55,
+      "closing_iso": null,
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "be607e9b4b123cf5",
+      "title": "Lecturer in Health Foundation Year",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham, West Midlands",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5988881774?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Title: Lecturer in Health Foundation Year Location: Birmingham Salary: £39,560 - £44,352 per annum - AC2 Job type: Permanent, Full-time UCB is an equal opportunities employer. We are TEF rated Silver, with a Good Ofsted rating. The Role: Inspire confidence. Unlock potential. Shape students' futures. Make a difference at the start of students' university journeys. Join our Department of Health, Nutrition and Exercise Sciences as a Lecturer in Health Foundation Year and bring learning to life…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d5f543217cdda8c1",
+      "title": "Helpdesk Co-Ordinator & Billing Administrator",
+      "organisation": "Totalis Solutions",
+      "location": "Belfast, Northern Ireland",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989679751?se=FhBHevjv8RGhyeQxwmvaPQ&utm_medium=api&utm_source=8de31de0&v=CE69DDF349C07DA1328D32EC9F51810E711AB041",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Title: Helpdesk and Billing Administrator Department: TOTALIS Maintenance Department, Belfast Reports to: Head of Department Location: Totalis Head Office Employment Type: Full-Time Background Totalis is a private company that has been delivering consistent high-quality solutions for over 20 years to clients in the UK and Ireland. Totalis has developed a one-stop shop approach for clients who require a comprehensive solution to their property portfolio. Providing high-quality solutions to B…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "b46a289a28f4e384",
+      "title": "Senior Data Engineer",
+      "organisation": "Rebel Recruitment Limited",
+      "location": "The Park, Nottingham",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989622255?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Salary: £50,000 - 60,000 per year Requirements: Experience as a Data Engineer, with an understanding of building and maintaining data platforms in a commercial environment Experience with Snowflake or another modern cloud data platform Strong SQL and Python skills, or experience with another relevant programming language Experience building and orchestrating ETL/ELT pipelines Familiarity with tools such as Azure Data Factory, dbt, Microsoft Fabric or Airflow Experience with data warehousing and…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "785bc3df0044fa96",
+      "title": "Training Programme Director - Population and Public Health",
+      "organisation": "NHS England",
+      "location": "Haydon, Taunton",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989397705?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Job summary This is a 0.4 wte post it is Training Programme Director for Population and Public Health. All candidates need to have agreement of their job plan by their employer to deliver on these sessions. As the TPD the candidate will be expected to deputise for the Head of School of Public Health and contribute as a representative in ARCP panels and senior team meetings as appropriate. To develop and manage a high quality, region wide, structured, specialist public health programme, which wi…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent",
+        "fe_he_teaching"
+      ],
+      "fit_score": 35,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "3343f39e138ea541",
+      "title": "Training Programme Director for Plastic Surgery (London)",
+      "organisation": "NHS England",
+      "location": "Canary Wharf, East London",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989387699?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Job summary An outstanding individual is sought to fulfil the role of Training Programme Director for Plastic Surgery for London. The role of Training Programme Director is to work with and support the Postgraduate Dean in leading the delivery of a wide range of functions within their specialty, aligned to the NHS England mandate. The Programme Director will ensure that both national standards, determined by the Royal College and also guidelines and standards established within Plastic Surgery …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "9af50f3f35c3da09",
+      "title": "Youth Kitchen Head of Curriculum-Part Time 3 days, term time only. - London",
+      "organisation": "itsu",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989377388?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Youth Kitchen Head of Curriculum-Part Time 3 days, term time only. - London this is Youth KITCHEN With its best-in-class-food, latest technology, innovation, and talented workforce, itsu is the future of fast food. Youth Kitchen is a UK charity on a mission. We want all students to leave school with the nutritional knowledge and practical skills needed to lead healthier lives. Inspired by the approach to nutrition education in East Asian Youth Kitchen primarily supports teachers and students wi…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "807cecde8c708614",
+      "title": "Casual Research Assistant 1",
+      "organisation": "McGill University",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989419225?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "This is not a job posting, it was created to allow a particular person(s) to enter their personal information and be appointed to a position at McGill University. If you have not been sent this URL directly by a university administrator/recruiter please do not apply. Hiring Unit: School of Physical & Occupational Therapy Position Summary: Under the guidance and in collaboration with the research team, the Research Assistant (RA) will contribute to all aspects of a scoping review project, includ…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "61fb3a0e25f571e2",
+      "title": "Postdoctoral Fellow - TRAIL Lab",
+      "organisation": "Holland Bloorview Kids Rehabilitation Hospital",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989418521?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Title : Postdoctoral Fellow (TRAIL lab) Start Date : April 5, 2027 End Date: March 31, 2028 Reporting to : Dr. Sally Lindsay This is a 1-year, temporary full-time position with potential for renewal depending on funding and performance. Applications are invited for a postdoctoral fellow with interest in improving health equity and social justice for children and youth with disabilities and their families. This fellow will work with a Senior Scientist and multi-disciplinary research teams in the…",
+      "salary_text": "",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "44aff4dc32f1af4c",
+      "title": "Canada Impact Emerging Leader – Scientist, Mental and Behavioural Health in Childhood Disability",
+      "organisation": "Holland Bloorview Kids Rehabilitation Hospital",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989410373?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "POSITION DESCRIPTION The Canada Impact Emerging Leaders program is a one-time initiative designed to support institutions in attracting internationally based Early Career Researchers (ECR) to Canada. Emerging Leaders will receive research funding and institutional supports to advance transformative research in Canada’s strategic priority areas , build partnerships across sectors and borders, and translate their research into applications and impacts that benefit Canadians and the world. The Blo…",
+      "salary_text": "",
+      "categories": [
+        "research_mgmt"
+      ],
+      "fit_score": 6,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5b639162e9f2a13e",
+      "title": "Technicien/Technologue de laboratoire / Lab Technician/Technologist - onsite in Quebec City",
+      "organisation": "Ciena Government Solutions",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989425642?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "As the global leader in high-speed connectivity, Ciena builds the critical infrastructure powering the AI era. We’re a technology company shaping the future of networking, guided by innovation, integrity, and collaboration. Through development opportunities, meaningful work, and flexibility, Ciena supports growth and well-being—on and off the job. Connect with a career that matters. Ciena est à la recherche d’une personne polyvalente, organisée et débrouillarde pour se joindre à son équipe des …",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "878ce9ed4821932e",
+      "title": "Research Technician III, Lunenfeld-Tanenbaum Research Institute (LTRI)",
+      "organisation": "Hennick Bridgepoint Hospital, Sinai Health",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989423008?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description Job Description The Lunenfeld-Tanenbaum Research Institute of Mount Sinai Hospital, a University of Toronto affiliated research centre, is one of the world's leading centres in biomedical research. With ground-breaking discoveries in research areas such as diabetes, genetic disorders, cancer and women’s and infants’ health, the Institute is committed to excellence in health research and the training of young investigators. Strong partnerships with the clinical programs of Mount …",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "1a6f0ef10fb65728",
+      "title": "Software Developer III, Developer Platform",
+      "organisation": "Verily",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989418763?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "About Verily Health Inc. At the intersection of technology, data science, and healthcare, Verily Health transforms complex health data into trusted intelligence, enabling health solutions that are more personal, predictive, and precise. Verily’s flagship Governed Health Intelligence platform, Verily Pre, enables healthcare organizations to responsibly govern, model, and securely activate their protected health data at scale, deploying intelligence with the scientific rigor, oversight, and audit…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "bd922bae64a80940",
+      "title": "Research Data Analyst II (SRI) - Evaluative Clinical Sciences - Temporary Part-Time 2026-19389",
+      "organisation": "Sunnybrook Health Sciences Centre",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989410717?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Sunnybrook Health Sciences Centre is one of Canada's largest and most research-intensive academic hospitals, committed to excellence in patient care, research, and education. The Dan Women & Babies Program is dedicated to advancing the health and well-being of women and infants through clinical care, research, and quality improvement (QI) initiatives. Our Program generates rich data across a broad spectrum of electronic platforms — encompassing obstetrical care, neonatal outcomes, ultrasound, l…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a282eeeadd942029",
+      "title": "Senior Product Manager - Remote Canada",
+      "organisation": "Smile Digital Health",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5989423346?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Working for a company like Smile Digital Health means supporting our mandate for BetterGlobalHealth . We strive towards this goal every day, and the results can be seen in the impact of our innovative health data platform and data management solutions, which are used in over 20 countries. We were 19 on Deloitte's Technology Fast 50 Ranking for 2024! Smile Digital Health makes it easy for healthcare stakeholders to collect and exchange data with our leading FHIR-based data liberation platform. A…",
+      "salary_text": "",
+      "categories": [
+        "data_science",
+        "health_tech"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "38016ca6fef598b8",
+      "title": "Outdoor PE & Sports Instructor - Alternative Provision",
+      "organisation": "Tradewind Recruitment",
+      "location": "Burnley",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/outdoor-pe-sports-instructor-alternative-provision/57651135",
+      "date_posted": "2026-12-04",
+      "closing_date": "15/01/2027",
+      "type": "",
+      "description": "An established, forward-thinking Alternative Provision (AP) in Burnley (BB10-BB12) is looking to appoint an energetic, resilient Outdoor PE & Sports Instructor to join their team on a full-time, temp-to-perm basis starting January 2027 . Supporting small groups of young people (Key Stage 3 and Key Stage 4) with Social, Emotional and Mental Health (SEMH) needs, Autism (ASD), and barriers to mainstream education, this provision uses physical a...",
+      "salary_text": "£136 to £169",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "32c436ec43285b49",
+      "title": "Head of Department ALFIE",
+      "organisation": "Windsor Forest Colleges Group",
+      "location": "SL66QR",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/head-of-department-alfie/57650779",
+      "date_posted": "2026-12-04",
+      "closing_date": "15/01/2027",
+      "type": "",
+      "description": "Windsor Forest Colleges Group is looking for a Head of Department to lead our Adult Learning for Independence and Employment (ALFIE) provision across Berkshire College of Agriculture and Slough & Langley College, on a permanent, full-time basis. This role pays Scale M38 47,456 up to M41 50,701 per annum. Head of Department - ALFIE ALFIE offers part-time courses for adults aged 19 and over with mild to moderate learning difficulties, helping ...",
+      "salary_text": "£47,456 to £50,701",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "2bcc6c43aead3311",
+      "title": "Assistant Principal – Apprenticeships, Skills and Inclusion",
+      "organisation": "Havant and South Downs College Group",
+      "location": "PO78AA",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/assistant-principal--apprenticeships-skills-and-inclusion/57649448",
+      "date_posted": "2026-12-04",
+      "closing_date": "13/12/2026",
+      "type": "",
+      "description": "Contract Type: Permanent About the Role Help shape the future of education, skills and opportunity HSDC is seeking an ambitious, innovative and experienced senior leader to join our College Leadership Team as Assistant Principal: Apprenticeships, Skills and Inclusion. This is an exciting opportunity to influence the strategic direction of a major further education college group, bringing together apprenticeships, adult education, employer partne...",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-13",
+      "flags": []
+    },
+    {
+      "id": "f6d26eadee6d4f46",
+      "title": "Lecturer of Engineering",
+      "organisation": "Havant and South Downs College Group",
+      "location": "PO78AA",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/lecturer-of-engineering/57649487",
+      "date_posted": "2026-12-04",
+      "closing_date": "10/12/2026",
+      "type": "",
+      "description": "Contract Type: 0.5 FTE / Permanent About the Role We are seeking an enthusiastic and inspirational Lecturer of Engineering to deliver high-quality teaching, learning and assessment, supporting students to achieve their full potential and progress successfully. You will play an important role in creating an engaging learning environment, maintaining high standards and promoting a culture of high expectations and mutual respect. Working collaborat...",
+      "salary_text": "£16,255 to £21,242",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-10",
+      "flags": []
+    },
+    {
+      "id": "f863427abeb94f62",
+      "title": "Senior Machine Learning Product Engineer, Growth Alliance (all genders)",
+      "organisation": "HelloFresh",
+      "location": "Warszawa, Masovian Voivodeship, Poland",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://careers.hellofresh.com/global/en/job/8382590?gh_jid=8382590",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "<p>At HelloFresh, the goal is to change the way people eat forever by delivering high-quality food across 18 countries and 3 continents. As a global food solutions group and the world's leading meal kit provider, the portfolio includes HelloFresh, Green Chef, EveryPlate, Chefs Plate, Factor_, and Youfoodz.</p> <p>Engaging with HelloFresh in Warsaw means collaborating with HelloTech-a global technology division of over 1,000 people powering an end-to-end food ecosystem. From digital personalizati...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a727feafc6692b55",
+      "title": "Research Engineer / Research Scientist, Finetuning",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 id=\"about-the-role\" data-lfile-container=\"08a22ee8-430c-4d09-8336-ad1aa67415dd\" data-pm-slice...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4fb875ac6ab459aa",
+      "title": "(Senior) Embedded Engineer (m/f/d) Sports Technology",
+      "organisation": "KINEXON",
+      "location": "Munich",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://www.kinexon.com/jobs?gh_jid=5058932101",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "<h3><img style=\"max-width: 100%;\" src=\"https://hs.kinexon.com/hubfs/KINEXONSports_General__Sports_Overview.jpg\" alt=\"\" width=\"700\"></h3> <p><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 2\"><strong>KINEXON Sports</strong> stands as a <strong>global pioneer in delivering cutting-edge tracking and analysis technology</strong> tailored for <strong>professional sports</strong>. We track movement and position data of players and official match balls, transform it into valuable analyses...",
+      "categories": [
+        "industry_applied"
+      ],
+      "fit_score": 12,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d5144c0b18f739d4",
+      "title": "Postdoctoral Research Associate Global Socio-Economic Rights, Local Contexts: Work in East Africa and Western Europe, 1880 to the Present",
+      "organisation": "University of Edinburgh",
+      "location": "Edinburgh - Central Area, Midlothian, United Kingdom",
+      "country": "UK",
+      "source": "Oracle ORC",
+      "url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15279",
+      "date_posted": "2026-12-04",
+      "closing_date": "2026-12-18",
+      "type": "",
+      "description": "We are looking for a highly motivated and professional individual to work on the AHRC -funded project ‘Global Socio-Economic Rights, Local Contexts: Work in East Africa and Western Europe, 1880 to the Present’.     History",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-18",
+      "flags": []
+    },
+    {
+      "id": "d0d5011b5c956f93",
+      "title": "Associate Research Professor (Part Time, Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58022/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "The Leverhulme Centre for the Future of Intelligence (CFI) within the Institute for Technology and Humanity (ITH) is inviting applications for an Associate Research Professor to help lead a growing research programme on digital minds and AI welfare. The work itself sits within Cambridge Digital Minds (CDM) a research group directed by Dr Lucius Caviola. This is a part-time, fixed-term position for 2 years in the first instance, for 4 to 12 hours per week (approximately 0.1 to 0.33 FTE), to be ag...",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "92d160b72552075e",
+      "title": "EPSRC DLA Studentship - Atomistically-informed modelling of multiphase detonation",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58046/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Rotating detonation engines (RDEs) burn fuel in a supersonic, self-sustaining detonation wave instead of a slow flame. This gives pressure-gain combustion with higher theoretical efficiency, in a compact combustor with no moving parts, which makes RDEs attractive for future aircraft, high-speed flight and power generation. Practical engines must run on liquid fuels, so the fuel is injected as a spray and must vaporise and react within microseconds of being hit by the leading shock. Whether a spr...",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "859e3c94c4bdb176",
+      "title": "EPSRC DLA Studentship - AI-Driven Design of Robust Genetic Circuits",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58045/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Synthetic biology offers exciting opportunities to programme cells to regulate biological processes and respond to changing environments. However, designing genetic circuits that reliably achieve a desired function remains challenging. A circuit that performs well in a mathematical model may be difficult to implement using available biological components, or may lose its functionality when interacting with its cellular environment, for example through competition for shared resources. This PhD p...",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8f054929395d5d8b",
+      "title": "EPSRC IDLA Studentship with UK Atomic Energy Authority (UKAEA) - Recurrent Neural Operator++: A Foundation Model for Constitutive Description of Solids",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58043/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Engineering design relies on constitutive models that predict how materials respond to loading. Today these models are built one material at a time, and they often have to be redeveloped when the chemistry, processing or microstructure changes. Can a single learned model describe the path-dependent behaviour of many materials? Working with Dr Burigede Liu at Cambridge and researchers at the UK Atomic Energy Authority (UKAEA), you will develop Recurrent Neural Operator++ (RNO++), a foundation mod...",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "75fa96a174f61084",
+      "title": "Research Assistant / Associate in Rock Magnetism x 2 (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58031/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "We are inviting applications for up to two Post-Doctoral Research Associate (PDRA) positions in rock magnetism to join an ERC Advanced Grant-funded study: MINGLE (\"Magnetic Interactions, Natural Geometries and Landscapes of Energy\"). MINGLE builds on the pioneering nanopaleomagnetic approach developed by PI Richard Harrison over the past decade. It aims to establish 3D magnetic vector tomography as a mainstream method to image the behaviour of micron-scale natural samples in situ as a function o...",
+      "categories": [
+        "technician",
+        "research_postdoc"
+      ],
+      "fit_score": 19,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "292590230e2050ee",
+      "title": "Research Assistant in Rock Magnetism x 2 (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58037/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Applications are invited for two Research Assistants to join the ERC Advanced Grant-funded project: MINGLE (\"Magnetic Interactions, Natural Geometries and Landscapes of Energy\") within the Department of Earth sciences, Cambridge. MINGLE builds on the pioneering nanopaleomagnetic approach developed by PI Richard Harrison over the past decade. It aims to establish 3D magnetic vector tomography as a mainstream method to image the behaviour of micron-scale natural samples in situ as a function of te...",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "af52bf1cd44862a3",
+      "title": "Research Assistant/Associate in Spoken Language Processing (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58048/",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "A position exists, for a Research Assistant/Associate in the Department of Engineering, to work on Spoken Language Processing within the virtual Automated Language Teaching and Assessment (ALTA) Institute. You will extend our research on automatic pronunciation assessment and training for second language learners of English. We work on real-life free speaking and conversational exams and practice tests, closely collaborating with our funder Cambridge University Press and Assessment (CUP&A). The...",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "3bbc8aea41de6358",
+      "title": "Elite Sport Assessor",
+      "organisation": "Loughborough College Group",
+      "location": "Loughborough, Leicestershire",
+      "country": "UK",
+      "source": "UK Sport",
+      "url": "https://www.uksport.gov.uk/global/jobs/loughborough-college-group/2027/01/03/elite-sport-assessor",
+      "date_posted": "2026-12-04",
+      "closing_date": "3 January 2027",
+      "type": "",
+      "description": "Elite Sport Assessor Organisation Loughborough College Group Salary £18.38 per hour Location Loughborough, Leicestershire Contract type Fixed Term (Part time) Closing date 3 January 2027 Job Description We have an exciting opportunity for an Elite Sport Assessor to join our team at Loughborough College Group, based at Loughborough College campus. We are a highly successful College offering a wide range of provision from Level 1 to BSc Honors Degree Level. We have new purpose-built facilities all...",
+      "salary_text": "£18.38 per hour",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
       "id": "df30fbf67272481f",
       "title": "Lecturer (B) in Pharmacy Practice",
       "organisation": "University of Galway",
@@ -18,7 +1965,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 57017,
+      "salary_max": 90957
     },
     {
       "id": "ab874a1118437e38",
@@ -37,7 +1986,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "6a194a203e376eb6",
@@ -56,7 +2008,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "149f9f0a3b062e34",
@@ -77,7 +2032,9 @@
       ],
       "fit_score": 19,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "604a4f1995cf42ed",
@@ -97,7 +2054,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "bc6501d44c411d1a",
@@ -117,7 +2076,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a980b599306e3d7f",
@@ -137,7 +2098,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "848b2e31a1289990",
@@ -157,7 +2120,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "e1d8390fc67280dd",
@@ -177,7 +2142,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "854d974d4cd6ad84",
@@ -197,7 +2164,9 @@
       ],
       "fit_score": 30,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d0859922ce330e43",
@@ -217,7 +2186,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5e72cc5b93c9066c",
@@ -237,7 +2208,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "ab9a3e50460bdc3b",
@@ -257,7 +2230,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "ac58a7f8b1a91b17",
@@ -276,7 +2251,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f37d810de1f34dd1",
@@ -296,6 +2274,1236 @@
       ],
       "fit_score": 12,
       "closing_iso": "2026-12-18",
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
+    },
+    {
+      "id": "f04ccd0ff5886deb",
+      "title": "PhD Studentship - Engineering the Future of Women's Football: Data-Driven Development of Bespoke Performance Apparel for Female Athletes",
+      "organisation": "The University of Manchester",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV830/phd-studentship-engineering-the-future-of-womens-football-data-driven-development-of-bespoke-performance-apparel-for-female-athletes",
+      "date_posted": "2026-12-03",
+      "closing_date": "26 Feb",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-02-26",
+      "flags": []
+    },
+    {
+      "id": "3a4b0f49316d545f",
+      "title": "Lecturer in Sport Coaching",
+      "organisation": "University of Stirling",
+      "location": "Stirling",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV703/lecturer-in-sport-coaching",
+      "date_posted": "2026-12-03",
+      "closing_date": "05 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£48,337 to £57,666",
+      "categories": [
+        "academic_sport",
+        "fe_he_teaching"
+      ],
+      "fit_score": 72,
+      "closing_iso": "2027-01-05",
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "e70a1532291f91be",
+      "title": "Postdoctoral Research and Innovation Associate",
+      "organisation": "Birkbeck, University of London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV889/postdoctoral-research-and-innovation-associate",
+      "date_posted": "2026-12-03",
+      "closing_date": "29 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£45,132 to £51,387",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-29",
+      "flags": []
+    },
+    {
+      "id": "bc1dd74d9ab343e6",
+      "title": "Research Assistant in Epigenomics",
+      "organisation": "Imperial College London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV880/research-assistant-in-epigenomics",
+      "date_posted": "2026-12-03",
+      "closing_date": "06 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£45,399 to £48,876",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-06",
+      "flags": []
+    },
+    {
+      "id": "bd04d417bd764174",
+      "title": "Research Associate in Bioinformatics",
+      "organisation": "The University of Manchester",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV797/research-associate-in-bioinformatics",
+      "date_posted": "2026-12-03",
+      "closing_date": "16 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£38,448 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-16",
+      "flags": []
+    },
+    {
+      "id": "5d1f9881599aa4e5",
+      "title": "Research Fellow - Immunology and Immunotherapy",
+      "organisation": "University of Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV722/research-fellow-immunology-and-immunotherapy",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "752bd33194310c54",
+      "title": "Research Assistant - Vukasinovic Group (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV719/research-assistant-vukasinovic-group-fixed-term",
+      "date_posted": "2026-12-03",
+      "closing_date": "22 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£33,662 to £36,320",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2026-12-22",
+      "flags": []
+    },
+    {
+      "id": "329f834f8458d9e7",
+      "title": "Research Software Engineer - Biophysical Modelling of Pregnancy (10420)",
+      "organisation": "Rosalind Franklin Institute",
+      "location": "Harwell",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV451/research-software-engineer-biophysical-modelling-of-pregnancy-10420",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£40,500",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "606c0272c91e3610",
+      "title": "Research Assistant/Associate (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£33,662 to £46,970",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "d8de5c280755d28f",
+      "title": "Research Assistant in Vision-Based Control of Soft Robots",
+      "organisation": "Queen Mary University of London",
+      "location": "London",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV832/research-assistant-in-vision-based-control-of-soft-robots",
+      "date_posted": "2026-12-03",
+      "closing_date": "17 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,187 to £39,802",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2026-12-17",
+      "flags": []
+    },
+    {
+      "id": "8ce007420708a853",
+      "title": "Research Fellow in Traffic Simulation and Digital Twins",
+      "organisation": "UCL",
+      "location": "London, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV844/research-fellow-in-traffic-simulation-and-digital-twins",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£44,861 to £55,099",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "3c73167dbe65316b",
+      "title": "Senior Research Fellow",
+      "organisation": "University of Exeter",
+      "location": "Exeter",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV789/senior-research-fellow",
+      "date_posted": "2026-12-03",
+      "closing_date": "24 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£52,788 to £68,817",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-24",
+      "flags": []
+    },
+    {
+      "id": "0c0172819003a03f",
+      "title": "Visiting Tutor (Computer Science)",
+      "organisation": "University of Roehampton",
+      "location": "London, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV659/visiting-tutor-computer-science",
+      "date_posted": "2026-12-03",
+      "closing_date": "13 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "Teaching: £57.52 per hour",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-13",
+      "flags": []
+    },
+    {
+      "id": "19a18acd8e0a8e30",
+      "title": "Research Associate & Programme",
+      "organisation": "University of Oxford",
+      "location": "Oxford, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV750/research-associate-and-programme",
+      "date_posted": "2026-12-03",
+      "closing_date": "18 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£50,067 to £59,396",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-18",
+      "flags": []
+    },
+    {
+      "id": "59da9b017adabf61",
+      "title": "EPSRC-IDLA PhD Studentship in Analytical Chemistry and Mass Spectrometry (in Collaboration with Croda International)",
+      "organisation": "University of Reading",
+      "location": "Reading",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV697/epsrc-idla-phd-studentship-in-analytical-chemistry-and-mass-spectrometry-in-collaboration-with-croda-international",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Mar",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-03-03",
+      "flags": []
+    },
+    {
+      "id": "1465c3a0776d884b",
+      "title": "HGV Lecturer",
+      "organisation": "Heart of Yorkshire Education Group",
+      "location": "Castleford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV881/hgv-lecturer",
+      "date_posted": "2026-12-03",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£33,202 to £42,266",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "fcdd22251fa29623",
+      "title": "PhD Studentship: Optimisation of Forging and Heat Treatment of a Novel Maraging Steel for Aerospace",
+      "organisation": "The University of Manchester",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV685/phd-studentship-optimisation-of-forging-and-heat-treatment-of-a-novel-maraging-steel-for-aerospace",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Mar",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-03-03",
+      "flags": []
+    },
+    {
+      "id": "63be0b7de5326082",
+      "title": "Research Fellow in Semiconductor Devices for Physical Credentials",
+      "organisation": "University of Surrey",
+      "location": "Guildford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV679/research-fellow-in-semiconductor-devices-for-physical-credentials",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£38,448 to £43,099",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "ea48f353843bed56",
+      "title": "PhD Studentship: Integrating Experimental Advances with Machine Learning for Digital Transformation in Materials Performance Evaluation and Structural Integrity",
+      "organisation": "University of Surrey",
+      "location": "Guildford",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV653/phd-studentship-integrating-experimental-advances-with-machine-learning-for-digital-transformation-in-materials-performance-evaluation-and-structural-integrity",
+      "date_posted": "2026-12-03",
+      "closing_date": "15 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "Fully and directly funded for this project only. Funding available for 42 months. Home fees equivalent of £5,238, and UKRI standard stiped of £21,805 for 2026-27, and research training support grant of £4,000 over the funding period.",
+      "categories": [
+        "data_science",
+        "research_postdoc"
+      ],
+      "fit_score": 19,
+      "closing_iso": "2027-01-15",
+      "flags": []
+    },
+    {
+      "id": "59463ad804aaaaf2",
+      "title": "Chair Professor / Professor / Associate Professor / Assistant Professor, Department of Applied Mathematics",
+      "organisation": "The Hong Kong Polytechnic University",
+      "location": "Kowloon",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV745/chair-professor-professor-associate-professor-assistant-professor-department-of-applied-mathematics",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "",
+      "description": "",
+      "salary_text": "Competitive",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "f6afed7096f1ffe6",
+      "title": "Associate Professor in Medical Statistics",
+      "organisation": "University of East Anglia",
+      "location": "Norwich",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV882/associate-professor-in-medical-statistics",
+      "date_posted": "2026-12-03",
+      "closing_date": "05 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£58,225",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-05",
+      "flags": []
+    },
+    {
+      "id": "c9eb948d7783e9fb",
+      "title": "Lecturer/Senior Lecturer (Teaching and Research or Education) in Mathematics",
+      "organisation": "Brunel University London",
+      "location": "Beijing, Uxbridge",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV786/lecturer-senior-lecturer-teaching-and-research-or-education-in-mathematics",
+      "date_posted": "2026-12-03",
+      "closing_date": "10 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£44,352 to £66,819",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-10",
+      "flags": []
+    },
+    {
+      "id": "3d29c3391b1b8d44",
+      "title": "Research Associate (Statistician)",
+      "organisation": "Cardiff University",
+      "location": "Cardiff",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV774/research-associate-statistician",
+      "date_posted": "2026-12-03",
+      "closing_date": "13 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£41,885 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-13",
+      "flags": []
+    },
+    {
+      "id": "453d68fedb83db49",
+      "title": "Assistant Lecturer in Art Therapy",
+      "organisation": "Queen Margaret University, Edinburgh",
+      "location": "Edinburgh",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV934/assistant-lecturer-in-art-therapy",
+      "date_posted": "2026-12-03",
+      "closing_date": "16 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £44,352",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-16",
+      "flags": []
+    },
+    {
+      "id": "35fa416e667dc924",
+      "title": "Research Associate",
+      "organisation": "University of Bath",
+      "location": "Bath",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV923/research-associate",
+      "date_posted": "2026-12-03",
+      "closing_date": "09 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2026-12-09",
+      "flags": []
+    },
+    {
+      "id": "826d61553cbb6aa1",
+      "title": "Lecturer/Assessor - Early Years - 1 full time post; 1 part time post (18 hours per week), 52 weeks per year",
+      "organisation": "HRUC",
+      "location": "Hayes",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV864/lecturer-assessor-early-years-1-full-time-post-1-part-time-post-18-hours-per-week-52-weeks-per-year",
+      "date_posted": "2026-12-03",
+      "closing_date": "15 Dec",
+      "type": "",
+      "description": "",
+      "salary_text": "£33,429 to £46,618",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-15",
+      "flags": []
+    },
+    {
+      "id": "a7737719479bdb1d",
+      "title": "Research Assistant in Public Health Psychology",
+      "organisation": "University of Liverpool",
+      "location": "Liverpool",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV817/research-assistant-in-public-health-psychology",
+      "date_posted": "2026-12-03",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£34,630",
+      "categories": [
+        "academic_adjacent",
+        "technician"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "f4aeff4662853385",
+      "title": "Postdoctoral Researcher",
+      "organisation": "Aston University",
+      "location": "Aston, Birmingham, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTV665/postdoctoral-researcher",
+      "date_posted": "2026-12-03",
+      "closing_date": "02 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£41,885 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-02",
+      "flags": []
+    },
+    {
+      "id": "f879454c191d4627",
+      "title": "Machine Learning Engineering Manager",
+      "organisation": "Graphcore",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987630814?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "",
+      "description": "About the job As a Machine Learning Engineering Manager in Applied AI, you’ll lead and develop engineers optimising models for Graphcore hardware. You’ll stay close to technical decisions, with scope for hands-on work alongside people management. When a model hits a scaling bottleneck, you’ll help the team decide what to investigate and how to test it. Benchmarking, profiling and code review help you and the engineers weigh options and choose where to focus. Your engineers may work on projects …",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "473b1b4d7718eed3",
+      "title": "Research Fellow - Immunology and Immunotherapy - 107952 - Grade 7",
+      "organisation": "The University of Birmingham",
+      "location": "Bournbrook, Birmingham",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987636490?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Description Area: Immunology and Immunotherapy Location: University of Birmingham, Edgbaston, Birmingham UK Grade: Grade 7 Salary: Full time starting salary is normally in the range £39,560 to £46,970 with potential progression once in post to £52,788 Contract Type: Fixed Term contract up to 31 August 2028 Hours: Full time Closing date: 10 January 2027 Role Summary We are looking for an ambitious, highly capable post-doctoral scientist in a dynamic, internationally recognised and established di…",
+      "salary_text": "",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "1b83f9f58f7d054e",
+      "title": "Senior Research Technician",
+      "organisation": "The University of Birmingham",
+      "location": "Bournbrook, Birmingham",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987627656?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Description Area: Immunology and Immunotherapy Location: University of Birmingham, Edgbaston, Birmingham UK Grade: Grade 5 Salary: Full time starting salary is normally in the range £30,062 to £31,900, with potential progression once in post to £35,883 Contract Type: Fixed Term contract up to 30 September 2027 Hours: Full time Closing date: 15 December 2026 Our offer to you People are at the heart of what we are and do. The University of Birmingham is proud to have been a part of the City of Bi…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4eaa065afab54421",
+      "title": "PE Teacher | Secondary School in Waltham Forest",
+      "organisation": "Marchant Recruitment",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5988613261?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Teacher of Physical Education (January 2027 Start) Location: Waltham Forest, East/North-East London (well connected via the Victoria Line, London Overground, Elizabeth Line nearby & local bus routes serving Walthamstow, Leyton, Leytonstone & Chingford) School Profile: Ofsted-Rated Outstanding Secondary School & Sixth Form (Ages 11–18) School Scale: Large, oversubscribed comprehensive school of approx. 1,400–1,600 pupils (incorporating a thriving Sixth Form of ~300) Contract Type: Full-Time, Per…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "697735270c96bf7a",
+      "title": "Head of Academy Medical",
+      "organisation": "Port Vale FC",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987654946?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description : Overview To manage and implement the Academy Medical and Sports Science programme, providing daily prevention, diagnosis and treatment of injuries to players in the Professional Development Phase, Foundation and Youth Development age groups at Port Vale Football Club. Responsibilities Lead and develop the Academy's Medical department in line with the Club's strategic objectives and alongside the support of colleagues and more senior staff. Manage and deliver medical and physio…",
+      "salary_text": "",
+      "categories": [
+        "academic_sport"
+      ],
+      "fit_score": 30,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "eaa5e0688d4af18d",
+      "title": "Community Podiatrist",
+      "organisation": "Shropshire Community Health NHS Trust",
+      "location": "Donnington, Telford",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987607488?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job summary Join our dynamic team and embark on a rewarding career that offers exposure to a comprehensive spectrum of podiatric care. As a Podiatrist with us, you will have the opportunity to engage in both preventative and acute care, particularly focusing on foot health pathologies associated with long-term conditions such as diabetes and inflammatory Arthropathies. This is an opportunity for HCPC Registered Podiatrists, who have a flexible approach to service provision with the ability to w…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8f97571fef434336",
+      "title": "Lecturer in Sport - Fixed-Term",
+      "organisation": "St Helens College",
+      "location": "Dentons Green, St. Helens",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987991963?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "PART-TIME – 13.5 HOURS PER WEEK FIXED- TERM FOR UP TO 12 MONTHS INTERVIEWS: 17/12/2026 Are you passionate about the subject of Sport? Would you like to pass on your knowledge onto the next generation of Sport students? Are you looking for a permanent opportunity? If yes, this could be the role for you! St Helens College and Knowsley Community College are great places to work and with a new leadership team taking shape we are on a transformational journey as we strive to be better and do better …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 55,
+      "closing_iso": null,
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "1fc7bc21fdfba0bc",
+      "title": "Sports and Fitness Lecturer",
+      "organisation": "Isle of Wight College",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987655034?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description : An exciting opportunity has arisen for a Sports and Fitness Lecturer to join The Isle of Wight College. About the role As a Lecturer working within our Sports and Fitness team, you will be passionate about planning and delivering a range of classes and maintaining a high-quality learning environment. You will be responsible for preparing and delivering lessons whilst continuously assessing learner progress, providing feedback and maintaining appropriate records. This high ener…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 55,
+      "closing_iso": null,
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "6d16736463a02b31",
+      "title": "Lecturer in Sport - Bank Contract",
+      "organisation": "Bath College",
+      "location": "Snowhill, Walcot",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987635891?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Bank/Zero Hours Contract Qualified Lecturer Salary L5 and above (P27-P35 £32,186.70 - £40,015.50 full time equivalent) Interview date: TBC Key Purpose: To play an active role in delivering high-quality teaching and learning within the Sports curriculum, ensuring that learners develop the knowledge, skills, and behaviours required for success in the industry. The postholder will contribute to the planning, development, and organisation of engaging and innovative learning experiences that reflect…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 55,
+      "closing_iso": null,
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-04"
+    },
+    {
+      "id": "4ca0f04012a8810a",
+      "title": "Associate, Human Factors",
+      "organisation": "-30- Forensic Engineering",
+      "location": "Calgary, Calgary region",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5988663848?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description Associate, Human Factors \\n Calgary, AB \\n \\n 30 Forensic Engineering is one of Canada’s largest and most respected multi-disciplinary forensic firms. Our core team of 100 professional investigators, engineering technicians, and support staff is enhanced through relationships with some of the top scientists, standard-makers, and specialized consultants in North America. We serve a wide range of industries including Insurance, Manufacturing, Legal, Construction, H…",
+      "salary_text": "",
+      "categories": [
+        "industry_applied"
+      ],
+      "fit_score": 12,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "9138151993a85ae0",
+      "title": "Post-Doctoral Researcher",
+      "organisation": "McGill University",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987643518?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "This is not a job posting, it was created to allow a particular person(s) to enter their personal information and be appointed to a position at McGill University. If you have not been sent this URL directly by a university administrator/recruiter please do not apply. The Department of Mechanical Engineering at McGill University is seeking a Postdoctoral Researcher under the supervision of Professor Guillaume Durandau. The successful candidate will contribute to a research project focused on the…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching",
+        "research_postdoc"
+      ],
+      "fit_score": 32,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8e65a75bc5352784",
+      "title": "Research Assistant, CRU",
+      "organisation": "University of British Columbia",
+      "location": "Greater Vancouver, British Columbia",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987644541?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Title Research Assistant, CRU Job Category Non Union Technicians and Research Assistants Job Profile Non Union Salaried - Research Assistant /Technician 3 Job Family Group Staff - Non Union Department Clinical Research Unit | Vancouver Coastal Health Research Institute | Faculty of Medicine Compensation Range $4,845.17 - $5,713.66 CAD Monthly Job End Date January 10, 2028 Posting End Date December 15, 2026 Note: Applications will be accepted until 11:59 PM on the Posting End Date. This is a…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "63b12bab7da6239b",
+      "title": "Research Technician",
+      "organisation": "Ontario Agency for Health Protection and Promotion",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987639517?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Research Technician Location: PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON Department: Laboratory Science This posting is to fill a current vacancy. The Role: To perform highly specialized and complex laboratory testing, within PHO’s laboratory, to support research, method development and surveillance under the direction of a principal investigator (PI; e.g. molecular specialist, medical microbiologist, clinical microbiologist, scientist). To perform and evaluat…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8881e2c743bdc675",
+      "title": "Research Assistant: experimental research on electrochemical lithium extraction",
+      "organisation": "University of British Columbia",
+      "location": "Greater Vancouver, British Columbia",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987619785?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Title Research Assistant: experimental research on electrochemical lithium extraction Job Category CUPE 116 Job Profile CUPE 116 Salaried - Research Assistant /Technician 2 Job Family Group Staff - Union Department Research | K. Amini | Department of Materials Engineering | Faculty of Applied Science Compensation Range $4,696.00 - $5,140.00 CAD Monthly Job End Date January 3, 2028 Posting End Date December 8, 2026 Note: Applications will be accepted until 11:59 PM on the Posting End Date. A…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "c8ce590b6a955438",
+      "title": "Senior Lab Manager",
+      "organisation": "Tetra Tech",
+      "location": "Yellowknife, Fort Smith",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987640418?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "The Opportunity: Tetra Tech is adding a Senior Lab Manager to our Arctic Engineering team based in Yellowknife, NT . The successful candidate must be located in Yellowknife or willing to relocate. This is an excellent opportunity for an experienced materials-testing professional to lead laboratory operations, support field programs, oversee quality-control activities, and provide technical guidance to laboratory and field staff throughout the Northwest Territories and Nunavut. Why Tetra Tech: A…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "e2d51778c2ce69fe",
+      "title": "Instructor STAT 1P99 Winter D3",
+      "organisation": "Brock University",
+      "location": "St. Catharines, Niagara",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987638386?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Brock University is located on the traditional territory of the Haudenosaunee and Anishinaabe peoples, many of whom continue to live and work here today. This territory is covered by the Upper Canada Treaties and is within the land protected by the Dish with One Spoon Wampum Agreement. We are one of Canada’s outstanding comprehensive universities, where excellence and innovation thrive! Brock has been proudly recognized as a Hamilton-Niagara Top Employer for eight consecutive years. Brock conti…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d90ff152fa6b482f",
+      "title": "Intermediate Geotechnical Engineer (Numerical Modelling Specialist) - All Locations",
+      "organisation": "BGC Engineering",
+      "location": "Vancouver, Greater Vancouver",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987646344?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description About Us \\n BGC Engineering Inc. (BGC) is an international applied earth sciences professional services firm. We are proud of our talented team of over 800 employees, spanning the fields of Engineering, Geoscience, Software, Geomatics, Data Science, Accounting, Administration, Health & Safety and Human Resources. Alongside our clients and industry partners, BGC works collaboratively as ‘One Team’, dedicated to solving the world’s most critical applied earth scien…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "fe7b6b36ef482710",
+      "title": "Senior Manager, Marketing - Consumer & HCP (6 Month Contract - Toronto, ON OR Burnaby, BC – Hybrid)",
+      "organisation": "Lifelabs LP",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5988348452?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "contract",
+      "description": "For over 50 years, LifeLabs has been Canada’s leading provider of laboratory diagnostic information and digital health connectivity systems, enabling patients and healthcare practitioners to diagnose, treat, monitor and prevent disease. We are passionate about empowering healthier Canadians through accessible, accurate, and innovative diagnostic services. We are committed innovators, operating Canada's first commercial genetics lab, and the country's largest online patient portal, with more tha…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "b628e61291d53b21",
+      "title": "PT Prof (APTPUO) - DTI6402 A - Winter 2027",
+      "organisation": "University of Ottawa",
+      "location": "Alberta, Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5988347830?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Posting Reason: New Position Location: Main Campus Academic Period: 2027 Winter Semester Faculty: Faculté de génie / Faculty of Engineering Academic Unit: École de conception et d'innovation pédagogique en génie \\ School of Engineering Design and Teaching Innovation Course Title: Affective and Persuasive Computing Course Code: DTI6304 Section: A Course Description: Posting limited to: Professeur à temps-partiel régulier / Regular Part-Time Professor Date Posted (YYYY/MM/DD): 2026/11/02 Applicat…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "9fd9c282b8da2396",
+      "title": "Manager of Digital Health Labratory Medicine South",
+      "organisation": "Saskatchewan Health Authority",
+      "location": "Saskatchewan, Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987631329?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Description Position : V45110 Expected Start Date: December 21, 2026 Union: OOS Facility: To be determined City/Town: To be determined Department: Digital Health - Laboratory Medicine South Type: Full-time regular FTE: 1 Shift Information: Days, Standby Number of Hours per Rotation: 5 shifts of 7.5 hours per 1 week Relief: No Float: No Salary or Pay Band: As per Terms and Conditions of Employment Travel Required: Yes Job Description: The Manager, Digital Health is a key leader in Saskatchewan …",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "6094d5eeb2ae0998",
+      "title": "Spring School Field Trip Instructor",
+      "organisation": "Brock University",
+      "location": "St. Catharines, Niagara",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987645277?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Brock University is located on the traditional territory of the Haudenosaunee and Anishinaabe peoples, many of whom continue to live and work here today. This territory is covered by the Upper Canada Treaties and is within the land protected by the Dish with One Spoon Wampum Agreement. We are one of Canada’s outstanding comprehensive universities, where excellence and innovation thrive! Brock has been proudly recognized as a Hamilton-Niagara Top Employer for eight consecutive years. Brock conti…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "692e0cf8baf30d4f",
+      "title": "Summer Camp Instructor",
+      "organisation": "Brock University",
+      "location": "St. Catharines, Niagara",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5987633135?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Brock University is located on the traditional territory of the Haudenosaunee and Anishinaabe peoples, many of whom continue to live and work here today. This territory is covered by the Upper Canada Treaties and is within the land protected by the Dish with One Spoon Wampum Agreement. We are one of Canada’s outstanding comprehensive universities, where excellence and innovation thrive! Brock has been proudly recognized as a Hamilton-Niagara Top Employer for eight consecutive years. Brock conti…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cb31f4f49bef44cc",
+      "title": "College Lecturer - All subjects",
+      "organisation": "The Supply Register Ltd",
+      "location": "London",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/college-lecturer-all-subjects/57645673",
+      "date_posted": "2026-12-03",
+      "closing_date": "31/12/2026",
+      "type": "",
+      "description": "Further Education Lecturer (All Subjects) Future Supply FE Bank Opportunities – South London & Docklands Locations: Southwark College, Lewisham College & NCG Higher Education Centre, Harbour Exchange, Canary Wharf Contract: Temporary, Bank, Casual & Permanent Opportunities Hours: Flexible – dependent on curriculum needs Recruitment Partner: The Supply Register (Managed Service Partner) Inspire Learners. Share Your Expertise. Shape Fu...",
+      "salary_text": "£191 to £246",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2026-12-31",
+      "flags": []
+    },
+    {
+      "id": "cab3904ed4e408e7",
+      "title": "Backend Software Engineer (AI)",
+      "organisation": "Harnham - Data & Analytics Recruitment",
+      "location": "London",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/backend-software-engineer-ai/57645608",
+      "date_posted": "2026-12-03",
+      "closing_date": "14/01/2027",
+      "type": "",
+      "description": "Backend Software Engineer (AI) 710 per day 2 days onsite We're working with a global healthcare and AI research organisation that's pioneering the use of advanced Machine Learning to accelerate the discovery and delivery of life-changing treatments. Their vision is to enable faster, personalised therapies that improve patient outcomes worldwide - and they're seeking a Backend Software Engineer to help bring that mission to life. The Role You'll ...",
+      "salary_text": "£710",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "9be91297b58a491a",
+      "title": "Lecturer in Health Foundation Year",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/lecturer-in-health-foundation-year/57647312",
+      "date_posted": "2026-12-03",
+      "closing_date": "14/01/2027",
+      "type": "",
+      "description": "Job Title: Lecturer in Health Foundation Year Location: Birmingham Salary: 39,560 - 44,352 per annum - AC2 Job type: Permanent, Full-time UCB is an equal opportunities employer. We are TEF rated Silver, with a Good Ofsted rating. The Role: Inspire confidence. Unlock potential. Shape students' futures. Make a difference at the start of students' university journeys. Join our Department of Health, Nutrition and Exercise Sciences as a Lecturer in H...",
+      "salary_text": "£39,560 to £44,352",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "057786a07d1d4534",
+      "title": "QC Manager",
+      "organisation": "Network Scientific Ltd.",
+      "location": "Hull",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/qc-manager/57648065",
+      "date_posted": "2026-12-03",
+      "closing_date": "14/01/2027",
+      "type": "",
+      "description": "Are you an experienced QC/Lab Manager , looking for a new challenge? A successful Analytical Laboratory are currently seeking a QC Lab Manager due to expansion. The company are based in Hull and provide analytical testing services to a range of industries , with a focus on pharmaceuticals. Prior experience in pharmaceutical QC , as well as experience managing a similar laboratory would make you a great fit for this role. Role Overview 40,000pa P...",
+      "salary_text": "£40,000",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "838baa9544eef3e8",
+      "title": "Senior Lecturer for Transnational Education (CEBE)",
+      "organisation": "University College Birmingham",
+      "location": "Birmingham",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/senior-lecturer-for-transnational-education-cebe/57648328",
+      "date_posted": "2026-12-03",
+      "closing_date": "14/01/2027",
+      "type": "",
+      "description": "Job Title: Senior Lecturer for Transnational Education (CEBE) Location: Birmingham Salary: 45,641 - 57,666 per annum - AC3 Job type: Permanent, Full-time UCB is an equal opportunities employer. We are TEF rated Silver, with a Good Ofsted rating. The Role: University College Birmingham is seeking an experienced and collaborative academic to lead the development and coordination of Transnational Education across its School of Computing, Engineerin...",
+      "salary_text": "£45,641 to £57,666",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "9080465bf9fa96d6",
+      "title": "Senior Data Scientist",
+      "organisation": "Strava",
+      "location": "Strava SF",
+      "country": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/Strava/c8b118fc-2c97-4826-99f4-0d1e61660462",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "FullTime",
+      "description": "ABOUT STRAVA Strava is the app for active people. With over 250 million athletes in more than 185 countries, it’s more than tracking workouts—it’s where people make progress together, from new habits to new personal bests. No matter your sport or how you track it, Strava’s got you covered. Find your crew, crush your goals, and make every effort count. Start your journey https://www.strava.com/subscription with Strava today. Our mission is simple: to motivate people to live their best active live...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5a4c27cdb99e59fa",
+      "title": "Data Analyst / データアナリスト （トップチーム）",
+      "organisation": "Red Bull",
+      "location": "Saitama, Saitama, JP",
+      "country": "",
+      "source": "SmartRecruiters",
+      "url": "https://jobs.smartrecruiters.com/redbull/744000164984929",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "Contract",
+      "description": "Sports and Performance",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "b7415fa5a7de94ac",
+      "title": "Assistant Teaching Professor in Inclusive Oral Assessment (Part-time) (Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58021/",
+      "date_posted": "2026-12-03",
+      "closing_date": "22nd December 2026",
+      "type": "",
+      "description": "The University of Cambridge has received a generous philanthropic donation which is intended, as part of a wider change programme, to advance and embed inclusive practice across the collegiate university. This change programme incorporates recommendations from the Review of Teaching and the Review of the Approach to Provision for Disabled Students, as well as commitments made within our Access & Participation Plan (2025-29). As part of this project the Department of Public Health and Primary Car...",
+      "categories": [
+        "academic_adjacent",
+        "fe_he_teaching"
+      ],
+      "fit_score": 35,
+      "closing_iso": "2026-12-22",
+      "flags": []
+    },
+    {
+      "id": "aa39dc332076f950",
+      "title": "Learning Delivery Specialist",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/57949/",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "",
+      "description": "The Cambridge Research Office is seeking a Learning Delivery Specialist to join its training team creating engaging learning experiences for both Research Office and wider University Staff and helping people confidently apply new ways of working. The University of Cambridge is one of the world's leading research-intensive universities. The Research Office provides strategic and operational support to academics, Departments and Research Office colleagues across the research funding lifecycle. You...",
+      "categories": [
+        "research_mgmt"
+      ],
+      "fit_score": 6,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "6667f6468f646065",
+      "title": "Research Associate -`Ireland and the \"ends\" of the British Empire' [Temporary Cover]",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58033/",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "",
+      "description": "The Faculty of History invites applications for a Research Associate to contribute to research on 'Ireland and the \"ends\" of the British Empire', a project funded by UKRI and led by Dr Niamh Gallagher. Temporary cover: This post is fixed-term for 12 months or the return of the post holder, whichever is the earlier, and will start as close as possible to the 1 February 2027. The successful candidate will be responsible for owning aspects of and contributing to the work package named: 'Post-First...",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "3734cb78035478e2",
+      "title": "Senior Research Associate (Part Time, Fixed Term)",
+      "organisation": "University of Cambridge",
+      "location": "Cambridge, UK",
+      "country": "UK",
+      "source": "Cambridge",
+      "url": "https://www.jobs.cam.ac.uk/job/58024/",
+      "date_posted": "2026-12-03",
+      "closing_date": "10 January 2027",
+      "type": "",
+      "description": "Applications are invited for a Senior Research Associate to work in Dr Ben Bowers' team in the Primary Care Unit, University of Cambridge. The successful candidate will act as a senior member of the research team, contributing to the development, leadership and delivery of the team's programme of research focused on improving care for people dying at home. Working closely with Dr Bowers, they will take substantial independent responsibility for securing research funding, designing and delivering...",
+      "categories": [
+        "research_mgmt",
+        "research_postdoc"
+      ],
+      "fit_score": 17,
+      "closing_iso": "2027-01-10",
       "flags": []
     },
     {
@@ -1650,7 +4858,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 41885,
+      "salary_max": 44352
     },
     {
       "id": "69a9311fb121d9cf",
@@ -1670,7 +4880,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 36360,
+      "salary_max": 42324
     },
     {
       "id": "d5defa15e3ac08a8",
@@ -1690,7 +4902,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 48337,
+      "salary_max": 59390
     },
     {
       "id": "6556ec887a0e73a3",
@@ -1710,7 +4924,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 46970
     },
     {
       "id": "e70cb992a7ea5582",
@@ -1730,7 +4946,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "3b8bc1e7c5c0b841",
@@ -1750,7 +4968,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-02-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 34630
     },
     {
       "id": "8742672c70affc30",
@@ -1770,7 +4990,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 46970
     },
     {
       "id": "5899734755c019ff",
@@ -1790,7 +5012,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f16d9de9ee079350",
@@ -1810,7 +5034,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-26",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 46970
     },
     {
       "id": "e9f1eb675a2696ff",
@@ -1830,7 +5056,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 39761,
+      "salary_max": 45132
     },
     {
       "id": "bb8915be20e463c7",
@@ -1850,7 +5078,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 33951,
+      "salary_max": 50253
     },
     {
       "id": "1d22404cb0161363",
@@ -1870,7 +5100,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "9c19b5c0229c7ec5",
@@ -1890,7 +5122,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "aac1866665b2863f",
@@ -1910,7 +5144,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "2b47ef5dbf73b1b9",
@@ -1930,7 +5166,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 52229,
+      "salary_max": 52229
     },
     {
       "id": "f2f79e107d7f495b",
@@ -1951,7 +5189,9 @@
       ],
       "fit_score": 22,
       "closing_iso": "2026-12-21",
-      "flags": []
+      "flags": [],
+      "salary_min": 48337,
+      "salary_max": 61165
     },
     {
       "id": "a9704a8dad30f7a0",
@@ -1971,7 +5211,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": 32722,
+      "salary_max": 48337
     },
     {
       "id": "734277fba91f6dcc",
@@ -1991,7 +5233,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-12",
-      "flags": []
+      "flags": [],
+      "salary_min": 48309,
+      "salary_max": 150569
     },
     {
       "id": "b0d6e037f2464e87",
@@ -2012,7 +5256,9 @@
       ],
       "fit_score": 27,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 44352,
+      "salary_max": 44352
     },
     {
       "id": "6f08f94066ac3a38",
@@ -2033,7 +5279,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-02-28",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "863609572e7dbe54",
@@ -2053,7 +5301,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-17",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "0bc854ef7f699a0e",
@@ -2073,7 +5323,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34610,
+      "salary_max": 39906
     },
     {
       "id": "39237ce491edd029",
@@ -2093,7 +5345,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-31",
-      "flags": []
+      "flags": [],
+      "salary_min": 40260,
+      "salary_max": 54869
     },
     {
       "id": "3c2e4147570f59a1",
@@ -2114,7 +5368,9 @@
       ],
       "fit_score": 30,
       "closing_iso": "2027-01-30",
-      "flags": []
+      "flags": [],
+      "salary_min": 87466,
+      "salary_max": 127834
     },
     {
       "id": "7c110a714bbbf58d",
@@ -2134,7 +5390,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "d9372a89d423b6a8",
@@ -2154,7 +5412,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 45399,
+      "salary_max": 59484
     },
     {
       "id": "97244ae00152d201",
@@ -2174,7 +5434,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 40706,
+      "salary_max": 45641
     },
     {
       "id": "733a661cedba1731",
@@ -2194,7 +5456,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "d4f06ea359504ed7",
@@ -2214,7 +5478,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 22780,
+      "salary_max": 24780
     },
     {
       "id": "c7313a3ec422f538",
@@ -2234,7 +5500,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 37369,
+      "salary_max": 46970
     },
     {
       "id": "5324eaca42901f00",
@@ -2254,7 +5522,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-01",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "4a3e8c9a0ee8ed00",
@@ -2274,7 +5544,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 54819,
+      "salary_max": 60598
     },
     {
       "id": "049b558b06ba45b7",
@@ -2294,7 +5566,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 48337,
+      "salary_max": 68817
     },
     {
       "id": "d9ad06f6da3bd4a7",
@@ -2314,7 +5588,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "9d99ce90701d0316",
@@ -2334,7 +5610,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": 30986,
+      "salary_max": 35302
     },
     {
       "id": "76c328c17901325c",
@@ -2354,7 +5632,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "6a7d89550db02fa4",
@@ -2374,7 +5654,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "116b78b8fcdf4304",
@@ -2394,7 +5676,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 34356,
+      "salary_max": 34356
     },
     {
       "id": "006c97fd308ff1bd",
@@ -2414,7 +5698,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 43099,
+      "salary_max": 43099
     },
     {
       "id": "11a46c0380564c1e",
@@ -2434,7 +5720,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 49597,
+      "salary_max": 78538
     },
     {
       "id": "b2f04aa5e2ad7f71",
@@ -2454,7 +5742,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-13",
-      "flags": []
+      "flags": [],
+      "salary_min": 32722,
+      "salary_max": 48337
     },
     {
       "id": "e6b3a7c7cd486629",
@@ -2474,7 +5764,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 40704,
+      "salary_max": 46970
     },
     {
       "id": "ca7b8eca84f30cd1",
@@ -2494,7 +5786,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": 57454,
+      "salary_max": 90981
     },
     {
       "id": "56d89cfecd9d0b39",
@@ -2514,7 +5808,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 45641,
+      "salary_max": 51258
     },
     {
       "id": "dc0fb1d7d673a40d",
@@ -2534,7 +5830,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 37369,
+      "salary_max": 44352
     },
     {
       "id": "ad196abbc0c405f6",
@@ -2554,7 +5852,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 46004,
+      "salary_max": 46004
     },
     {
       "id": "622246394a303a56",
@@ -2574,7 +5874,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 54923,
+      "salary_max": 64515
     },
     {
       "id": "88a910fe865d02a0",
@@ -2594,7 +5896,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-02-02",
-      "flags": []
+      "flags": [],
+      "salary_min": 48337,
+      "salary_max": 59390
     },
     {
       "id": "dfe289e59f779a5a",
@@ -2614,7 +5918,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 46970
     },
     {
       "id": "9429236bca2259d1",
@@ -2634,7 +5940,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "44d7d924a3efebb4",
@@ -2654,7 +5962,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-31",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "99df490ca6a7a2b3",
@@ -2674,7 +5984,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-31",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d63c386274ba5bf9",
@@ -2694,7 +6006,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": 46860,
+      "salary_max": 60174
     },
     {
       "id": "c4d9667d7cec4b45",
@@ -2714,7 +6028,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-12",
-      "flags": []
+      "flags": [],
+      "salary_min": 51258,
+      "salary_max": 62994
     },
     {
       "id": "0429fd245a0a725e",
@@ -2734,7 +6050,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "0fd0e162bfa2b118",
@@ -2754,7 +6072,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "794ac7e73ff5f8c4",
@@ -2775,7 +6095,9 @@
       ],
       "fit_score": 72,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d34e43d091527fa3",
@@ -2795,7 +6117,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "65d3733c3d7654ad",
@@ -2815,7 +6139,9 @@
       ],
       "fit_score": 30,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "b9d7385ccddd0d90",
@@ -2835,7 +6161,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9968c3ed9a701d2b",
@@ -2855,7 +6183,9 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "297a621cb6bee367",
@@ -2875,7 +6205,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9b0ac56528e742c1",
@@ -2897,7 +6229,9 @@
       ],
       "fit_score": 46,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "59be882a72d3cfae",
@@ -2917,7 +6251,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "7876e3ee4cd7f97b",
@@ -2937,7 +6273,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a72ab5d83587cc28",
@@ -2957,7 +6295,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "075d3747890d72be",
@@ -2977,7 +6317,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a0704c7e3e9052b7",
@@ -2997,7 +6339,9 @@
       ],
       "fit_score": 6,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "6e5c8c63c37096ba",
@@ -3017,7 +6361,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "b133645196802855",
@@ -3037,7 +6383,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "47059c7b9064f781",
@@ -3057,7 +6405,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3f865b2967236ab5",
@@ -3077,7 +6427,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4480ceae8e75ee03",
@@ -3097,7 +6449,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "632b24df469b1829",
@@ -3117,7 +6471,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f1f587e3732970c7",
@@ -3138,7 +6494,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "86c3c4ff4a70a6db",
@@ -3159,7 +6517,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "02709d4abfd6e339",
@@ -3179,7 +6539,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-13",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "1e3bbf00aa8359ef",
@@ -3199,7 +6561,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-02",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "716b9aea40fabdd9",
@@ -3219,7 +6583,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-02",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3ee6c13b46cb4424",
@@ -3239,7 +6605,9 @@
       ],
       "fit_score": 20,
       "closing_iso": "2027-01-13",
-      "flags": []
+      "flags": [],
+      "salary_min": 75000,
+      "salary_max": 85000
     },
     {
       "id": "b56261d86e9ad9e1",
@@ -3259,7 +6627,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-30",
-      "flags": []
+      "flags": [],
+      "salary_min": 51000,
+      "salary_max": 51000
     },
     {
       "id": "8848300a7822f019",
@@ -3278,7 +6648,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "11859a890f4df7b1",
@@ -3297,7 +6670,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "0df3e6b30ac41b9d",
@@ -3316,7 +6692,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a40f70aaf13e4bb0",
@@ -3335,7 +6714,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "bfd042b6c2e2b356",
@@ -3354,7 +6736,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "b9b650d4bc9097fa",
@@ -3373,7 +6758,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "41589319b6d4a973",
@@ -3392,7 +6780,10 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "c03fe7bb76f8ef56",
@@ -3411,7 +6802,10 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-16",
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f997308f562425c4",
@@ -3431,7 +6825,10 @@
       ],
       "fit_score": 19,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "dde0bc83ca42a8f0",
@@ -8400,11 +11797,10 @@
       "type": "",
       "description": "This post is intended to expedite the delivery of an externally funded research project investigating the mechanisms underpinning the spatiotemporal organisation of primordial follicle activation in the mouse ovary. With substantial preliminary datasets already in hand, the project is at a critical stage of data integration and theoretical synthesis, with the overarching aim of developing novel mechanistic and conceptual models of early folliculogenesis. The role requires specialist expertise in...     Centre for Reproductive Health",
       "categories": [
-        "academic_adjacent",
         "data_science",
         "research_postdoc"
       ],
-      "fit_score": 32,
+      "fit_score": 19,
       "salary_text": "",
       "salary_min": null,
       "salary_max": null,
@@ -20025,7 +23421,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 24583,
+      "salary_max": 29514
     },
     {
       "id": "873815bddb1c3ca6",
@@ -26296,450 +29694,7 @@
       "salary_max": null,
       "closing_iso": null,
       "flags": []
-    },
-    {
-      "id": "3cc1acb6fde81bb4",
-      "title": "Research Associate - Pouladi Lab",
-      "organisation": "University of British Columbia",
-      "location": "Canada",
-      "country": "Canada",
-      "source": "AcademicWork",
-      "url": "https://www.academicwork.ca/jobs/research-associate-pouladi-lab-university-of-british-columbia",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "Research Associate - Pouladi Lab Skip to main content Canadian Association of University Teachers Association canadienne des professeures et professeurs d'université Français CAUT’s online source for professionals looking for a job in higher education or trying to fill a position. Job Seeker Notification CAUT.ca Post a Job Contact Back Print Research Associate - Pouladi Lab University of British Columbia Region British Columbia Posting Date November 13, 2026 Advertised until December 13, 2026 Sh...",
-      "categories": [
-        "research_postdoc"
-      ],
-      "fit_score": 14,
-      "salary_text": "",
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "72ffd687307a53f4",
-      "title": "Software Engineer III, AI/ML, AI Data",
-      "organisation": "Google",
-      "location": "London, UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5965596266?se=FPobPxPg8RG_3f7Bvvli5g&utm_medium=api&utm_source=8de31de0&v=D6083DCE96E8B0183DA4116CEC8BE25E716FBC37",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "info_outline X In most instances, this position requires in-person interviews as part of the hiring process. Minimum qualifications: Bachelor’s degree or equivalent practical experience. 2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree. 1 year of experience with end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging). Experience with GenAI techniques (e.g., LLMs, Multi…",
-      "salary_text": "",
-      "categories": [
-        "data_science"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "90c86fe35a108fc3",
-      "title": "Electronics Lab Manager",
-      "organisation": "Graphcore",
-      "location": "Bristol, South West England",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965592470?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "About the job Keep Graphcore’s Bristol electronics laboratories ready for the teams building the future of AI compute. As Electronics Laboratory Manager, you will own the safe, reliable operation of our Bristol labs. You will make sure facilities, equipment and infrastructure support critical work across engineering and operations. Your impact will be felt across hardware bring up, validation, characterisation, manufacturing technology and product test. You will turn complex lab requirements in…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "ec89e07848ecadf9",
-      "title": "Research Associate",
-      "organisation": "Wild Bioscience Ltd",
-      "location": "Milton, Abingdon",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965262863?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Who We Are At Wild Bio we are radically enhancing crops to feed the world sustainably and promote a wilder planet. Wild plants have had half a billion years to evolve natural solutions for thriving in almost every environment on Earth. Our proprietary genetics platform harnesses these wild innovations to enhance the world’s most important crops. Wild-enhanced crops would simultaneously boost farm yields and promote gigaton-scale carbon mitigation strategies. If you’re looking for a start-up tha…",
-      "salary_text": "",
-      "categories": [
-        "research_postdoc"
-      ],
-      "fit_score": 14,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "288c7617c1c72b97",
-      "title": "Population Health Data Manager Band 8a",
-      "organisation": "Coventry and Warwickshire Partnership NHS Trust",
-      "location": "Longford, Coventry",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965589867?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Coventry and Warwickshire Partnership Trust provides a full range of expanding physical, mental health and learning disability services to children, young adults, adults and older adults over many sites across Coventry, Warwickshire and Solihull. Services are provided to a population of over one million people living in Coventry and Warwickshire and also a wider geographical area in some of our specialist services ‘ We recognise the benefits of flexible working and support applications wherever…",
-      "salary_text": "",
-      "categories": [
-        "academic_adjacent",
-        "data_science"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "f964f0d193a7aa97",
-      "title": "Event Director - HLTH Europe",
-      "organisation": "Hyve Group Ltd",
-      "location": "Paddington, West London",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965262241?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "ABOUT THE ROLE We are looking for an experienced, commercially driven, and highly motivated Event Director with experience in healthcare, health technology, or healthcare innovation ecosystem to lead the end-to-end delivery and growth of HLTH Europe. This is a leadership role responsible for the overall success of the event—owning strategy, execution, revenue performance, and team leadership. You will act as the driving force behind the event, combining strategic thinking with hands-on delivery…",
-      "salary_text": "",
-      "categories": [
-        "health_tech"
-      ],
-      "fit_score": 15,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "bd54c2fd9b1cb3e4",
-      "title": "Girls PDG S&C Coach",
-      "organisation": "England Rugby",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965589260?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "Description Working at the RFU means being part of the ‘bigger picture’ at England Rugby: to be rooted in our purpose, which is to enrich lives, introduce more people to rugby union and develop the sport for future generations. If our purpose resonates with you, and you recognise the value that sport can bring to people’s lives, we’d love to work with you. An opportunity has arisen for a Girls PDG S&C Coach to join our Performance Rugby team in a casual role. Job Title : Girls PDG S&C Coach (2x…",
-      "salary_text": "",
-      "categories": [
-        "industry_applied"
-      ],
-      "fit_score": 12,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "a1b0fda3a7020681",
-      "title": "Casual Academy YDP Strength & Conditioning Coach",
-      "organisation": "EFL",
-      "location": "Worsbrough Common, Barnsley",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5965567205?se=tqXyQhPg8RG_3f7Bvvli5g&utm_medium=api&utm_source=8de31de0&v=14824618521BCF62767660A655C757E0628CA814",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "In this role you will support the delivery of the Academy's physical development programme by assisting with the supervision and organisation of gym-based activities for Academy players. Working alongside the Sports Science and Medical team, you will help create a safe, positive and professional training environment whilst assisting with the delivery of strength and conditioning sessions, player monitoring and general gym operations. This role provides an excellent opportunity for individuals l…",
-      "salary_text": "",
-      "categories": [
-        "academic_sport",
-        "industry_applied"
-      ],
-      "fit_score": 36,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "5f92b235e4f5efaa",
-      "title": "Outdoor Education Teacher / Instructor",
-      "organisation": "Tradewind Recruitment",
-      "location": "Burnley, Lancashire",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965408062?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Outdoor Education Instructor (Alternative Provision) Agency: Tradewind Recruitment Position: Outdoor Education Instructor Location: Burnley, Lancashire (Alternative Provision / AP Setting) Contract Type: Long-Term Start Date: December 1, 2026 End Date: July 2027 Pay Rate: £150 - £250 per day (dependent on experience) Role Overview Tradewind Recruitment is working in partnership with a progressive Alternative Provision (AP) in Burnley that caters to young people who struggle to engage in mainstr…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "51a144fa64803383",
-      "title": "Head of Computer Science",
-      "organisation": "Outwood",
-      "location": "Wakefield, West Yorkshire",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965595061?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Description Role: Head of Computer Science Academy: Outwood Academy City Fields Start Date: 12/04/2027 Salary (Actual Salary): MPS / UPS and TLR2a (£3,527.00) Working Pattern: Full Time Are you a visionary educator ready to lead a subject department, providing clear, cohesive direction and inspiring high achievement? Join us as a Head of Department, where you will communicate a clear purpose and vision, motivate colleagues, and implement whole-Academy initiatives to ensure your department meets…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "4939cace1892cd46",
-      "title": "Founding Head of School of Dentistry",
-      "organisation": "Regent’s University London",
-      "location": "London, UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965591867?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Salary: From £118-140,000 per annum Contract type: Full-time, permanent (part-time options also considered) Location: Regent’s University London, Regent’s Park, London Reports to: Provost & Deputy Vice-Chancellor Vacancy Reference: 26/74 Closing date: Midnight, Thursday 26th November Job Description Document We are seeking an exceptional, founding leader to establish a distinctive School of Dentistry at Regent’s University London. This is a rare opportunity to shape its vision, build its profes…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "4307b6bab1e34f56",
-      "title": "Assistant Head Teacher",
-      "organisation": "Exhall Cedars Infant, Nursery and Pre-school",
-      "location": "Exhall, Bedworth",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5965261626?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "Assistant Head Teacher – Exciting Leadership Opportunity Exhall Cedars Infant, Nursery & Preschool Learning and Growing Together Leadership Pay Range: L4–L8 Contract: Full-time or part-time considered Duration: Secondment for up to two terms or fixed-term contract until 31 August 2027 Responsible to: Interim Executive Headteacher and Interim Head of School An Exciting Opportunity to Join Our Leadership Team Following the retirement of our long-serving Headteacher in January 2027 and the promoti…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "cf6aec6cd3a8ff37",
-      "title": "R&I Technician",
-      "organisation": "Semex",
-      "location": "Saint-Hyacinthe, Les Maskoutains",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5965583663?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "R&I Laboratory Technician Permanent Position | Flexible Schedule About Us At Semex, we believe your work and workplace should be much more than just a job. They are an essential part of your professional and personal journey. We believe you should have opportunities to grow, build meaningful relationships, and contribute to our mission: providing producers around the world with the genetics, technology, and practical solutions needed to help feed the planet. About the Role As a Laboratory Techn…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "9ec5dcfd97627e8b",
-      "title": "Project Specialist, Communications",
-      "organisation": "Klick Health",
-      "location": "Toronto, Ontario",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5965403942?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "Job Description The Project Specialist, Communications will help manage Klick’s global awards program by planning, tracking, and submitting award entries that showcase our creative campaigns, digital health innovation, thought leadership, and workplace culture. This role works closely with Creative, Media, Strategy, Public Relations, and other cross-functional teams to gather materials, manage deadlines, and coordinate accurate, compelling award submissions. What You’ll Do Lead award submission…",
-      "salary_text": "",
-      "categories": [
-        "health_tech"
-      ],
-      "fit_score": 15,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "3375722be52b4237",
-      "title": "Teaching Assistant EDKP 449 KPE W27",
-      "organisation": "McGill University",
-      "location": "Canada",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5965594633?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "Please refer to the How to Apply for a Job (for External Candidates) job aid for instructions on how to apply. If you are an active McGill employee (ie: currently in an active contract or position at McGill University), do not apply through this Career Site. Login to your McGill Workday account and apply to this posting using the Find Jobs report (type Find Jobs in the search bar). Hiring Unit: Department of Kinesiology and Physical Education Course Title: Neuromuscular and Inflammatory Pathoph…",
-      "salary_text": "",
-      "categories": [
-        "academic_adjacent"
-      ],
-      "fit_score": 20,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "bc4f6fd9e26c61b0",
-      "title": "Research Coordinator",
-      "organisation": "University of British Columbia",
-      "location": "Greater Vancouver, British Columbia",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5965578822?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job Title Research Coordinator Job Category Non Union Technicians and Research Assistants Job Profile Non Union Salaried - Research Assistant /Technician 2 Job Family Group Staff - Non Union Department Operations | Centre for Cardiovascular Innovation | Faculty of Medicine Compensation Range $4,597.80 - $5,469.59 CAD Monthly Job End Date December 13, 2027 Posting End Date November 27, 2026 Note: Applications will be accepted until 11:59 PM on the Posting End Date. At UBC, we believe that attrac…",
-      "salary_text": "",
-      "categories": [
-        "technician",
-        "research_mgmt"
-      ],
-      "fit_score": 13,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "fb95f4800ae72d55",
-      "title": "Instructor, ENSU 2P02 Winter D3",
-      "organisation": "Brock University",
-      "location": "St. Catharines, Niagara",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5965588454?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "Brock University is located on the traditional territory of the Haudenosaunee and Anishinaabe peoples, many of whom continue to live and work here today. This territory is covered by the Upper Canada Treaties and is within the land protected by the Dish with One Spoon Wampum Agreement. We are one of Canada’s outstanding comprehensive universities, where excellence and innovation thrive! Brock has been proudly recognized as a Hamilton-Niagara Top Employer for eight consecutive years. Brock conti…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "7f2d0137d6ff4b01",
-      "title": "Director, Developer Platform and AI Transformation",
-      "organisation": "Verily Health",
-      "location": "Canada",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966143834?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "About Verily Health Inc. At the intersection of technology, data science, and healthcare, Verily Health transforms complex health data into trusted intelligence, enabling health solutions that are more personal, predictive, and precise. About Verily Health Inc. At the intersection of technology, data science, and healthcare, Verily Health transforms complex health data into trusted intelligence, enabling health solutions that are more personal, predictive, and precise. Verily’s flagship Governe…",
-      "salary_text": "",
-      "categories": [
-        "data_science"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "049dffd6e18d20ee",
-      "title": "Job ID 32329: Data Scientist - PH",
-      "organisation": "City Of Hamilton",
-      "location": "Hamilton region, Ontario",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966143353?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "",
-      "description": "Contribute to the City of Hamilton, one of Canada’s largest cities - home to a diverse and strong economy, an active and inclusive community, a robust cultural and dining scene, hundreds of kilometers of hiking trails and natural beauty just minutes from the downtown core, and so much more. Join our diverse team of talented and ambitious staff who embody our values of sensational service, courageous change, steadfast integrity, collective ownership and being engaged empowered employees. Help us…",
-      "salary_text": "",
-      "categories": [
-        "data_science"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "5436feac0f5583c1",
-      "title": "Fitness and Sports Instructor (7)",
-      "organisation": "Staff of NPF/Personnel des FNP",
-      "location": "Trenton, Lake Ontario",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5965578801?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-14",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Position Type: Temporary Full time Compensation Range: $20.14 - $27.86 CFMWS – WHERE PURPOSE MEETS PASSION! At Canadian Forces Morale and Welfare Services (CFMWS), we’re more than just a workplace; we’re a proud community dedicated to supporting Canadian Armed Forces members, veterans and their families in their daily lives. We carefully curate and provide programs and services designed to meet their unique needs and enhance their mental, social, physical, financial and familial well-being. CFM…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
     }
   ],
-  "last_updated": "2026-12-03T08:40:07.440107Z"
+  "last_updated": "2026-12-04T15:40:24.086935Z"
 }
