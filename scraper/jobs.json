@@ -1,6 +1,306 @@
 {
   "jobs": [
     {
+      "id": "e4497a50bc56ea1b",
+      "title": "Manager, Quality Clinical Risk Management",
+      "organisation": "Johnson and Johnson",
+      "location": "High Wycombe, Buckinghamshire",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990351627?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "At Johnson & Johnson,we believe health is everything. Our strength in healthcare innovation empowers us to build aworld where complex diseases are prevented, treated, and cured,where treatments are smarter and less invasive, andsolutions are personal.Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity.Learn more a…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "49900dfbe4494778",
+      "title": "Lecturer in Policing and UPS",
+      "organisation": "Bishop Burton College",
+      "location": "Bishop Burton, Beverley",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5991136774?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Salary £28,821 - £33,380 depending on qualifications and experience Full-time 37 Hours per week, Monday to Thursday 8:30 - 17:00, Fridays 8:30 - 16:30 Are you passionate about policing and public services, with the knowledge, experience and enthusiasm to inspire the next generation of industry professionals? We are looking for an enthusiastic, motivated and innovative individual to join our Sport, Public Services and Forensic Science Faculty at Bishop Burton College as a Lecturer in Policing an…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "e38f0076e91bcd29",
+      "title": "Curriculum Leader of Girls PE Vacancy - Leading School in Portsmouth",
+      "organisation": "Marchant Recruitment",
+      "location": "Hilsea, Portsmouth",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990355167?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Curriculum Leader of Girls' PE | Leading Secondary School in Portsmouth | January 2027 Contract: Full-Time Start Date: January 2027 or earlier Location: Portsmouth, Hampshire School Type: Leading Secondary School The Opportunity A leading secondary school in Portsmouth is seeking an enthusiastic, experienced and highly motivated Curriculum Leader of Girls' Physical Education (PE) to lead and develop the provision of girls' PE across the school. This is an exciting opportunity for an ambitious P…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cdf9516d3621b879",
+      "title": "Outdoor PE & Sports Instructor - Alternative Provision",
+      "organisation": "Tradewind Recruitment",
+      "location": "Burnley, Lancashire",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990311713?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "An established, forward-thinking Alternative Provision (AP) in Burnley (BB10-BB12) is looking to appoint an energetic, resilient Outdoor PE & Sports Instructor to join their team on a full-time, temp-to-perm basis starting January 2027 . Supporting small groups of young people (Key Stage 3 and Key Stage 4) with Social, Emotional and Mental Health (SEMH) needs, Autism (ASD), and barriers to mainstream education, this provision uses physical activity, outdoor sports, and active team challenges as…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "e7383cda1631be96",
+      "title": "Head of Department ALFIE",
+      "organisation": "Windsor Forest Colleges",
+      "location": "Burchetts Green, Maidenhead",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5991282695?se=Vv4qcsXw8RGd66TepZIIPg&utm_medium=api&utm_source=8de31de0&v=3D0C69AE59A92E36B1CAA5AEB7D14C493795F8BE",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Windsor Forest Colleges Group is looking for a Head of Department to lead our Adult Learning for Independence and Employment (ALFIE) provision across Berkshire College of Agriculture and Slough & Langley College, on a permanent, full-time basis. This role pays Scale M38 £47,456 up to M41 £50,701 per annum. Head of Department - ALFIE ALFIE offers part-time courses for adults aged 19 and over with mild to moderate learning difficulties, helping them live more independently, build confidence and m…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cce8431f8f97b1b1",
+      "title": "Team Manager - Serious Injury",
+      "organisation": "Carpenters Group",
+      "location": "Grangetown, Cardiff",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5991136491?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Purpose An exciting opportunity has arisen to take responsibility for the day-to-day leadership of our Specialist Injury Team, working closely with the Head of Department to create a high-performing, supportive and client-focused environment. As well as managing your own caseload, you will oversee key areas of team performance, including billing, issuing, settlements and client satisfaction, while ensuring every client receives an excellent standard of service. You will also support the res…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8bbfc70bfcbdd157",
+      "title": "Night Receptionist (Casual Hours)",
+      "organisation": "Leonardo Hotels",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990941239?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "LMG - The Rex is Limited Edition, which is a collection of distinctive hotels that have their own characters. Our diverse and friendly teams focus on delivering exceptional guest care, ensuring every guest feels welcomed. Limited Edition is a part of the Leonardo Hotels portfolio.&xa&xa As a Night Receptionist, you’ll be right in the heart of the hotel, so we want you to take pride in everything you’ll be doing to support your Head of Department and keep things running like clockwork. Take a …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "2f8db6cc07208f75",
+      "title": "Specialty Training Programme Director for Gastroenterology",
+      "organisation": "NHS England",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990940457?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Job summary The role of Specialty Training Programme Director for Gastroenterology within the School of Medicine and will work with and support the Head of School for Medicine in leading the delivery of a wide range of functions, aligned to the NHS England mandate and long-term workforce plan. The role will focus upon improvement of learner supervision, assessment and experience, engagement of faculty and ensuring effective educational outcomes, both now and in the future. The appointment will …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "945c24860c3ea9fc",
+      "title": "Research Manager",
+      "organisation": "Newcastle University",
+      "location": "Newcastle Upon Tyne, Tyne & Wear",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990220831?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Salary: £37,369 - £39,560 per annum Newcastle University is a great place to work, with excellent benefits . We have a generous holiday package; plus the opportunity to buy more, great pension schemes and a number of health and wellbeing initiatives to support you. Closing Date: 18 December 2026 The Role The Research Manager acts as a named point of contact for research operations and strategy across APL, and occasionally other schools in HaSS. This includes all aspects of research administrati…",
+      "salary_text": "",
+      "categories": [
+        "research_mgmt"
+      ],
+      "fit_score": 6,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a12c21f39fa7ce3f",
+      "title": "Assistant or Associate Professor - Canada Research Chair Tier 2",
+      "organisation": "McGill University",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990936255?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "​ Please refer to the How to Apply for a Job (for External Candidates) job aid for instructions on how to apply. If you are an active McGill employee (ie: currently in an active contract or position at McGill University), do not apply through this Career Site. Login to your McGill Workday account and apply to this posting using the Find Jobs report (type Find Jobs in the search bar). Land Acknowledgement McGill University is on land which has long served as a site of meeting and exchange amongs…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "ff44470cef069ab0",
+      "title": "Research Technician II",
+      "organisation": "OICR",
+      "location": "Central Bay Street, City of Toronto",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990926922?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "INTERNAL APPLICATIONS ONLY About OICR OICR is Ontario’s cancer research institute. We bring together people from across the province and around the world to improve the lives of everyone affected by cancer. We take on the biggest challenges in cancer research and deliver real-world solutions to find cancer earlier and treat it more effectively. We are committed to helping people living with cancer, as well as future generations, live longer and healthier lives. Launched in December 2005, OICR i…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4f1f87da3fcac72a",
+      "title": "IT Laboratory Technician",
+      "organisation": "Ontario Tech University",
+      "location": "Oshawa, Durham region",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990927876?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "IT Laboratory Technician Tracking Code: req2341 Faculty/Department: Faculty of Business and Information Technology Number of Positions: 1 Appointment Type: Full-Time Continuing Hours of Work: 35 hours per week Salary Range: Level 9 - Starting Salary, Step 1 $90,525 Posting Date: December 3, 2026 Closing Date: December 17, 2026 (11:59 pm EST) JOB SUMMARY: Reporting to the Director of Planning and Operations (DPO), this position provides technical and operational support to students, staff, and f…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "77a626419f5fb24a",
+      "title": "Software Engineer - ML Launchpad",
+      "organisation": "Verily",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990938708?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "About Verily Health Inc. At the intersection of technology, data science, and healthcare, Verily Health transforms complex health data into trusted intelligence, enabling health solutions that are more personal, predictive, and precise. Verily’s flagship Governed Health Intelligence platform, Verily Pre, enables healthcare organizations to responsibly govern, model, and securely activate their protected health data at scale, deploying intelligence with the scientific rigor, oversight, and audit…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d82a8e23ca65ef7a",
+      "title": "Portfolio Manager - HITS eHealth",
+      "organisation": "Hamilton Health Sciences",
+      "location": "Hamilton region, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990931722?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Hamilton Health Sciences fosters a culture of patient and staff safety, whereby all employees are guided by our Mission, Vision, Values, and Values Based Code of Conduct. Hamilton Health Sciences is a teaching hospital and all staff and physicians are expected to support students and other learners. To be considered for this opportunity applicants must apply during the posting period. All internal and external applicants may ONLY apply via the Careers website. This job posting is for an existin…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "1aa8388bf893c69b",
+      "title": "Senior Manager, Healthcare Solutions",
+      "organisation": "Insight Global",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990917560?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-05",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Insight Global is seeking a Senior Manager, Healthcare Solutions to join a leading professional services organization supporting large-scale healthcare transformation initiatives across Canada. This individual will work closely with healthcare executives to shape and lead complex digital health, clinical, operational, and technology transformation programs. The ideal candidate combines deep Canadian healthcare knowledge with consulting leadership, executive client management, pr…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
       "id": "e5ed5e0dc06ed74a",
       "title": "Senior Lecturer in Sport Performance Analysis",
       "organisation": "University of Stirling",
@@ -20,7 +320,9 @@
       "closing_iso": "2027-01-05",
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": 59390,
+      "salary_max": 68817
     },
     {
       "id": "f467d7aa47f5e648",
@@ -45,7 +347,9 @@
       "advert_flags": [
         "Professional registration"
       ],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": 39560,
+      "salary_max": 44352
     },
     {
       "id": "3777f3054b62e031",
@@ -65,7 +369,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 44352
     },
     {
       "id": "be60633905bbab56",
@@ -85,7 +391,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 40704,
+      "salary_max": 46970
     },
     {
       "id": "282ddc063562d995",
@@ -105,7 +413,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-01",
-      "flags": []
+      "flags": [],
+      "salary_min": 37369,
+      "salary_max": 44352
     },
     {
       "id": "1aa33643dc7271c0",
@@ -125,7 +435,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": 29685,
+      "salary_max": 30413
     },
     {
       "id": "f25cd5b8cd594de7",
@@ -145,7 +457,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 33662,
+      "salary_max": 36320
     },
     {
       "id": "b2e5a6082e739493",
@@ -165,7 +479,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-31",
-      "flags": []
+      "flags": [],
+      "salary_min": 36636,
+      "salary_max": 41064
     },
     {
       "id": "fd4dd70c575c31ac",
@@ -185,7 +501,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 53947,
+      "salary_max": 74613
     },
     {
       "id": "c4188a929d7d29af",
@@ -205,7 +523,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 40704
     },
     {
       "id": "f8d98556261765d0",
@@ -225,7 +545,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-11",
-      "flags": []
+      "flags": [],
+      "salary_min": 50927,
+      "salary_max": 57666
     },
     {
       "id": "14afda4ab1f25e22",
@@ -245,7 +567,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 47080,
+      "salary_max": 47080
     },
     {
       "id": "2308dfe363759029",
@@ -265,7 +589,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-17",
-      "flags": []
+      "flags": [],
+      "salary_min": 30180,
+      "salary_max": 31861
     },
     {
       "id": "2c5f8d5c30de7c9f",
@@ -286,7 +612,9 @@
       ],
       "fit_score": 20,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 50733,
+      "salary_max": 67351
     },
     {
       "id": "eacd60a79f766bb3",
@@ -306,7 +634,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 37369,
+      "salary_max": 46970
     },
     {
       "id": "9934b89eeefb62be",
@@ -326,7 +656,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 43099,
+      "salary_max": 57666
     },
     {
       "id": "2806cfb0ff1ca32c",
@@ -346,7 +678,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": 48822,
+      "salary_max": 58225
     },
     {
       "id": "55766ba85b572b58",
@@ -366,7 +700,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "801ddb49cd0d1ebf",
@@ -386,7 +722,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": 48337,
+      "salary_max": 57666
     },
     {
       "id": "f199c6db22b98b8d",
@@ -406,7 +744,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 47389,
+      "salary_max": 56536
     },
     {
       "id": "6c618cddc69550e0",
@@ -427,7 +767,9 @@
       ],
       "fit_score": 30,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 54923,
+      "salary_max": 64515
     },
     {
       "id": "0f0870e7fc25965a",
@@ -447,7 +789,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 43099
     },
     {
       "id": "988be82e8a7f53eb",
@@ -467,7 +811,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-27",
-      "flags": []
+      "flags": [],
+      "salary_min": 45641,
+      "salary_max": 57666
     },
     {
       "id": "249a8ae0f46ed5cc",
@@ -487,7 +833,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "343e3e2f90595d68",
@@ -507,7 +855,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-04",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "15545c8c7012a644",
@@ -527,7 +877,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 55028,
+      "salary_max": 63404
     },
     {
       "id": "20a5c927fd079589",
@@ -548,7 +900,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 71476,
+      "salary_max": 84962
     },
     {
       "id": "1b33c7e2e09588d8",
@@ -568,7 +922,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 40178,
+      "salary_max": 48700
     },
     {
       "id": "caa0d18437031c86",
@@ -588,7 +944,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 47403,
+      "salary_max": 47403
     },
     {
       "id": "3373d138bc1cea26",
@@ -608,7 +966,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "cf4387e848c36b73",
@@ -628,7 +988,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-04",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f0c1afee48da00ea",
@@ -648,7 +1010,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-24",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 46970
     },
     {
       "id": "f7d5c2025be4a612",
@@ -668,7 +1032,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4915b2099a42d1bf",
@@ -688,7 +1054,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "21dd8cb0b9fabdc1",
@@ -708,7 +1076,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "481e9b6f924d0369",
@@ -728,7 +1098,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 20119,
+      "salary_max": 21792
     },
     {
       "id": "abdae9842c9742b7",
@@ -748,7 +1120,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-04",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "50bc87abbe4f7ac9",
@@ -768,7 +1142,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-31",
-      "flags": []
+      "flags": [],
+      "salary_min": 37369,
+      "salary_max": 45641
     },
     {
       "id": "4407f62de9ee44fd",
@@ -788,7 +1164,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-01",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "1e92ff654ba8ce99",
@@ -808,7 +1186,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-18",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3e1c5e457ad31daa",
@@ -828,7 +1208,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-25",
-      "flags": []
+      "flags": [],
+      "salary_min": 40704,
+      "salary_max": 46970
     },
     {
       "id": "37434de2f0ea0bff",
@@ -848,7 +1230,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-12",
-      "flags": []
+      "flags": [],
+      "salary_min": 35302,
+      "salary_max": 44352
     },
     {
       "id": "af2f87f0518e29d4",
@@ -868,7 +1252,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 46004,
+      "salary_max": 48399
     },
     {
       "id": "a16c415eb2d8f313",
@@ -888,7 +1274,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 42434,
+      "salary_max": 48700
     },
     {
       "id": "2241260da852e8be",
@@ -908,7 +1296,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 42434,
+      "salary_max": 48700
     },
     {
       "id": "51ac3211aff2ac8d",
@@ -928,7 +1318,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-17",
-      "flags": []
+      "flags": [],
+      "salary_min": 45641,
+      "salary_max": 51258
     },
     {
       "id": "0f6fc3a3e5f8fd96",
@@ -948,7 +1340,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 46970
     },
     {
       "id": "d2a3bb1e42942920",
@@ -968,7 +1362,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-17",
-      "flags": []
+      "flags": [],
+      "salary_min": 40704,
+      "salary_max": 44352
     },
     {
       "id": "a39416377e9e60ad",
@@ -988,7 +1384,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 71476,
+      "salary_max": 88722
     },
     {
       "id": "7280ce41900c6038",
@@ -1008,7 +1406,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "1700a8a422aaab4f",
@@ -1028,7 +1428,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d753a569cd19aefe",
@@ -1047,7 +1449,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a0a02361fbb09315",
@@ -1066,7 +1471,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5681365b293325f7",
@@ -1085,7 +1493,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d7a8a96825f83f53",
@@ -1104,7 +1515,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "8fd8c443acbb0979",
@@ -1124,7 +1538,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "45c04323e9231f0c",
@@ -1144,7 +1560,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a2b612db5bae2087",
@@ -1164,7 +1582,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "dacf20fd7ffef49f",
@@ -1184,7 +1604,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4e0374c90a8a1ecc",
@@ -1204,7 +1626,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "0a1c47316c4e08fb",
@@ -1224,7 +1648,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "89b326d384d14e0f",
@@ -1244,7 +1670,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9c918072adfc1fc8",
@@ -1265,7 +1693,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "8203e635b8dc8a09",
@@ -1285,7 +1715,9 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4c92c3b00a113776",
@@ -1310,7 +1742,9 @@
       "advert_flags": [
         "Professional registration"
       ],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "25184c13ffe081b9",
@@ -1331,7 +1765,9 @@
       ],
       "fit_score": 42,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a21d89c47af16c31",
@@ -1353,7 +1789,9 @@
       "closing_iso": null,
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "be607e9b4b123cf5",
@@ -1373,7 +1811,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d5f543217cdda8c1",
@@ -1393,7 +1833,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "b46a289a28f4e384",
@@ -1413,7 +1855,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "785bc3df0044fa96",
@@ -1434,7 +1878,9 @@
       ],
       "fit_score": 35,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3343f39e138ea541",
@@ -1454,7 +1900,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9af50f3f35c3da09",
@@ -1474,7 +1922,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "807cecde8c708614",
@@ -1494,7 +1944,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "61fb3a0e25f571e2",
@@ -1514,7 +1966,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "44aff4dc32f1af4c",
@@ -1534,7 +1988,9 @@
       ],
       "fit_score": 6,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5b639162e9f2a13e",
@@ -1554,7 +2010,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "878ce9ed4821932e",
@@ -1574,7 +2032,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "1a6f0ef10fb65728",
@@ -1594,7 +2054,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "bd922bae64a80940",
@@ -1614,7 +2076,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a282eeeadd942029",
@@ -1635,7 +2099,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "38016ca6fef598b8",
@@ -1655,7 +2121,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "32c436ec43285b49",
@@ -1675,7 +2143,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 47456,
+      "salary_max": 50701
     },
     {
       "id": "2bcc6c43aead3311",
@@ -1695,7 +2165,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-13",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f6d26eadee6d4f46",
@@ -1715,7 +2187,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 16255,
+      "salary_max": 21242
     },
     {
       "id": "f863427abeb94f62",
@@ -1734,7 +2208,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a727feafc6692b55",
@@ -1753,7 +2230,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4fb875ac6ab459aa",
@@ -1772,7 +2252,10 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d5144c0b18f739d4",
@@ -1791,7 +2274,10 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-18",
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d0d5011b5c956f93",
@@ -1810,7 +2296,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "92d160b72552075e",
@@ -1829,7 +2318,10 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "859e3c94c4bdb176",
@@ -1848,7 +2340,10 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "8f054929395d5d8b",
@@ -1867,7 +2362,10 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "75fa96a174f61084",
@@ -1887,7 +2385,10 @@
       ],
       "fit_score": 19,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "292590230e2050ee",
@@ -1906,7 +2407,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "af52bf1cd44862a3",
@@ -1925,7 +2429,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3bbc8aea41de6358",
@@ -1945,6 +2452,329 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-03",
+      "flags": [],
+      "salary_min": 35841,
+      "salary_max": 35841
+    },
+    {
+      "id": "e11fcac996c776e4",
+      "title": "PhD Studentship - Creatine-Based Nutritional Strategies to Enhance Cognitive Resilience During Physiological Stress",
+      "organisation": "Manchester Metropolitan University",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW330/phd-studentship-creatine-based-nutritional-strategies-to-enhance-cognitive-resilience-during-physiological-stress",
+      "date_posted": "2026-12-04",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "1709cbad6b807f2b",
+      "title": "PhD Studentship - Understanding Manchester’s Community-Based Physical Activity Programmes: A Longitudinal Mixed-Methods Evaluation",
+      "organisation": "Manchester Metropolitan University",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW323/phd-studentship-understanding-manchesters-community-based-physical-activity-programmes-a-longitudinal-mixed-methods-evaluation",
+      "date_posted": "2026-12-04",
+      "closing_date": "03 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£21,805",
+      "categories": [
+        "academic_adjacent",
+        "research_postdoc"
+      ],
+      "fit_score": 27,
+      "closing_iso": "2027-01-03",
+      "flags": []
+    },
+    {
+      "id": "8ddecfc9a7d00e86",
+      "title": "Postdoctoral Research Associate in Machine Learning for Antibody Engineering",
+      "organisation": "Imperial College London",
+      "location": "London, Hybrid",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW261/postdoctoral-research-associate-in-machine-learning-for-antibody-engineering",
+      "date_posted": "2026-12-04",
+      "closing_date": "06 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£50,733 to £59,484",
+      "categories": [
+        "data_science",
+        "research_postdoc"
+      ],
+      "fit_score": 19,
+      "closing_iso": "2027-01-06",
+      "flags": []
+    },
+    {
+      "id": "a58757a112bc6994",
+      "title": "Research Fellow in the Folding and Assembly of Membrane Proteins (using DMS)",
+      "organisation": "University of Leeds",
+      "location": "Leeds",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW353/research-fellow-in-the-folding-and-assembly-of-membrane-proteins-using-dms",
+      "date_posted": "2026-12-04",
+      "closing_date": "14 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£41,885 to £49,798",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-14",
+      "flags": []
+    },
+    {
+      "id": "d0edcc6ecb93114e",
+      "title": "Research Fellow / Senior Research Fellow in Translational Genomic Informatics",
+      "organisation": "University of Southampton",
+      "location": "Southampton",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW143/research-fellow-senior-research-fellow-in-translational-genomic-informatics",
+      "date_posted": "2026-12-04",
+      "closing_date": "22 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£39,560 to £49,798",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-22",
+      "flags": []
+    },
+    {
+      "id": "3e0aa01f883d2ad7",
+      "title": "Senior Lecturer in Clinical Audit and Quality Improvement",
+      "organisation": "University of Lancashire",
+      "location": "Preston",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW350/senior-lecturer-in-clinical-audit-and-quality-improvement",
+      "date_posted": "2026-12-04",
+      "closing_date": "04 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£51,258 to £59,390",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": "2027-01-04",
+      "flags": []
+    },
+    {
+      "id": "726389c34c1f47ac",
+      "title": "Senior Lecturer in Public Health",
+      "organisation": "University of Lancashire",
+      "location": "Preston",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW347/senior-lecturer-in-public-health",
+      "date_posted": "2026-12-04",
+      "closing_date": "06 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£51,258 to £59,390",
+      "categories": [
+        "academic_adjacent",
+        "fe_he_teaching"
+      ],
+      "fit_score": 35,
+      "closing_iso": "2027-01-06",
+      "flags": []
+    },
+    {
+      "id": "3d7c784472df6ca3",
+      "title": "Senior Research Associate: Accelerating Scientific Discovery in the Age of GenAI",
+      "organisation": "Lancaster University",
+      "location": "Lancaster",
+      "country": "UK",
+      "source": "Jobs.ac.uk",
+      "url": "https://www.jobs.ac.uk/job/DTW324/senior-research-associate-accelerating-scientific-discovery-in-the-age-of-genai",
+      "date_posted": "2026-12-04",
+      "closing_date": "06 Jan",
+      "type": "",
+      "description": "",
+      "salary_text": "£40,704 to £46,970",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": "2027-01-06",
+      "flags": []
+    },
+    {
+      "id": "fbc6cdea53cd124c",
+      "title": "Trainee Occupational Health Technician",
+      "organisation": "GEL Resourcing",
+      "location": "Birmingham, West Midlands",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989937700?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Occupational Health Technician / Trainee A leading client of ours is looking for an Occupational Health Technician / Trainee Occupational Health Technician, to work on a full-time, permanent basis within their friendly and supportive team. They will also consider someone with transferable skills, i.e., Sports Science Graduate, Emergency Medical Technician or Health Care Assistant. Role: To carry out health screening and health surveillance for a variety of clients in the West Midlands area Driv…",
+      "salary_text": "",
+      "categories": [
+        "academic_sport"
+      ],
+      "fit_score": 30,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "38e087581cb267de",
+      "title": "Teacher of Health & Social Care and Physical Education – Secondary Academy in Lichfield",
+      "organisation": "Marchant Recruitment",
+      "location": "Lichfield, Staffordshire",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989840093?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "A welcoming, community-focused secondary academy in Lichfield, Staffordshire, is seeking a versatile Teacher of Health & Social Care and Physical Education to join its Sport, Health & Vocational Studies faculty on a full-time, permanent basis starting in January 2027. Job Overview Health & Social Care and Physical Education are popular, high-achieving pathways within this academy's Key Stage 4 and Sixth Form curriculum, supported by modern sports halls, fitness suites, and dedicated vocational …",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "41857192dfb46f0f",
+      "title": "Teacher of Physical Education – Secondary Academy in Derby",
+      "organisation": "Marchant Recruitment",
+      "location": "Derby, Derbyshire",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989840094?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "An energetic, well-equipped secondary academy in Derby, Derbyshire, is seeking an inspiring Teacher of Physical Education to join its Sport & Wellbeing faculty on a full-time, permanent basis starting in January 2027. Job Overview Physical Education is a celebrated part of this academy's curriculum and extra-curricular life, supported by modern sports halls, all-weather 3G pitches, fitness suites, and dedicated classroom spaces. The successful candidate will teach Core PE across Key Stages 3 an…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "58897a42bc178466",
+      "title": "Senior Human Factors Engineering Analyst",
+      "organisation": "General Dynamics Mission Systems - Canada",
+      "location": "Nepean, Ottawa region",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990022965?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description Job Description Company Description\\n \\n \\n Build bold. Deliver impact. Win together. \\n At General Dynamics Mission Systems–Canada, we’re not just engineering technology — we’re shaping the future of defence and security. Our teams design and deliver advanced, mission-critical solutions that enhance national security, strengthen communities, and protect the people we serve. \\n If you’re looking for meaningful work that contributes to a safer, more secure world, you’ll find purp…",
+      "salary_text": "",
+      "categories": [
+        "industry_applied"
+      ],
+      "fit_score": 12,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "40a1d5cc79ffaac3",
+      "title": "Animal Research Technician III",
+      "organisation": "Frontage Laboratories",
+      "location": "Vancouver, Greater Vancouver",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990499135?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description Job Description Animal Research Technician III \\n Job Title: Animal Research Technician III (Regular, Full Time) \\n Job Location: Vancouver, BC \\n Salary: $70,000-$80,000, annually \\n Frontage is a global Contract Research Company (CRO) with the head office located in Exton, Pennsylvania, USA. Frontage has 25 sites across USA, Canada, China and Italy. The Canadian operations include two sites – one located in Vancouver and the other based in Toronto. Frontage Vancouver (formerly…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "91be61ec7fa59fda",
+      "title": "Product Manager, Digital Health Technologies",
+      "organisation": "Myant Shared Service Corp.",
+      "location": "Oakville, Halton",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5990023598?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description About Myant: \\n Myant is building the technologies that connect people, machines and intelligence through advanced textile computing, materials science, AI and connected health technologies. \\n Within the Myant ecosystem, Myant Health is focused on transforming healthcare through the Internet of Humans: connecting people, AI and machines through intelligent textile-based interfaces and continuous health measurement. Our SKIIN™ technology transforms everyday cloth…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "20e4ad3ea7ba1f49",
+      "title": "Research Engineer/Research Scientist, Computer Use",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>The Computer Use team focuses on teaching Claude to see, use, and unde...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "e56399ddc017aa4f",
+      "title": "Senior Signal Processing Engineer (Applied Algorithms)",
+      "organisation": "WHOOP",
+      "location": "Boston, MA",
+      "country": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/whoop/f0466b80-ee0a-4938-a328-7af15132b5f3",
+      "date_posted": "2026-12-04",
+      "closing_date": "",
+      "type": "FullTime",
+      "description": "At WHOOP, we're on a mission to unlock and inspire performance for life. WHOOP empowers members to perform at a higher level through a deeper understanding of their bodies and daily lives. Our wearable technology collects rich physiological data, providing members with actionable insights into their recovery, training, and sleep. We are seeking a Senior Signal Processing Engineer to develop and deploy signal processing algorithms and machine learning models that transform raw sensor data into ac...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
       "flags": []
     },
     {
@@ -2296,7 +3126,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-26",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "3a4b0f49316d545f",
@@ -2319,7 +3151,9 @@
       "closing_iso": "2027-01-05",
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": 48337,
+      "salary_max": 57666
     },
     {
       "id": "e70a1532291f91be",
@@ -2339,7 +3173,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 45132,
+      "salary_max": 51387
     },
     {
       "id": "bc1dd74d9ab343e6",
@@ -2359,7 +3195,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 45399,
+      "salary_max": 48876
     },
     {
       "id": "bd04d417bd764174",
@@ -2379,7 +3217,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-16",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 46970
     },
     {
       "id": "5d1f9881599aa4e5",
@@ -2399,7 +3239,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 46970
     },
     {
       "id": "752bd33194310c54",
@@ -2419,7 +3261,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-22",
-      "flags": []
+      "flags": [],
+      "salary_min": 33662,
+      "salary_max": 36320
     },
     {
       "id": "329f834f8458d9e7",
@@ -2439,7 +3283,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 40500,
+      "salary_max": 40500
     },
     {
       "id": "606c0272c91e3610",
@@ -2459,7 +3305,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 33662,
+      "salary_max": 46970
     },
     {
       "id": "d8de5c280755d28f",
@@ -2479,7 +3327,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-17",
-      "flags": []
+      "flags": [],
+      "salary_min": 39187,
+      "salary_max": 39802
     },
     {
       "id": "8ce007420708a853",
@@ -2499,7 +3349,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 44861,
+      "salary_max": 55099
     },
     {
       "id": "3c73167dbe65316b",
@@ -2519,7 +3371,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-24",
-      "flags": []
+      "flags": [],
+      "salary_min": 52788,
+      "salary_max": 68817
     },
     {
       "id": "0c0172819003a03f",
@@ -2539,7 +3393,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-13",
-      "flags": []
+      "flags": [],
+      "salary_min": 112164,
+      "salary_max": 112164
     },
     {
       "id": "19a18acd8e0a8e30",
@@ -2559,7 +3415,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 50067,
+      "salary_max": 59396
     },
     {
       "id": "59da9b017adabf61",
@@ -2579,7 +3437,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "1465c3a0776d884b",
@@ -2599,7 +3459,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 33202,
+      "salary_max": 42266
     },
     {
       "id": "fcdd22251fa29623",
@@ -2619,7 +3481,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "63be0b7de5326082",
@@ -2639,7 +3503,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 43099
     },
     {
       "id": "ea48f353843bed56",
@@ -2660,7 +3526,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 5238,
+      "salary_max": 21805
     },
     {
       "id": "59463ad804aaaaf2",
@@ -2680,7 +3548,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f6afed7096f1ffe6",
@@ -2700,7 +3570,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": 58225,
+      "salary_max": 58225
     },
     {
       "id": "c9eb948d7783e9fb",
@@ -2720,7 +3592,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 44352,
+      "salary_max": 66819
     },
     {
       "id": "3d29c3391b1b8d44",
@@ -2740,7 +3614,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-13",
-      "flags": []
+      "flags": [],
+      "salary_min": 41885,
+      "salary_max": 46970
     },
     {
       "id": "453d68fedb83db49",
@@ -2760,7 +3636,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-16",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 44352
     },
     {
       "id": "35fa416e667dc924",
@@ -2780,7 +3658,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-09",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 46970
     },
     {
       "id": "826d61553cbb6aa1",
@@ -2800,7 +3680,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-15",
-      "flags": []
+      "flags": [],
+      "salary_min": 33429,
+      "salary_max": 46618
     },
     {
       "id": "a7737719479bdb1d",
@@ -2821,7 +3703,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 34630
     },
     {
       "id": "f4aeff4662853385",
@@ -2841,7 +3725,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-02",
-      "flags": []
+      "flags": [],
+      "salary_min": 41885,
+      "salary_max": 46970
     },
     {
       "id": "f879454c191d4627",
@@ -2861,7 +3747,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "473b1b4d7718eed3",
@@ -2881,7 +3769,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "1b83f9f58f7d054e",
@@ -2901,7 +3791,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4eaa065afab54421",
@@ -2921,7 +3813,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "697735270c96bf7a",
@@ -2941,7 +3835,9 @@
       ],
       "fit_score": 30,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "eaa5e0688d4af18d",
@@ -2961,7 +3857,9 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "8f97571fef434336",
@@ -2983,7 +3881,9 @@
       "closing_iso": null,
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "1fc7bc21fdfba0bc",
@@ -3005,7 +3905,9 @@
       "closing_iso": null,
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "6d16736463a02b31",
@@ -3027,7 +3929,9 @@
       "closing_iso": null,
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-04"
+      "advert_checked": "2026-12-04",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4ca0f04012a8810a",
@@ -3047,7 +3951,9 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9138151993a85ae0",
@@ -3068,7 +3974,9 @@
       ],
       "fit_score": 32,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "8e65a75bc5352784",
@@ -3088,7 +3996,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "63b12bab7da6239b",
@@ -3108,7 +4018,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "8881e2c743bdc675",
@@ -3128,7 +4040,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "c8ce590b6a955438",
@@ -3148,7 +4062,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "e2d51778c2ce69fe",
@@ -3168,7 +4084,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d90ff152fa6b482f",
@@ -3188,7 +4106,9 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "fe7b6b36ef482710",
@@ -3208,7 +4128,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "b628e61291d53b21",
@@ -3228,7 +4150,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9fd9c282b8da2396",
@@ -3248,7 +4172,9 @@
       ],
       "fit_score": 15,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "6094d5eeb2ae0998",
@@ -3268,7 +4194,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "692e0cf8baf30d4f",
@@ -3288,7 +4216,9 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "cb31f4f49bef44cc",
@@ -3308,7 +4238,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-31",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "cab3904ed4e408e7",
@@ -3328,7 +4260,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "9be91297b58a491a",
@@ -3348,7 +4282,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 44352
     },
     {
       "id": "057786a07d1d4534",
@@ -3368,7 +4304,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 40000,
+      "salary_max": 40000
     },
     {
       "id": "838baa9544eef3e8",
@@ -3388,7 +4326,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 45641,
+      "salary_max": 57666
     },
     {
       "id": "9080465bf9fa96d6",
@@ -3407,7 +4347,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5a4c27cdb99e59fa",
@@ -3426,7 +4369,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "b7415fa5a7de94ac",
@@ -3446,7 +4392,10 @@
       ],
       "fit_score": 35,
       "closing_iso": "2026-12-22",
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "aa39dc332076f950",
@@ -3465,7 +4414,10 @@
       ],
       "fit_score": 6,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "6667f6468f646065",
@@ -3484,7 +4436,10 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3734cb78035478e2",
@@ -3504,6 +4459,30 @@
       ],
       "fit_score": 17,
       "closing_iso": "2027-01-10",
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
+    },
+    {
+      "id": "3206765cfdf54c0e",
+      "title": "Postdoctoral Research Associate",
+      "organisation": "University of Edinburgh",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987618035?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-03",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Description UE07: £41,885 - £44,352 CMVM / School of Population Health Sciences / Usher Institute / Centre for Medical Informatics Full Time (35hrs per week) Fixed term contract available from 1st March 2027 until 31st December 2029 The Opportunity: Together we can do great things. Be part of something bigger. The Centre for Medical Informatics at the Usher Institute within The University of Edinburgh is looking for a non-clinical Post-doctoral Research Fellow to conduct original research, focu…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent",
+        "research_postdoc"
+      ],
+      "fit_score": 27,
+      "closing_iso": null,
       "flags": []
     },
     {
@@ -16830,6 +17809,26 @@
       "flags": []
     },
     {
+      "id": "15c9f7e66bf6cb12",
+      "title": "Director of Commercial",
+      "organisation": "UK Biobank",
+      "location": "Manchester",
+      "country": "UK",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/director-of-commercial/57607369",
+      "date_posted": "2026-11-24",
+      "closing_date": "13/12/2026",
+      "type": "",
+      "description": "Director of Commercial Manchester, North West England Permanent 100,000 - 110,000 per year Shape the commercial future of a world-leading research organisation Lead major technology and cloud procurements with global impact About Our Client UK Biobank is one of the world's most important biomedical research resources. Built around extensive genetic, lifestyle, imaging and health data from 500,000 participants, its data and samples are used by mo...",
+      "salary_text": "£100,000 to £110,000",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": "2026-12-13",
+      "flags": []
+    },
+    {
       "id": "f0fda61e8cba77f8",
       "title": "Professor and Tanenbaum Knowledge Translation Chair for Science in Women's Sport",
       "organisation": "University of Toronto",
@@ -29002,699 +30001,7 @@
       "salary_max": null,
       "closing_iso": null,
       "flags": []
-    },
-    {
-      "id": "89ea093e41eb8607",
-      "title": "PhD Studentship: Learning and Decision-Making Under Uncertainty in Public Health",
-      "organisation": "University of Bristol",
-      "location": "Bristol",
-      "country": "UK",
-      "source": "Jobs.ac.uk",
-      "url": "https://www.jobs.ac.uk/job/DTQ702/phd-studentship-learning-and-decision-making-under-uncertainty-in-public-health",
-      "date_posted": "2026-11-15",
-      "closing_date": "31 Jan",
-      "type": "",
-      "description": "",
-      "salary_text": "Minimum tax-free stipend at the current UKRI rate (for 2025/26 standard stipend is £20,780, RTSG £8,400, full Tuition Fee covered)",
-      "categories": [
-        "academic_adjacent",
-        "research_postdoc"
-      ],
-      "fit_score": 27,
-      "salary_min": 8400,
-      "salary_max": 20780,
-      "closing_iso": "2027-01-31",
-      "flags": []
-    },
-    {
-      "id": "1c4d843496ce84a0",
-      "title": "Research Engineer",
-      "organisation": "Genomics",
-      "location": "London, UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966718900?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Location: Oxford or London (Hybrid) The Mission: Why We Exist Genomics is a science-led transatlantic TechBio combining large-scale genetic and health data with proprietary analytics to accelerate drug discovery and advance predictive, preventative healthcare. We are united by a single vision to help people live longer healthier lives, using the power of genomics. Genomics aims to help people live longer, healthier lives in two ways: super-charging drug discovery and development for novel treat…",
-      "salary_text": "",
-      "categories": [
-        "data_science"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "3a68d71522cbe23e",
-      "title": "Population Health Data Manager Band 8a",
-      "organisation": "Coventry and Warwickshire Partnership Trust",
-      "location": "Longford, Coventry",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966728217?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job summary The role is hybrid working with an expectation to be in the office a minimum of twice per month and on an adhoc basis as required The interviews will be in person, and consist of a face to face interview and a technical test Previous applicants need not apply The role will lead the strategic development and operational delivery of population health analytics, health inequalities intelligence, and fair access analysis across the organisation and wider Integrated Care System (ICS). As…",
-      "salary_text": "",
-      "categories": [
-        "academic_adjacent",
-        "data_science"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "6e681893cec28b4f",
-      "title": "Lecturer/Assistant Professor in Sport and Exercise Nutrition",
-      "organisation": "University of Northumbria",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966730926?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Description ABOUT THE ROLE Are you an experienced Assistant Professor/Lecturer in Sport and Exercise Nutrition looking for a role that provides you with the opportunity to use your research to inform the delivery of exceptional teaching and support student success? Working as part of multi-disciplinary teams, you will be responsible for contributing to an exceptional student experience through the delivery of teaching, research, knowledge exchange and business and enterprise engagement activity…",
-      "salary_text": "",
-      "categories": [
-        "academic_sport",
-        "fe_he_teaching",
-        "research_mgmt"
-      ],
-      "fit_score": 76,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": [],
-      "advert_flags": [],
-      "advert_checked": "2026-12-02"
-    },
-    {
-      "id": "cb944bd8d3dea7c5",
-      "title": "Specialist Post-16 SEND Teacher",
-      "organisation": "Expanse Learning",
-      "location": "Hope Carr, Leigh",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966731444?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "Post Title: Specialist Post-16 SEND Teacher Recruiting Manager: Head of College Location: Leigh Sports Stadium, Sale Way, Leigh, WN7 4JY Salary: £30,000–£41,333 (Qualified Teacher Scale) Work Pattern: Monday–Friday, 8:30am–4:30pm (37.5 contracted hours) Responsible to: Head of College Closing Date: 05/01/2027 Commencement: To be agreed ​ If you are interested in applying for this job, please apply via our job portal and complete a full application form: https://www.expanselearning.co.uk/job-opp…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "787d3e8829d68c2c",
-      "title": "PA / Administrator",
-      "organisation": "University of York",
-      "location": "York, North Yorkshire",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966485406?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "We are seeking an organised, proactive, and collaborative PA/Administrator to join our unified “Chem-Env” Professional Services Administration Team, working across both the Department of Chemistry and the Department of Environment & Geography. In this role, your primary focus will be providing high-quality personal assistant support to the Head of Department in Chemistry. Working within a supportive, friendly team, you will also collaborate with our part-time PA in Environment & Geography and o…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "c6680891244f6f77",
-      "title": "Family Solicitor",
-      "organisation": "Chadwick Nott - South East and Thames Valley",
-      "location": "Chichester, West Sussex",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966411569?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job title: Family Solicitor Location: Chichester Salary: £50,000- £58,000 DOE PQE Level: 2-4 PQE - May consider someone more senior Contract Type: Permanent Working Hours: Full-time An exciting opportunity has arisen for a Family Solicitor to join a growing and ambitious team in Worthing. Working closely with the Head of Department, you'll handle a varied caseload of divorce, financial remedy and child arrangements matters while helping to shape the future of an expanding practice. This role w…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "e395dd2355feffc0",
-      "title": "SEN Teaching Assistant Employer: Whybridge Junior School Reference: SCH/26/351280",
-      "organisation": "Havering Schools",
-      "location": "Elm Park, Hornchurch",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966716958?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Hornchurch Academy Trust Whybridge Junior School Blacksmith's Lane Rainham Essex RM13 7AH Tel: 01708 552870 Website: www.whybridge-jun.havering.sch.uk Head of School: Mrs T Green SEN Teaching Assistant Hours: 32.5 hours per week, over 5 days. 8.45am to 3.45pm with a 30 minute unpaid lunch break, 38 weeks per year Grade: Scale 3, Point 5-6 Pro-rata salary: £23,007 p.a - £23,336 p.a (based on FTE £30,408 p.a - £30,843 p.a) Contract: Temporary To Start: As soon as possible (subject to recruitment …",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 20,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "45546e9d6f38199b",
-      "title": "Wellbeing Support Manager - Shenstone Lodge School",
-      "organisation": "Shenstone Lodge School",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5966520815?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "",
-      "description": "Wellbeing Support Manager Shenstone Lodge School Shenstone Lodge School wishes to appoint a knowledgeable, enthusiastic, reliable and highly motivated Wellbeing Support Manager. Under the line management of the Head of School or their designated school leader, the post holder will lead the day-to-day management, coordination and implementation of school-wide and individual behaviour and wellbeing management systems and schemes of work. The role encompasses the management of social, emotional an…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "72a11d0b9ff9f563",
-      "title": "Physical Exercise Specialist",
-      "organisation": "Staff of NPF/Personnel des FNP",
-      "location": "Comox-Strathcona, British Columbia",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966728693?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Position Type: Temporary Full time Compensation Range: $60,380.00 - $71,080.00 CFMWS – WHERE PURPOSE MEETS PASSION! At Canadian Forces Morale and Welfare Services (CFMWS), we’re more than just a workplace; we’re a proud community dedicated to supporting Canadian Armed Forces members, veterans and their families in their daily lives. We carefully curate and provide programs and services designed to meet their unique needs and enhance their mental, social, physical, financial and familial well-be…",
-      "salary_text": "",
-      "categories": [
-        "industry_applied"
-      ],
-      "fit_score": 12,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "3b3edb6f11566895",
-      "title": "Salaried – Non-union Research Assistant/Technician 3",
-      "organisation": "University of British Columbia",
-      "location": "Greater Vancouver, British Columbia",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966731228?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job Title Salaried – Non-union Research Assistant/Technician 3 Job Category Non Union Technicians and Research Assistants Job Profile Non Union Salaried - Research Assistant /Technician 3 Job Family Group Staff - Non Union Department Administrative Management | Department of Cellular and Physiological Sciences | Faculty of Medicine Compensation Range $4,845.17 - $5,713.66 CAD Monthly Job End Date December 31, 2027 Posting End Date November 30, 2026 Note: Applications will be accepted until 11:5…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "3b313422065bfbb7",
-      "title": "Growth Marketing Manager",
-      "organisation": "Hint Health",
-      "location": "Canada",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966721354?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "About Hint Health Hint Health is the leading digital health company dedicated to supporting the growth and success of the Direct Primary Care (DPC) movement. With a mission to power direct care and make it the new standard, the Hint Core platform supports thousands of clinics and networks across the nation, providing care for over a million members. Hint also produces Hint Summit, the leading DPC innovation conference and supports Hint Connect, a curated national network of independent DPC clin…",
-      "salary_text": "",
-      "categories": [
-        "health_tech"
-      ],
-      "fit_score": 15,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "762daafa3401ce52",
-      "title": "Technician - School of Biosciences - 108294 - Grade 5",
-      "organisation": "University of Birmingham",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967031901?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job Description Position Details School of Biosciences Location: University of Birmingham, Edgbaston, Birmingham UK Full time starting salary is normally in the range £30,062 to £31,900, with potential progression once in post to £35,883 Grade: 5 Full Time, Fixed Term contract up to April 2028 Closing date: 29th November 2026 Background We are seeking a highly motivated and enthusiastic Research Technician to join our research team at the University of Birmingham to investigate the mechanisms u…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "10c77baedfd53a17",
-      "title": "Technical Specialist (Whittle Laboratory)",
-      "organisation": "University of Cambridge",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967029244?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "contract",
-      "description": "The Whittle Laboratory in West Cambridge is a purpose-built facility for the development of aeroengine and associated technologies. The Laboratory contains highly sophisticated experimental facilities; these include a 1MW variable density wind tunnel, more than 15 rotating turbine and compressor test facilities and a range of new heat transfer tunnels. The Whittle Laboratory supports a range of experimental measurement capabilities; these include laser anemometry, infrared cameras, hot-wires an…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "0107b97388fe6f46",
-      "title": "Postdoctoral Research Associate",
-      "organisation": "University of Edinburgh",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967027144?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job Description Grade UE07: £41,885 to £49,798 per annum School of Population Health Sciences / Usher Institute / Centre for Medical Informatics Full time (35 hours per week) Fixed Term, available from January 2027 to September 30, 2028 The Opportunity: Where passion meets purpose. Be part of something bigger. Join one of the world's leading universities and be part of a multidisciplinary research programme focused on improving care for people with chronic obstructive pulmonary disease (COPD) t…",
-      "salary_text": "",
-      "categories": [
-        "academic_adjacent",
-        "research_postdoc"
-      ],
-      "fit_score": 27,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "f102db40944b3db8",
-      "title": "First Team Performance Analyst - Set Pieces",
-      "organisation": "Fulham FC",
-      "location": "London, UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967024673?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job description Fulham Football Club is seeking an experienced performance analyst to join the First Team Analysis Department and lead its set-piece analysis, working closely with the First Team Set-Piece Coach. The successful candidate will design, deliver, and evaluate elite-level tactical intelligence focusing specifically on attacking and defensive set-pieces, alongside comprehensive opposition analysis. Working closely with the Coaching Staff, Set-Piece Coach, and Head of Performance Analy…",
-      "salary_text": "",
-      "categories": [
-        "industry_applied"
-      ],
-      "fit_score": 12,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "11951abf8305c5eb",
-      "title": "Student Research Assistant - 3D Printed Metamaterials",
-      "organisation": "Manchester Metropolitan University",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967029259?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "",
-      "description": "Job Description The current opportunity is available for current Manchester Met students, to apply you must be based in the UK for the duration of the role. The current opportunity is available for current Manchester Met students; to apply you must be based in the UK and available to come on campus for the duration of the role. The main purpose of this role is to support staff on a mechanical engineering themed research project. The project is related to developing 3D printed modular metamateri…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "9cb834f06fd2cc54",
-      "title": "Group Head of School - Sports and Public Services",
-      "organisation": "City and Islington College",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967033394?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job description Passionate about shaping the future of Sports and Public Services? Join our London-based Further Education team as a Group Head of School and lead the development and delivery of outstanding, industry-relevant programmes that shape your student's futures. About the Role: Group Head of School - Sports and Public Services As a Group Head of School, you will play a pivotal role in driving forward our strategic objectives and ensuring the highest standards of teaching, learning, and…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "a602f2cd7412a4f3",
-      "title": "Head of Physical Activity & Health",
-      "organisation": "Cardiff Metropolitan University",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967028515?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "Head of Physical Activity & Health Cardiff Met Sport is at the heart of sport, physical activity, health & wellbeing in Wales' Capital City. Our mission is clear - 'to profoundly enhance the lives of our communities, making them healthier and stronger as an outcome of engaging with us'. To continue to achieve all of this, we need people who bring fresh ideas, creativity and commitment to making a difference, who want to make a positive and lasting impact on people's lives, in Wales and beyond. …",
-      "salary_text": "",
-      "categories": [
-        "academic_sport",
-        "academic_adjacent"
-      ],
-      "fit_score": 40,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "3377e26390119178",
-      "title": "Lecturer",
-      "organisation": "University of Bath",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967032870?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Join our highly supportive team in the Department of Psychology at the University of Bath, where you will be helping to teach aspirational students on the Undergraduate programme. About the role This role will include developing the teaching material, delivery of lectures and seminars and tutorials. Alongside the supervision, assessment and marking of coursework and research dissertations, you will provide advice and support to students, as well as undertake teaching-related management and admi…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "d414f2c396c1c84c",
-      "title": "PTHP Ophthalmics Lecturer",
-      "organisation": "Bradford College",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967031692?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "part_time",
-      "description": "Bradford College are currently recruiting for a number of PTHP Ophthalmics Lecturers to join our thriving Apprenticeships department. Using your passion for the subject you will lead, teach and assist in the development of courses that fall within the Ophthalmics programme and utilise a range of teaching, learning and assessment strategies to allow all learners to achieve their potential. Please note that these are part-time, hourly paid, casual vacancies. Responsibilities include: Teaching on …",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "211affd306418318",
-      "title": "Pharmacy Lecturer - Fixed Term",
-      "organisation": "Bradford College",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967031812?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "contract",
-      "description": "We have a fantastic opportunity to join our exceptional Apprenticeships department as a Pharmacy Lecturer. The role will include supporting the Head of Department, Head of School for Pharmacy and the Pharmacy Academic Lead to ensure that all courses meet the needs of students, college and the community and that students receive a high-quality experience whilst ensuring quality and financial targets are met. Please note that this is a Fixed Term role running up until the end of October 2027. Res…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "bd878c682482923d",
-      "title": "Assistant Professor in International Relations",
-      "organisation": "Durham University",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967026474?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "permanent",
-      "description": "Working at Durham University A globally outstanding centre of teaching and research excellence, a warm and friendly place to work, a unique and historic setting - Durham is a university like no other. As one of the UK's leading universities, Durham is an incredible place to define your career. The University is located within a beautiful historic city, home to a UNESCO World Heritage Site, and surrounded by stunning countryside. Our talented scholars and researchers from around the world are ta…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "aad466cf5b220001",
-      "title": "Group Head of School - Vocational Science",
-      "organisation": "City and Islington College",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967033443?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Job description Passionate about shaping the future of Vocational Science? Join our London-based Further Education team as a Group Head of School and lead the development and delivery of outstanding, industry-relevant programmes that shape your student's futures. About the Role: Group Head of School - Vocational Science As a Group Head of School, you will play a pivotal role in driving forward our strategic objectives and ensuring the highest standards of teaching, learning, and learner experie…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "0a84247fe4d807b9",
-      "title": "Senior Data Analyst (Secondary and Statutory)",
-      "organisation": "The Dean Trust",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967028580?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "",
-      "description": "Your Role The Dean Trust is seeking to appoint a talented and enthusiastic Senior Data Analyst (Secondary and Statutory) to join our dedicated team at The Dean Trust. The core purpose of the role will be to support the Head of Data & Insights in the effective management, organisation, retrieval and analysis of The Dean Trust's management information and education data, with a particular focus on the Secondary phase. The role will provide accurate, consistent and insightful analysis of assessmen…",
-      "salary_text": "",
-      "categories": [
-        "data_science"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "7a9e442dd6ff9e78",
-      "title": "[261030] Head of School at Courtlands School",
-      "organisation": "ACE Bodmin",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967027744?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "About this Role Post: Head of School Location: Courtlands School, Widey Lane, Plymouth, PL6 5JS FTE Salary Range: Leadership Scale L15 - L21; £73,105 - £84,669 Contract Type: Permanent, full time Contract Hours: 1.0 FTE For further information about the role and the Trust, please view our Applicant Pack -Head of School Applicant Pack Lead a school whereevery child is known, valued and supported to thrive. At Courtlands School, we believe that great education changes lives. Our pupilsarrive with…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "4143be25617312a2",
-      "title": "Fitness and Sports Instructor / Aquatics Supervisor",
-      "organisation": "Staff of NPF/Personnel des FNP",
-      "location": "Canada",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966739285?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "Position Type: Temporary Full time Compensation Range: $23.42 - $27.41 CFMWS – WHERE PURPOSE MEETS PASSION! At Canadian Forces Morale and Welfare Services (CFMWS), we’re more than just a workplace; we’re a proud community dedicated to supporting Canadian Armed Forces members, veterans and their families in their daily lives. We carefully curate and provide programs and services designed to meet their unique needs and enhance their mental, social, physical, financial and familial well-being. CFM…",
-      "salary_text": "",
-      "categories": [
-        "fe_he_teaching"
-      ],
-      "fit_score": 25,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "4368fce2335358ad",
-      "title": "Staff Machine Learning Engineer, Sensors & Intelligence Tonal Est. $105,000 - $155,000 Toronto, ON Engineering Machine Learning AI Toronto, ON",
-      "organisation": "SportsTechJobs",
-      "location": "Toronto, Ontario",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5967040339?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "",
-      "description": "Tonal is hiring a Staff Machine Learning Engineer, Sensors & Intelligence Get the latest jobs to your inbox!1. Home2. /3. Jobs at Tonal4. /5. Staff Machine Learning Engineer, Sensors & IntelligenceToronto, ONPosted 11 days ago111 views Job Description OverviewTonal is looking for a Staff Machine Learning Engineer to join our Sensors & Intelligence team and help build foundation models of human movement and physiology. You'll work where machine learning, biomechanics, physiology, and computer v…",
-      "salary_text": "",
-      "categories": [
-        "academic_sport",
-        "academic_adjacent",
-        "data_science"
-      ],
-      "fit_score": 45,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "8548f646d291d561",
-      "title": "Lab Technician, AI Systems",
-      "organisation": "Tenstorrent",
-      "location": "Toronto, Ontario",
-      "country": "Canada",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.ca/details/5966733941?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "permanent",
-      "description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collabora…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
-    },
-    {
-      "id": "00585e8b16f8c2e4",
-      "title": "Python Developer – Reliability",
-      "organisation": "Ncounter",
-      "location": "EC2N1AP",
-      "country": "UK",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/python-developer--reliability/57569590",
-      "date_posted": "2026-11-15",
-      "closing_date": "27/12/2026",
-      "type": "",
-      "description": "Python Developer – Reliability Join a leading global investment management firm at the forefront of technology innovation. We’re searching for a talented Python Engineer to join our Risk & Market Access division. At our firm, we harness a diverse portfolio of systematic and quantitative strategies, striving to deliver high-quality, uncorrelated returns. Our success is built on a strong foundation of cutting-edge technology, rigorous scientif...",
-      "salary_text": "£160,000 to £180,000",
-      "categories": [
-        "data_science"
-      ],
-      "fit_score": 10,
-      "salary_min": 160000,
-      "salary_max": 180000,
-      "closing_iso": "2026-12-27",
-      "flags": []
-    },
-    {
-      "id": "6bc329e7cacc1e3d",
-      "title": "Laboratory Technician",
-      "organisation": "Durham University",
-      "location": "UK",
-      "country": "UK",
-      "source": "Adzuna",
-      "url": "https://www.adzuna.co.uk/jobs/details/5967026546?utm_medium=api&utm_source=8de31de0",
-      "date_posted": "2026-11-15",
-      "closing_date": "",
-      "type": "full_time",
-      "description": "The University At Durham University we are proud of our people. A globally outstanding centre of educational excellence, a collegiate community of extraordinary people, a unique and historic setting - Durham is a university like no other. Across the University we have a huge variety of roles and career opportunities, which together make us a large and successful community, which is a key hub of activity within our region and nationally. Whether you are at the very start, middle or end of your c…",
-      "salary_text": "",
-      "categories": [
-        "technician"
-      ],
-      "fit_score": 10,
-      "salary_min": null,
-      "salary_max": null,
-      "closing_iso": null,
-      "flags": []
     }
   ],
-  "last_updated": "2026-12-04T15:40:24.086935Z"
+  "last_updated": "2026-12-05T16:07:31.273340Z"
 }
