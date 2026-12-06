@@ -56,6 +56,21 @@
         th.sortable:hover { color: #60a5fa; }
         th.sorted { color: #60a5fa; }
         .filter-active { background: #1e40af !important; color: #fff !important; border-color: #1e40af !important; }
+        /* Phones: rows become cards, no sideways scrolling */
+        @media (max-width: 767px) {
+            .jobs-wrap { overflow-x: visible; }
+            .jobs-wrap table, .jobs-wrap tbody { display: block; width: 100%; }
+            .jobs-wrap thead tr { display: flex; flex-wrap: wrap; gap: 2px 4px; padding: 6px 8px; }
+            .jobs-wrap thead th { display: inline-block !important; padding: 4px 6px; }
+            .jobs-wrap tbody tr { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 12px; padding: 12px; }
+            .jobs-wrap tbody td { display: block; padding: 0; white-space: normal; }
+            .jobs-wrap tbody td[colspan] { width: 100%; padding: 2rem 0; }
+            .jobs-wrap td.jc-fit { order: 1; }
+            .jobs-wrap td.jc-role { order: 2; flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; }
+            .jobs-wrap td.jc-org { order: 3; display: block !important; flex-basis: 100%; }
+            .jobs-wrap td.jc-sal, .jobs-wrap td.jc-src, .jobs-wrap td.jc-close, .jobs-wrap td.jc-post { order: 4; display: block !important; font-size: 0.75rem; }
+            .jobs-wrap td[data-label]::before { content: attr(data-label) " "; color: #64748b; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em; }
+        }
     </style>
 </head>
 <body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-between">
@@ -157,7 +172,7 @@
 
     <main class="flex-1 px-4 py-6">
         <div class="max-w-6xl mx-auto">
-            <div class="overflow-x-auto rounded-lg border border-slate-700">
+            <div class="jobs-wrap overflow-x-auto rounded-lg border border-slate-700">
                 <table class="w-full text-sm">
                     <thead>
                         <tr class="bg-slate-800 text-slate-400 text-xs uppercase tracking-wider">
@@ -506,8 +521,8 @@
 
         tbody.innerHTML = page.map(j => {
             return `<tr class="border-b border-slate-700/50 hover:bg-slate-800/60 transition-colors">
-                <td class="px-4 py-3 whitespace-nowrap align-top">${fitScoreHtml(j)}</td>
-                <td class="px-4 py-3">
+                <td class="jc-fit px-4 py-3 whitespace-nowrap align-top">${fitScoreHtml(j)}</td>
+                <td class="jc-role px-4 py-3">
                     <div>
                         <a href="${escHtml(safeUrl(j.url))}" target="_blank" rel="noopener"
                            class="font-semibold text-slate-200 hover:text-blue-400 transition-colors text-sm">${escHtml(j.title)}</a>
@@ -517,13 +532,13 @@
                         ${flagsHtml(j)}
                     </div>
                 </td>
-                <td class="px-4 py-3 text-slate-400 text-xs hidden md:table-cell align-top">${escHtml(j.organisation) || '-'}</td>
-                <td class="px-4 py-3 whitespace-nowrap hidden sm:table-cell align-top">${salaryHtml(j)}</td>
-                <td class="px-4 py-3 whitespace-nowrap align-top">
+                <td class="jc-org px-4 py-3 text-slate-400 text-xs hidden md:table-cell align-top">${escHtml(j.organisation) || '-'}</td>
+                <td class="jc-sal px-4 py-3 whitespace-nowrap hidden sm:table-cell align-top">${salaryHtml(j)}</td>
+                <td class="jc-src px-4 py-3 whitespace-nowrap align-top">
                     <span class="source-badge ${srcClass(j.source)}">${escHtml(j.source) || '-'}</span>${countryBadgeHtml(j)}
                 </td>
-                <td class="px-4 py-3 whitespace-nowrap align-top">${closingHtml(j)}</td>
-                <td class="px-4 py-3 text-slate-400 text-xs whitespace-nowrap align-top">${fmtDate(j.date_posted)}</td>
+                <td class="jc-close px-4 py-3 whitespace-nowrap align-top" data-label="Closes">${closingHtml(j)}</td>
+                <td class="jc-post px-4 py-3 text-slate-400 text-xs whitespace-nowrap align-top" data-label="Posted">${fmtDate(j.date_posted)}</td>
             </tr>`;
         }).join('');
 
