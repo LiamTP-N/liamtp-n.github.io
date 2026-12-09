@@ -450,7 +450,6 @@ GREENHOUSE_COMPANIES = [
     ("calm", "Calm"),
     ("myfitnesspal", "MyFitnessPal"),
     ("amwell", "Amwell"),
-    ("doctolib", "Doctolib"),
     ("biofourmis", "Biofourmis"),
     ("hellofresh", "HelloFresh"),
     # Sport tech / performance
@@ -460,7 +459,6 @@ GREENHOUSE_COMPANIES = [
     ("tempo", "Tempo"),
     ("geniussports", "Genius Sports"),
     # AI / ML research (Liam's data-science narrative)
-    ("deepmind", "DeepMind"),
     ("anthropic", "Anthropic"),
     # Phase 7 additions (18 Aug 2026), every token probed live and returning
     # a non-zero board on the day. Prune any that start logging HTTP 404.
@@ -937,13 +935,13 @@ def load_existing() -> dict:
 
 
 def save(data: dict):
-    data["last_updated"] = datetime.datetime.utcnow().isoformat() + "Z"
+    data["last_updated"] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z"
     OUTPUT_FILE.write_text(json.dumps(data, indent=2, ensure_ascii=False))
     print(f"Saved {len(data['jobs'])} jobs to {OUTPUT_FILE}")
 
 
 def prune_old(jobs: list) -> list:
-    cutoff = datetime.datetime.utcnow() - datetime.timedelta(days=MAX_DAYS_OLD)
+    cutoff = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) - datetime.timedelta(days=MAX_DAYS_OLD)
     kept = []
     for j in jobs:
         dp = j.get("date_posted")
