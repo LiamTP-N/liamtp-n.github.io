@@ -434,10 +434,6 @@
                         class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
                         Training
                     </button>
-                    <button id="fstep-food" onclick="selectFeedbackStep('food')"
-                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
-                        Food Log
-                    </button>
                     <button id="fstep-progress" onclick="selectFeedbackStep('progress')"
                         class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
                         Progress
@@ -701,7 +697,7 @@
             <p id="email-link-status" class="text-sm text-blue-100" role="status"></p>
             <button onclick="dismissEmailStatus()" class="flex-shrink-0 min-h-[48px] px-2 text-sm text-slate-200 hover:text-white underline underline-offset-4">Hide</button>
         </div>
-        <div class="grid grid-cols-5 w-full bg-slate-900 text-[13px] md:text-sm font-bold text-slate-200">
+        <div class="grid grid-cols-4 w-full bg-slate-900 text-[13px] md:text-sm font-bold text-slate-200">
             <button onclick="switchView('warmup')" id="nav-warmup" class="nav-tab active py-2 flex flex-col items-center justify-center gap-0.5">
                 <span>Warm up</span>
             </button>
@@ -710,9 +706,6 @@
             </button>
             <button onclick="switchView('workout')" id="nav-workout" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
                 <span>Training</span>
-            </button>
-            <button onclick="switchView('food')" id="nav-food" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
-                <span>Protein</span>
             </button>
             <button onclick="switchView('home')" id="nav-home" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
                 <span>Progress</span>
@@ -992,34 +985,6 @@
                 <p class="text-base text-slate-200">Target is a goal. Go only as deep as feels safe.</p>
             </div>
         </section>
-
-        
-        <section id="view-food" class="view-section flex-col gap-5">
-            <div>
-                <h2 class="text-2xl font-bold text-white">Protein</h2>
-                <p class="text-slate-300 text-base mt-1">Tick each meal with protein. About 25 to 30 g each. If you have kidney disease, ask your doctor first.</p>
-            </div>
-
-            <div class="glass-panel p-5 rounded-xl space-y-3" id="food-checklist">
-                <label class="flex items-center space-x-3 p-3 bg-slate-900/50 rounded-lg border border-slate-700/50 cursor-pointer active:bg-slate-800">
-                    <input type="checkbox" data-meal="breakfast" class="food-check w-6 h-6 text-green-500 rounded bg-slate-700 border-slate-600 accent-green-500" onchange="saveFood()">
-                    <span class="text-slate-200">Breakfast Protein</span>
-                </label>
-                <label class="flex items-center space-x-3 p-3 bg-slate-900/50 rounded-lg border border-slate-700/50 cursor-pointer active:bg-slate-800">
-                    <input type="checkbox" data-meal="lunch" class="food-check w-6 h-6 text-green-500 rounded bg-slate-700 border-slate-600 accent-green-500" onchange="saveFood()">
-                    <span class="text-slate-200">Lunch Protein</span>
-                </label>
-                <label class="flex items-center space-x-3 p-3 bg-slate-900/50 rounded-lg border border-slate-700/50 cursor-pointer active:bg-slate-800">
-                    <input type="checkbox" data-meal="dinner" class="food-check w-6 h-6 text-green-500 rounded bg-slate-700 border-slate-600 accent-green-500" onchange="saveFood()">
-                    <span class="text-slate-200">Dinner Protein</span>
-                </label>
-            </div>
-
-            <button onclick="switchView('home')" class="w-full bg-slate-800 hover:bg-purple-600 text-white py-4 rounded-xl font-bold transition-all shadow-lg flex items-center justify-center gap-2 mt-2">
-                Done <span class="text-xl">&#8594;</span>
-            </button>
-        </section>
-
         
         <section id="view-home" class="view-section flex-col gap-5">
             <div>
@@ -2063,7 +2028,7 @@
         // a painful day, any other stop is ignored by the rules); pain counts once per day.
         // v0.13.1-alpha (23 Nov 2026): a day with only skipped-question sessions no longer breaks the
         // consecutive-pain run; the missed-weeks message shows again when the participant returns.
-        const APP_VERSION = 'v0.13.5-alpha'; // 9 Dec 2026: open access, start screen has no required fields
+        const APP_VERSION = 'v0.13.6-alpha'; // 9 Dec 2026: open access, start screen has no required fields
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
