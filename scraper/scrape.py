@@ -637,7 +637,7 @@ REED_QUERIES = [
 ]
 
 OUTPUT_FILE = Path("scraper/jobs.json")
-MAX_DAYS_OLD = 20
+MAX_DAYS_OLD = 10
 MAX_FIELD_LEN = 500
 
 # ---------------------------------------------------------------------------
