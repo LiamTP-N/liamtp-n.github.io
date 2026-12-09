@@ -572,14 +572,10 @@
             <p id="auth-error" class="text-red-400 text-base text-center mb-4 hidden" role="alert"></p>
             <button id="auth-retry-btn" onclick="retryLoad()" class="hidden w-full min-h-[48px] mb-4 bg-slate-700 hover:bg-slate-600 text-white font-bold py-3 rounded-xl transition-all">Try again</button>
 
-            <!-- v0.13.1 (Liam, 23 Nov 2026): tester start screen. Only the phone or tablet is required; everything else is optional. -->
+            <!-- v0.13.1 (Liam, 23 Nov 2026): tester start screen. Nothing is required (9 Dec 2026); the device is detected automatically. -->
             <div id="start-panel" class="space-y-6">
                 <h2 class="text-2xl font-bold text-white text-center">Try the RBE app</h2>
 
-                <div>
-                    <label for="start-device" class="block text-base font-bold text-white mb-2">Which phone or tablet are you using? (optional)</label>
-                    <input id="start-device" type="text" maxlength="80" class="auth-input" placeholder="For example, Samsung Galaxy A15" autocomplete="off" oninput="updateStartForm()">
-                </div>
 
                 <div role="group" aria-labelledby="start-optional-heading" class="border-2 border-slate-600 rounded-2xl p-4 space-y-5 bg-slate-900/40">
                     <h3 id="start-optional-heading" class="text-base font-bold text-slate-200">Optional, only to help us test and calibrate the app. Leave blank if you prefer.</h3>
@@ -1371,10 +1367,27 @@
         }
         const _r1 = (x) => Math.round(x * 10) / 10;
 
+        // 9 Dec 2026: the device is detected, not asked. Chromium (most Android) gives the model;
+        // otherwise platform and browser. Full details are also saved with every session.
+        let _autoDevice = (() => {
+            const n = navigator, u = n.userAgent || '';
+            const plat = (n.userAgentData && n.userAgentData.platform) || n.platform || 'Unknown device';
+            const b = (u.match(/(Edg|OPR|Firefox|CriOS|FxiOS|Chrome|Version)\/([\d.]+)/) || [])[1] || 'browser';
+            const name = { Version: 'Safari', Edg: 'Edge', OPR: 'Opera', CriOS: 'Chrome', FxiOS: 'Firefox' }[b] || b;
+            return plat + ', ' + name + (/Mobi|Android|iPhone|iPad/i.test(u) ? ' (mobile)' : '');
+        })();
+        try {
+            if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+                navigator.userAgentData.getHighEntropyValues(['model']).then(v => {
+                    if (v && v.model) _autoDevice = v.model + ', ' + _autoDevice;
+                }).catch(() => {});
+            }
+        } catch (e) { /* keep the platform and browser guess */ }
+
         // Reads the form and checks the optional values gently. Returns { ok, errors, profile, email }.
         function readStartForm() {
             const errors = {};
-            const device = _el('start-device').value.trim();
+            const device = _autoDevice;
 
             const initials = _el('start-initials').value.trim();
             if (initials && !/^[A-Z]{1,4}$/.test(initials)) errors.initials = 'Please use letters only, up to four of them, or leave this blank.';
@@ -1434,7 +1447,7 @@
                 ok: Object.keys(errors).length === 0, // 9 Dec 2026: nothing is required; device is also logged automatically each session
                 errors, email,
                 profile: {
-                    device: device || 'Not given',
+                    device,
                     initials: initials || null,
                     age,
                     heightCm,
@@ -2158,7 +2171,7 @@
         // a painful day, any other stop is ignored by the rules); pain counts once per day.
         // v0.13.1-alpha (23 Nov 2026): a day with only skipped-question sessions no longer breaks the
         // consecutive-pain run; the missed-weeks message shows again when the participant returns.
-        const APP_VERSION = 'v0.13.3-alpha'; // 9 Dec 2026: open access, start screen has no required fields
+        const APP_VERSION = 'v0.13.4-alpha'; // 9 Dec 2026: open access, start screen has no required fields
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
