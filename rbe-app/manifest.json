@@ -1,0 +1,15 @@
+{
+  "name": "ROM-Based Exercise (RBE)",
+  "short_name": "RBE",
+  "description": "A home squat programme that uses your phone's camera to measure knee bend and set a daily target.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

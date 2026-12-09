@@ -8,7 +8,14 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="ROM-Based Exercise App | Dr. Pearson-Noseworthy">
     <meta property="og:description" content="A free home exercise tool that adapts to your mobility in real time. Built on doctoral research.">
-    <meta property="og:url" content="https://liamtp-n.gitlab.io/rbe-app/">
+    <meta property="og:url" content="https://liamtp-n.github.io/rbe-app/">
+    <!-- v0.13.8: home-screen name, icon and browser colour. The manifest's display is "browser" on purpose:
+         a home-screen web app on an iPhone keeps its own storage, apart from Safari, so a tester's
+         progress, and the emailed sign-in link (which opens in Safari), would not reach it. -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="RBE">
+    <meta name="theme-color" content="#0f172a">
     <script src="assets/tailwind.cdn.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose@0.5.1675469404/pose.js" crossorigin="anonymous"></script>
 <script src="rules.js"></script>
@@ -219,6 +226,9 @@
         button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible {
             outline: 3px solid #fbbf24; outline-offset: 2px;
         }
+        /* v0.13.8: dialog headings take focus from the script (tabindex="-1") so screen readers start
+           there; they are not controls, so they get no focus ring. */
+        [tabindex="-1"]:focus { outline: none; }
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after {
                 animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
@@ -232,7 +242,7 @@
     
     <div id="onboarding-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="onboarding-title">
         <div class="modal-box">
-            <h2 id="onboarding-title" class="text-xl font-bold text-white mb-4 text-center">Each day</h2>
+            <h2 id="onboarding-title" tabindex="-1" class="text-xl font-bold text-white mb-4 text-center">Each day</h2>
             <ol class="space-y-2 mb-6 text-base text-slate-100 list-decimal pl-6">
                 <li>Warm up</li>
                 <li>Baseline: 3 squats</li>
@@ -257,7 +267,7 @@
                 <p id="readiness-retry-line"></p>
 <p>Do not use the exercises in this app until they say it is safe for you.</p>
                 <p>If you need advice now, call <a href="tel:111" class="tel-link">NHS 111</a>. If you have chest pain right now, call <a href="tel:999" class="tel-link">999</a>.</p>
-                <p>If your doctor or physiotherapist says it is fine to exercise, tell the study team. Contact: [TO CONFIRM: study team contact].</p>
+                <p>If your doctor or physiotherapist says it is fine to exercise, tell the study team. Contact: <span data-study-contact>[TO CONFIRM: study team contact]</span>.</p>
             </div>
             <label id="readiness-tick-label" class="flex items-start gap-3 p-3 mb-5 rounded-xl border-2 border-slate-600 bg-slate-900/60 cursor-pointer">
                 <input type="checkbox" id="readiness-tick" class="w-6 h-6 mt-0.5 flex-shrink-0 accent-blue-500" onchange="updateReadiness()">
@@ -287,7 +297,7 @@
                 <button type="button" onclick="closeStopReason()" class="w-full min-h-[48px] text-base text-slate-300 hover:text-white underline underline-offset-4 py-2">Close without answering</button>
             </div>
             <div id="stop-reason-done" class="hidden" role="status">
-                <p class="text-base text-amber-50 bg-amber-950/60 border-2 border-amber-400 rounded-xl px-4 py-3 mb-4 leading-relaxed">Thanks. Please rest. If you have chest pain, call <a href="tel:999" class="tel-link">999</a> now. If the pain doesn't settle, or you're worried, contact the study team: [TO CONFIRM: study team contact]. If you need advice, call <a href="tel:111" class="tel-link">NHS 111</a>.</p>
+                <p class="text-base text-amber-50 bg-amber-950/60 border-2 border-amber-400 rounded-xl px-4 py-3 mb-4 leading-relaxed">Thanks. Please rest. If you have chest pain, call <a href="tel:999" class="tel-link">999</a> now. If the pain doesn't settle, or you're worried, contact the study team: <span data-study-contact>[TO CONFIRM: study team contact]</span>. If you need advice, call <a href="tel:111" class="tel-link">NHS 111</a>.</p>
                 <button type="button" onclick="closeStopReason()" class="w-full min-h-[48px] bg-blue-600 hover:bg-blue-500 text-white text-lg font-bold py-3 rounded-xl transition-all">OK</button>
             </div>
         </div>
@@ -394,25 +404,25 @@
     <div id="feedback-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="feedback-title">
         <div class="modal-box">
             <div class="flex justify-between items-start mb-1">
-                <h2 id="feedback-title" class="text-xl font-bold text-white">Report a Problem</h2>
-                <button onclick="closeFeedbackModal()" aria-label="Close" class="text-slate-300 hover:text-white text-2xl leading-none transition-colors px-2">&times;</button>
+                <h2 id="feedback-title" tabindex="-1" class="text-xl font-bold text-white">Report a Problem</h2>
+                <button onclick="closeFeedbackModal()" aria-label="Close" class="flex-shrink-0 min-w-[48px] min-h-[48px] text-slate-200 hover:text-white text-3xl leading-none rounded-lg">&times;</button>
             </div>
-            <p class="text-xs text-purple-400 font-bold uppercase tracking-widest mb-5">or leave general feedback</p>
+            <p class="text-sm text-purple-300 font-bold uppercase tracking-widest mb-5">or leave general feedback</p>
 
             
             <div class="mb-5">
-                <p class="text-sm font-bold text-white mb-3">What kind of report is this?</p>
+                <p class="text-base font-bold text-white mb-3">What kind of report is this?</p>
                 <div class="grid grid-cols-3 gap-2">
-                    <button id="ftype-problem" onclick="selectFeedbackType('problem')"
-                        class="feedback-type-btn py-2.5 px-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="ftype-problem" onclick="selectFeedbackType('problem')"
+                        class="feedback-type-btn py-2.5 px-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         &#128721; Problem
                     </button>
-                    <button id="ftype-suggestion" onclick="selectFeedbackType('suggestion')"
-                        class="feedback-type-btn py-2.5 px-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="ftype-suggestion" onclick="selectFeedbackType('suggestion')"
+                        class="feedback-type-btn py-2.5 px-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         &#128161; Suggestion
                     </button>
-                    <button id="ftype-other" onclick="selectFeedbackType('other')"
-                        class="feedback-type-btn py-2.5 px-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="ftype-other" onclick="selectFeedbackType('other')"
+                        class="feedback-type-btn py-2.5 px-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         &#128172; Other
                     </button>
                 </div>
@@ -420,26 +430,26 @@
 
             
             <div class="mb-5">
-                <p class="text-sm font-bold text-white mb-3">Which step were you on? <span class="font-normal text-slate-500">(optional)</span></p>
+                <p class="text-base font-bold text-white mb-3">Which step were you on? <span class="font-normal text-slate-400">(optional)</span></p>
                 <div class="grid grid-cols-3 gap-2">
-                    <button id="fstep-warmup" onclick="selectFeedbackStep('warmup')"
-                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="fstep-warmup" onclick="selectFeedbackStep('warmup')"
+                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         Warm Up
                     </button>
-                    <button id="fstep-baseline" onclick="selectFeedbackStep('baseline')"
-                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="fstep-baseline" onclick="selectFeedbackStep('baseline')"
+                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         Baseline
                     </button>
-                    <button id="fstep-training" onclick="selectFeedbackStep('training')"
-                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="fstep-training" onclick="selectFeedbackStep('training')"
+                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         Training
                     </button>
-                    <button id="fstep-progress" onclick="selectFeedbackStep('progress')"
-                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="fstep-progress" onclick="selectFeedbackStep('progress')"
+                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         Progress
                     </button>
-                    <button id="fstep-general" onclick="selectFeedbackStep('general')"
-                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-400 font-bold text-xs transition-all">
+                    <button type="button" aria-pressed="false" id="fstep-general" onclick="selectFeedbackStep('general')"
+                        class="feedback-step-btn py-2 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-200 font-bold text-sm min-h-[48px] transition-all">
                         General
                     </button>
                 </div>
@@ -447,7 +457,7 @@
 
             
             <div class="mb-6">
-                <p class="text-sm font-bold text-white mb-2">Describe the issue or feedback</p>
+                <p class="text-base font-bold text-white mb-2">Describe the issue or feedback</p>
                 <textarea id="feedback-text" rows="4" aria-label="Describe the issue or feedback" class="auth-input text-sm resize-none"
                     placeholder="e.g. The camera wouldn't find me on step 2. I was standing sideways but it kept searching..."></textarea>
             </div>
@@ -466,21 +476,21 @@
     
     <div id="questionnaire-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="questionnaire-title">
         <div class="modal-box">
-            <h2 id="questionnaire-title" class="text-xl font-bold text-white mb-1">Done</h2>
-            <p class="text-xs text-green-400 font-bold uppercase tracking-widest mb-5">4 questions</p>
+            <h2 id="questionnaire-title" tabindex="-1" class="text-xl font-bold text-white mb-1">Done</h2>
+            <p class="text-sm text-green-400 font-bold uppercase tracking-widest mb-5">4 questions</p>
 
             <div class="mb-6">
-                <p class="text-sm font-bold text-white mb-1">How hard did that feel?</p>
-                <p class="text-xs text-slate-400 mb-3">Borg CR-10: 0 = nothing at all, 10 = maximal effort</p>
+                <p class="text-base font-bold text-white mb-1">How hard did that feel?</p>
+                <p class="text-sm text-slate-300 mb-3">Borg CR-10: 0 = nothing at all, 10 = maximal effort</p>
                 <div class="grid grid-cols-6 gap-1.5" id="borg-buttons" role="group" aria-label="Effort from 0, nothing at all, to 10, maximal"></div>
             </div>
 
             <div class="mb-6">
-                <p class="text-sm font-bold text-white mb-3">Did you experience any pain or discomfort?</p>
+                <p class="text-base font-bold text-white mb-3">Did you experience any pain or discomfort?</p>
                 <div class="flex gap-3">
-                    <button id="discomfort-yes" onclick="selectDiscomfort('yes')"
+                    <button type="button" aria-pressed="false" id="discomfort-yes" onclick="selectDiscomfort('yes')"
                         class="flex-1 py-3 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold transition-all">Yes</button>
-                    <button id="discomfort-no" onclick="selectDiscomfort('no')"
+                    <button type="button" aria-pressed="false" id="discomfort-no" onclick="selectDiscomfort('no')"
                         class="flex-1 py-3 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold transition-all">No</button>
                 </div>
                 <div id="discomfort-detail-wrap" class="hidden mt-3">
@@ -496,12 +506,12 @@
             </div>
 
             <div class="mb-6">
-                <p class="text-sm font-bold text-white mb-3">How confident do you feel about doing this again tomorrow?</p>
+                <p class="text-base font-bold text-white mb-3">How confident do you feel about doing this again tomorrow?</p>
                 <div class="flex gap-1.5" id="confidence-buttons" role="group" aria-label="Confidence from 1, not at all, to 5, very confident"></div>
             </div>
 
             <div class="mb-6">
-                <p class="text-sm font-bold text-white mb-2">Any other comments? <span class="font-normal text-slate-500">(optional)</span></p>
+                <p class="text-base font-bold text-white mb-2">Any other comments? <span class="font-normal text-slate-400">(optional)</span></p>
                 <textarea id="q-comments" rows="2" aria-label="Any other comments, optional" class="auth-input text-sm resize-none"
                     placeholder="e.g. felt unsteady on rep 3, audio coaching too fast..."></textarea>
             </div>
@@ -511,7 +521,7 @@
                 Submit &#8594;
             </button>
             <button onclick="skipQuestionnaire()"
-                class="w-full mt-3 text-sm text-slate-400 hover:text-slate-200 transition-colors py-2">
+                class="w-full min-h-[48px] mt-3 text-base text-slate-400 hover:text-slate-200 transition-colors py-2">
                 Skip
             </button>
         </div>
@@ -684,12 +694,11 @@
                 <button id="add-email-btn" onclick="openAddEmail()" class="hidden min-h-[48px] -ml-1 px-1 text-sm text-blue-400 hover:text-blue-300 underline underline-offset-4">Add my email</button>
             </div>
             <div class="flex items-center gap-2">
-                <button onclick="openFeedbackModal()" class="bg-purple-700/80 hover:bg-purple-600 text-white font-bold px-3 py-2 rounded-lg text-xs shadow-lg transition-all active:scale-95 border border-purple-500/50 flex items-center gap-1.5">
+                <button onclick="openFeedbackModal()" class="min-h-[44px] bg-purple-700/80 hover:bg-purple-600 text-white font-bold px-3 py-2 rounded-lg text-sm shadow-lg transition-all active:scale-95 border border-purple-500/50 flex items-center gap-1.5">
                     <span class="text-sm leading-none">!</span> Feedback
                 </button>
-                <button id="logoutBtn" onclick="handleLogout()" class="bg-red-600/80 hover:bg-red-500 text-white font-bold px-4 py-2 rounded-lg text-xs shadow-lg transition-all active:scale-95 border border-red-500/50 flex items-center gap-1.5">
-                    <span class="text-base leading-none">&times;</span> Sign Out
-                </button>
+                <!-- v0.13.8: a plain link, not a red button beside Feedback, so it is harder to press by mistake. -->
+                <button id="logoutBtn" onclick="handleLogout()" class="min-h-[44px] px-2 text-sm text-slate-300 hover:text-white underline underline-offset-4 whitespace-nowrap">Sign out</button>
             </div>
         </div>
         <!-- v0.13.1 (Liam, 23 Nov 2026): tester start screen. Non-blocking line shown after a sign-in link has been sent. -->
@@ -727,7 +736,7 @@
             <div id="warmup-1" class="glass-panel p-5 rounded-xl border border-slate-700 warmup-card">
                 <div class="flex justify-between items-center mb-3">
                     <h3 class="text-lg font-bold text-white">March on the spot</h3>
-                    <span class="bg-slate-800 text-slate-300 text-xs font-bold px-2.5 py-1 rounded font-mono-display">2 mins</span>
+                    <span class="bg-slate-800 text-slate-200 text-sm font-bold px-2.5 py-1 rounded font-mono-display">2 mins</span>
                 </div>
                 <p class="text-base text-slate-300 mb-4">Lift your knees comfortably.</p>
                 <button id="wu1-btn" onclick="wuTimer()" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-lg font-bold transition-colors font-mono-display" aria-live="off">Start 2:00</button>
@@ -736,7 +745,7 @@
             <div id="warmup-2" class="glass-panel p-5 rounded-xl border border-slate-700 warmup-card">
                 <div class="flex justify-between items-center mb-3">
                     <h3 class="text-lg font-bold text-white">Heel and toe raises</h3>
-                    <span class="bg-slate-800 text-slate-300 text-xs font-bold px-2.5 py-1 rounded font-mono-display">15 reps</span>
+                    <span class="bg-slate-800 text-slate-200 text-sm font-bold px-2.5 py-1 rounded font-mono-display">15 reps</span>
                 </div>
                 <p class="text-base text-slate-300 mb-4">Rise onto toes, rock back to heels. Hold a wall if needed.</p>
                 <button id="wu2-btn" onclick="wuCount()" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-lg font-bold transition-colors font-mono-display">Tap each rep: 0 / 15</button>
@@ -845,11 +854,11 @@
             <div class="camera-controls-panel w-full">
                 <div class="grid grid-cols-2 gap-4" id="assess-stats-row">
                     <div class="glass-panel p-3 rounded-xl text-center">
-                        <p class="text-xs text-slate-400 mb-1">Knee angle now</p>
+                        <p class="text-sm text-slate-300 mb-1">Knee angle now</p>
                         <div class="text-3xl font-bold text-white font-mono-display" id="assess-knee-display">--&#176;</div>
                     </div>
                     <div class="glass-panel p-3 rounded-xl text-center">
-                        <p class="text-xs text-slate-400 mb-1">Last squat</p>
+                        <p class="text-sm text-slate-300 mb-1">Last squat</p>
                         <div class="text-3xl font-bold text-blue-400 font-mono-display" id="assess-best-display">--&#176;</div>
                     </div>
                 </div>
@@ -948,7 +957,7 @@
                     <div class="depth-meter">
                         <div class="depth-fill" id="depth-bar"></div>
                     </div>
-                    <div class="flex justify-between text-xs text-slate-300 font-bold mt-1.5 px-1">
+                    <div class="flex justify-between text-sm text-slate-200 font-bold mt-1.5 px-1">
                         <span>Standing</span>
                         <span>Target Depth</span>
                     </div>
@@ -974,13 +983,13 @@
                 </div>
                 <div class="bg-slate-900 p-4 rounded-xl border border-slate-700 flex justify-between items-center" id="train-stats-row">
                     <div>
-                        <p class="text-xs text-slate-400">Goal</p>
+                        <p class="text-sm text-slate-300">Goal</p>
                         <p class="text-2xl font-bold text-green-400 font-mono-display">5 Reps</p>
                     </div>
                     <div class="text-right">
-                        <p class="text-xs text-slate-400">Target depth</p>
+                        <p class="text-sm text-slate-300">Target depth</p>
                         <p class="text-lg font-bold text-white font-mono-display" id="daily-target-display">--&#176;</p>
-                        <p class="text-xs text-slate-400" id="daily-allowance-display"></p>
+                        <p class="text-sm text-slate-300" id="daily-allowance-display"></p>
                     </div>
                 </div>
                 <p id="train-review-note" class="hidden text-base font-bold text-amber-200" role="status"></p>
@@ -994,7 +1003,7 @@
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-slate-900/30 border border-blue-500/20 p-5 rounded-2xl">
-                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-2">Your target</h3>
+                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-sm mb-2">Your target</h3>
                 <p class="text-slate-300 text-base leading-relaxed">
                     Allowance <span id="stat-allowance" class="text-blue-400 font-bold font-mono-display">20%</span>.
                     Week <span id="stat-week" class="text-white font-bold font-mono-display">1</span>.
@@ -1007,21 +1016,21 @@
             <div class="grid grid-cols-3 gap-3">
                 <div class="glass-panel p-4 rounded-2xl text-center border-t-2 border-green-500">
                     <div class="text-3xl font-bold text-white font-mono-display" id="stat-total-reps">0</div>
-                    <div class="text-xs font-bold text-slate-400 mt-1">Total reps</div>
+                    <div class="text-sm font-bold text-slate-300 mt-1">Total reps</div>
                 </div>
                 <div class="glass-panel p-4 rounded-2xl text-center border-t-2 border-blue-500">
                     <div class="text-3xl font-bold text-white font-mono-display" id="stat-baseline">--</div>
-                    <div class="text-xs font-bold text-slate-400 mt-1">Baseline</div>
+                    <div class="text-sm font-bold text-slate-300 mt-1">Baseline</div>
                 </div>
                 <div class="glass-panel p-4 rounded-2xl text-center border-t-2 border-purple-500">
                     <div class="text-3xl font-bold text-white font-mono-display" id="stat-sessions">0</div>
-                    <div class="text-xs font-bold text-slate-400 mt-1">Sessions</div>
+                    <div class="text-sm font-bold text-slate-300 mt-1">Sessions</div>
                 </div>
             </div>
 
             <div class="glass-panel p-5 rounded-2xl hidden" id="depth-chart-card">
                 <h3 class="text-sm font-bold text-white mb-1">Squat depth over time</h3>
-                <p class="text-xs text-slate-400 mb-3">Higher = deeper. Green = all reps on target.</p>
+                <p class="text-sm text-slate-300 mb-3">Higher = deeper. Green = all reps on target.</p>
                 <div id="depth-chart"></div>
             </div>
 
@@ -1906,8 +1915,11 @@
             }
         };
 
+        // v0.13.8: the welcome, feedback and questions dialogs now use the shared dialog helper
+        // (showDialog / hideDialog in the second script), like the v0.11 dialogs: focus moves in,
+        // Tab stays inside, and focus goes back to what opened it.
         window.closeOnboarding = () => {
-            document.getElementById('onboarding-modal').classList.add('hidden');
+            hideDialog('onboarding-modal');
         };
 
         // v0.11: the welcome screen is shown to a first-time user, after the pre-exercise
@@ -1984,7 +1996,7 @@
         window.showOnboardingIfFirst = () => {
             const sessions = (window.userData && window.userData.sessionsCompleted) || 0;
             if (sessions === 0) {
-                document.getElementById('onboarding-modal').classList.remove('hidden');
+                showDialog('onboarding-modal', window.closeOnboarding);
             }
         };
 
@@ -2030,7 +2042,11 @@
         // a painful day, any other stop is ignored by the rules); pain counts once per day.
         // v0.13.1-alpha (23 Nov 2026): a day with only skipped-question sessions no longer breaks the
         // consecutive-pain run; the missed-weeks message shows again when the participant returns.
-        const APP_VERSION = 'v0.13.7-alpha'; // 9 Dec 2026: open access, start screen has no required fields
+        // v0.13.8-alpha (9 Dec 2026): usability only. The screen stays on while the camera or the warm-up
+        // timer runs; the camera stops if the app goes into the background; larger small print; the
+        // welcome, feedback and questions dialogs are keyboard and screen-reader friendly; home-screen
+        // icon. Nothing measured, stored or computed changed.
+        const APP_VERSION = 'v0.13.8-alpha'; // 9 Dec 2026: screen kept on, camera stops in background, accessibility
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
@@ -2576,7 +2592,7 @@
             b.textContent = _wuTick ? m + ':' + sec + ' (tap to reset)' : 'Start ' + Math.floor(WU_SECONDS / 60) + ':00';
         }
         window.wuTimer = () => {
-            if (_wuTick) { clearInterval(_wuTick); _wuTick = null; wuShow(WU_SECONDS); return; }
+            if (_wuTick) { clearInterval(_wuTick); _wuTick = null; wuShow(WU_SECONDS); syncScreenLock(); return; }
             _wuEnd = Date.now() + WU_SECONDS * 1000;
             _wuTick = setInterval(() => {
                 const left = Math.max(0, Math.ceil((_wuEnd - Date.now()) / 1000));
@@ -2588,6 +2604,7 @@
                 }
             }, 250);
             wuShow(WU_SECONDS);
+            syncScreenLock();
         };
         window.wuCount = () => {
             _wuReps = Math.min(WU_REPS, _wuReps + 1);
@@ -2596,8 +2613,51 @@
             if (_wuReps >= WU_REPS) window.completeWarmup('warmup-2');
         };
 
+        // v0.13.8: keep the screen on while the camera or the warm-up timer is running. A phone
+        // propped 1.5 to 2 m away is not touched during a set, so it could dim or lock part-way
+        // through. Where the browser has no Screen Wake Lock, the screen behaves as before.
+        let _wakeLock = null, _wakeLockPending = false;
+        function screenLockWanted() { return cameraState !== 'off' || !!_wuTick; }
+        async function syncScreenLock() {
+            if (!('wakeLock' in navigator)) return;
+            if (!screenLockWanted()) {
+                if (_wakeLock) { const l = _wakeLock; _wakeLock = null; l.release().catch(() => {}); }
+                return;
+            }
+            if (_wakeLock || _wakeLockPending || document.visibilityState !== 'visible') return;
+            _wakeLockPending = true;
+            try {
+                const lock = await navigator.wakeLock.request('screen');
+                if (!screenLockWanted()) {
+                    lock.release().catch(() => {});
+                } else {
+                    _wakeLock = lock;
+                    lock.addEventListener('release', () => { if (_wakeLock === lock) _wakeLock = null; });
+                }
+            } catch (e) {
+                // Refused (for example by battery saver): the screen may sleep, as before.
+            } finally {
+                _wakeLockPending = false;
+            }
+        }
+
+        // v0.13.8: if the app goes into the background (another app, a phone call, the screen
+        // locking) while the camera is on, the camera is stopped, as the Stop camera button does.
+        // The browser pauses the tracker in the background anyway, so the set could not carry on,
+        // and on return the screen sat frozen. Nothing is saved for the unfinished set, and no
+        // pain question is asked (that stays with the STOP button). The browser drops the screen
+        // lock in the background, so it is asked for again on return if still wanted.
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') { syncScreenLock(); return; }
+            if (cameraState === 'off' || currentMode === 'none') return;
+            const mode = currentMode === 'assess' ? 'assess' : 'train';
+            stopAllCameras();
+            showStartMessage(mode, 'The camera stopped because the app was closed or the screen locked. Press Start when you are ready.');
+        });
+
         window.completeWarmup = (id) => {
             if (id === 'warmup-1' && _wuTick) { clearInterval(_wuTick); _wuTick = null; }
+            syncScreenLock();
             const wb = document.getElementById(id === 'warmup-1' ? 'wu1-btn' : 'wu2-btn');
             if (wb) wb.innerHTML = '&#10003; Done';
             warmupsComplete[id] = true;
@@ -2627,9 +2687,14 @@
             return { reviewTriggers: r.reviewTriggers, endOfProgrammeReview: r.endOfProgramme };
         }
 
+        // v0.13.8: the study team contact, in one place. Every "contact the study team" message uses
+        // it, including the two in the page above (marked data-study-contact). Wording unchanged.
+        const STUDY_CONTACT = '[TO CONFIRM: study team contact]';
+        document.querySelectorAll('[data-study-contact]').forEach(el => { el.textContent = STUDY_CONTACT; });
+
         // v0.13: the participant message for the end-of-programme review flag.
         // Wording approved by Liam, 23 Nov 2026
-        const END_OF_PROGRAMME_MESSAGE = 'Well done, you\'ve reached the end of the training programme. Please contact the study team to arrange your end-of-programme review. Contact: [TO CONFIRM: study team contact]. You can keep training in the meantime.';
+        const END_OF_PROGRAMME_MESSAGE = 'Well done, you\'ve reached the end of the training programme. Please contact the study team to arrange your end-of-programme review. Contact: ' + STUDY_CONTACT + '. You can keep training in the meantime.';
 
         // v0.13: participant messages for the clinical-review triggers. Each is shown while its
         // trigger is recent (REVIEW_NOTE_DAYS), so a message about a trigger from months ago does
@@ -2640,9 +2705,9 @@
         // Wording approved by Liam, 23 Nov 2026
         const REVIEW_NOTE_DAYS = 14;
         const REVIEW_MESSAGES = {
-            consecutive_pain: 'You\'ve told us about pain or discomfort on two training days in a row. Please contact the study team so we can talk it through. Contact: [TO CONFIRM: study team contact]. You can keep training, but never push through pain.',
-            missed_weeks: 'You\'ve missed two weeks of training in a row. Please contact the study team so we can check how you\'re getting on. Contact: [TO CONFIRM: study team contact]. You can pick your training up again whenever you\'re ready.',
-            allowance_cap: 'Your target has been eased as far as it goes. Please contact the study team so we can review your programme with you. Contact: [TO CONFIRM: study team contact]. You can keep training in the meantime.'
+            consecutive_pain: 'You\'ve told us about pain or discomfort on two training days in a row. Please contact the study team so we can talk it through. Contact: ' + STUDY_CONTACT + '. You can keep training, but never push through pain.',
+            missed_weeks: 'You\'ve missed two weeks of training in a row. Please contact the study team so we can check how you\'re getting on. Contact: ' + STUDY_CONTACT + '. You can pick your training up again whenever you\'re ready.',
+            allowance_cap: 'Your target has been eased as far as it goes. Please contact the study team so we can review your programme with you. Contact: ' + STUDY_CONTACT + '. You can keep training in the meantime.'
         };
 
         function updateReviewNotes(endOfProgramme, triggers, sessions) {
@@ -2884,6 +2949,7 @@ return '';
 
             currentMode = mode;
             cameraState = 'waiting';
+            syncScreenLock();
             resetRepState();
             lastLandmarkPositions = null;
             stabiliseStartTime = 0;
@@ -3067,6 +3133,7 @@ return '';
                 showStartMessage(mode, msg);
                 cameraState = 'off';
                 currentMode = 'none';
+                syncScreenLock();
             }
         };
 
@@ -3091,6 +3158,7 @@ return '';
             currentMode = 'none';
             isSquatting = false;
             lastLandmarkPositions = null;
+            syncScreenLock();
 
             
             showOverlay('assess', 'start');
@@ -3899,6 +3967,7 @@ return '';
             
             
             cameraState = 'off';
+            syncScreenLock();
         }
 
         
@@ -3912,33 +3981,41 @@ return '';
         let _feedbackType = null;
         let _feedbackStep = null;
 
+        // v0.13.8: one button of a set is picked. The choice was shown by colour only; aria-pressed
+        // now tells a screen reader too.
+        function markPicked(selector, picked) {
+            document.querySelectorAll(selector).forEach(b => {
+                const on = b === picked;
+                b.classList.toggle('selected', on);
+                b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+        }
+
         window.openFeedbackModal = () => {
             _feedbackType = null;
             _feedbackStep = null;
-            document.querySelectorAll('.feedback-type-btn').forEach(b => b.classList.remove('selected'));
-            document.querySelectorAll('.feedback-step-btn').forEach(b => b.classList.remove('selected'));
+            markPicked('.feedback-type-btn', null);
+            markPicked('.feedback-step-btn', null);
             const txt = document.getElementById('feedback-text');
             if (txt) txt.value = '';
             document.getElementById('feedback-success')?.classList.add('hidden');
             document.getElementById('feedback-submit-btn').disabled = true;
-            document.getElementById('feedback-modal').classList.remove('hidden');
+            showDialog('feedback-modal', window.closeFeedbackModal, 'feedback-title');
         };
 
         window.closeFeedbackModal = () => {
-            document.getElementById('feedback-modal').classList.add('hidden');
+            hideDialog('feedback-modal');
         };
 
         window.selectFeedbackType = (type) => {
             _feedbackType = type;
-            document.querySelectorAll('.feedback-type-btn').forEach(b => b.classList.remove('selected'));
-            document.getElementById(`ftype-${type}`)?.classList.add('selected');
+            markPicked('.feedback-type-btn', document.getElementById(`ftype-${type}`));
             checkFeedbackReady();
         };
 
         window.selectFeedbackStep = (step) => {
             _feedbackStep = step;
-            document.querySelectorAll('.feedback-step-btn').forEach(b => b.classList.remove('selected'));
-            document.getElementById(`fstep-${step}`)?.classList.add('selected');
+            markPicked('.feedback-step-btn', document.getElementById(`fstep-${step}`));
         };
 
         function checkFeedbackReady() {
@@ -4011,6 +4088,8 @@ return '';
                 for (let i = 0; i <= 10; i++) {
                     const btn = document.createElement('button');
                     btn.className = 'borg-btn';
+                    btn.type = 'button';
+                    btn.setAttribute('aria-pressed', 'false');
                     btn.id = `borg-${i}`;
                     btn.textContent = i;
                     btn.onclick = () => selectRpe(i);
@@ -4023,6 +4102,8 @@ return '';
                 labels.forEach((label, i) => {
                     const btn = document.createElement('button');
                     btn.className = 'confidence-btn';
+                    btn.type = 'button';
+                    btn.setAttribute('aria-pressed', 'false');
                     btn.id = `conf-${i + 1}`;
                     btn.innerHTML = label.replace(/\n/g, '<br>');
                     btn.onclick = () => selectConfidence(i + 1);
@@ -4033,8 +4114,7 @@ return '';
 
         window.selectRpe = (val) => {
             _qRpe = val;
-            document.querySelectorAll('.borg-btn').forEach(b => b.classList.remove('selected'));
-            document.getElementById(`borg-${val}`)?.classList.add('selected');
+            markPicked('.borg-btn', document.getElementById(`borg-${val}`));
             checkQReady();
         };
 
@@ -4044,14 +4124,15 @@ return '';
             const nBtn = document.getElementById('discomfort-no');
             yBtn.className = `flex-1 py-3 rounded-xl border-2 font-bold transition-all ${val === 'yes' ? 'border-red-500 bg-red-900/40 text-red-300' : 'border-slate-700 bg-slate-900/60 text-slate-300'}`;
             nBtn.className = `flex-1 py-3 rounded-xl border-2 font-bold transition-all ${val === 'no' ? 'border-green-500 bg-green-900/40 text-green-300' : 'border-slate-700 bg-slate-900/60 text-slate-300'}`;
+            yBtn.setAttribute('aria-pressed', val === 'yes' ? 'true' : 'false');
+            nBtn.setAttribute('aria-pressed', val === 'no' ? 'true' : 'false');
             document.getElementById('discomfort-detail-wrap').classList.toggle('hidden', val !== 'yes');
             checkQReady();
         };
 
         window.selectConfidence = (val) => {
             _qConfidence = val;
-            document.querySelectorAll('.confidence-btn').forEach(b => b.classList.remove('selected'));
-            document.getElementById(`conf-${val}`)?.classList.add('selected');
+            markPicked('.confidence-btn', document.getElementById(`conf-${val}`));
             checkQReady();
         };
 
@@ -4064,12 +4145,13 @@ return '';
         window.showQuestionnaire = (sessionData) => {
             window._pendingSessionData = sessionData;
             _qRpe = null; _qDiscomfort = null; _qConfidence = null;
-            document.querySelectorAll('.borg-btn').forEach(b => b.classList.remove('selected'));
-            document.querySelectorAll('.confidence-btn').forEach(b => b.classList.remove('selected'));
+            markPicked('.borg-btn', null);
+            markPicked('.confidence-btn', null);
             const yBtn = document.getElementById('discomfort-yes');
             const nBtn = document.getElementById('discomfort-no');
             if (yBtn) yBtn.className = 'flex-1 py-3 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold transition-all';
             if (nBtn) nBtn.className = 'flex-1 py-3 rounded-xl border-2 border-slate-700 bg-slate-900/60 text-slate-300 font-bold transition-all';
+            [yBtn, nBtn].forEach(b => { if (b) b.setAttribute('aria-pressed', 'false'); });
             document.getElementById('discomfort-detail-wrap')?.classList.add('hidden');
             const detailEl = document.getElementById('discomfort-detail');
             if (detailEl) detailEl.value = '';
@@ -4078,11 +4160,12 @@ return '';
             const submitBtn = document.getElementById('questionnaire-submit-btn');
             if (submitBtn) submitBtn.disabled = true;
             buildQuestionnaireBtns();
-            document.getElementById('questionnaire-modal').classList.remove('hidden');
+            // No Escape action: closing by accident would count as skipping the questions.
+            showDialog('questionnaire-modal', null, 'questionnaire-title');
         };
 
         window.skipQuestionnaire = async () => {
-            document.getElementById('questionnaire-modal').classList.add('hidden');
+            hideDialog('questionnaire-modal');
             const d = window._pendingSessionData;
             // Null immediately so a rapid re-trigger cannot save the same session
             // twice and double-count totalReps/sessionsCompleted (audit A4).
@@ -4130,7 +4213,7 @@ return '';
                 comments: document.getElementById('q-comments')?.value.trim() || ''
             };
 
-            document.getElementById('questionnaire-modal').classList.add('hidden');
+            hideDialog('questionnaire-modal');
 
             // v0.10: not awaited, like the session save below; the offline cache keeps the write
             // until it can be sent, and the screen no longer waits for the server.
