@@ -232,54 +232,15 @@
     
     <div id="onboarding-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="onboarding-title">
         <div class="modal-box">
-            <div class="text-center mb-6">
-                <div class="text-4xl mb-3">&#128075;</div>
-                <h2 id="onboarding-title" class="text-xl font-bold text-white mb-1">Welcome to your programme</h2>
-                <p class="text-sm text-slate-400">Here is how each daily session works.</p>
-            </div>
-
-            <ol class="space-y-3 mb-8">
-                <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-orange-600 text-white text-xs font-black flex items-center justify-center">1</span>
-                    <div>
-                        <p class="text-sm font-bold text-white">Warm Up</p>
-                        <p class="text-xs text-slate-400">Two short exercises to prepare your joints. Mark both complete before moving on.</p>
-                    </div>
-                </li>
-                <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-black flex items-center justify-center">2</span>
-                    <div>
-                        <p class="text-sm font-bold text-white">Baseline</p>
-                        <p class="text-xs text-slate-400">The camera measures your squat depth. Stand with your right side to the camera and do 3 squats to your comfortable maximum. This sets your personal target.</p>
-                    </div>
-                </li>
-                <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-600 text-white text-xs font-black flex items-center justify-center">3</span>
-                    <div>
-                        <p class="text-sm font-bold text-white">Training</p>
-                        <p class="text-xs text-slate-400">Complete 5 squats to your daily target depth. The bar on screen shows how deep you are going in real time.</p>
-                    </div>
-                </li>
-                <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-purple-600 text-white text-xs font-black flex items-center justify-center">+</span>
-                    <div>
-                        <p class="text-sm font-bold text-white">Protein (optional)</p>
-                        <p class="text-xs text-slate-400">Tick whether you had protein with each meal today. It's optional and never stops you training.</p>
-                    </div>
-                </li>
-                <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-7 h-7 rounded-full bg-slate-500 text-white text-xs font-black flex items-center justify-center">5</span>
-                    <div>
-                        <p class="text-sm font-bold text-white">Progress</p>
-                        <p class="text-xs text-slate-400">See your session history and how your target is changing week by week.</p>
-                    </div>
-                </li>
+            <h2 id="onboarding-title" class="text-xl font-bold text-white mb-4 text-center">Each day</h2>
+            <ol class="space-y-2 mb-6 text-base text-slate-100 list-decimal pl-6">
+                <li>Warm up</li>
+                <li>Baseline: 3 squats</li>
+                <li>Training: 5 squats</li>
             </ol>
-
-            <p class="text-xs text-slate-400 text-center mb-5">Work through steps 1 to 3 in order each day; the short questions come at the end of step 3. Protein and Progress can be used at any time.</p>
-
-            <button onclick="closeOnboarding()" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl transition-all">
-                Got it - let's start &#8594;
+            <p class="text-base text-slate-300 mb-6">Each step opens the next by itself.</p>
+            <button onclick="closeOnboarding()" class="w-full min-h-[48px] bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl transition-all">
+                Start &#8594;
             </button>
         </div>
     </div>
