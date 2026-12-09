@@ -149,6 +149,7 @@
                     <option value="14">Closing within 14 days</option>
                     <option value="open">Hide closed</option>
                 </select>
+                <button id="new-only-btn" type="button" aria-pressed="false" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition">'New' jobs only</button>
                 <input id="search" type="text" aria-label="Search jobs by title or organisation" placeholder="Search title or organisation..." class="px-3 py-1.5 rounded-lg text-xs border border-slate-600 bg-slate-800 text-slate-300 placeholder-slate-400 focus:outline-none focus:border-blue-500 flex-1 min-w-[180px]">
             </div>
 
@@ -234,6 +235,7 @@
     let sortDir = 1;
     let searchTerm = '';
     let sourceFilter = 'all';
+    let newOnly = false;
     let countryFilter = 'all';
     let categoryFilter = 'all';
     let minFit = 0;
@@ -454,6 +456,7 @@
     function getFilteredJobs() {
         let jobs = allJobs.filter(j => {
             if (!isRecent(j.date_posted)) return false;
+            if (newOnly && !isToday(j.date_posted)) return false;
             if (!matchesCountry(j, countryFilter)) return false;
             if (sourceFilter !== 'all' && j.source !== sourceFilter) return false;
             if (!matchesCategory(j, categoryFilter)) return false;
@@ -603,6 +606,14 @@
 
     document.getElementById('search').addEventListener('input', e => {
         searchTerm = e.target.value.toLowerCase().trim();
+        visibleCount = PAGE_SIZE;
+        renderTable();
+    });
+
+    document.getElementById('new-only-btn').addEventListener('click', e => {
+        newOnly = !newOnly;
+        e.currentTarget.classList.toggle('filter-active', newOnly);
+        e.currentTarget.setAttribute('aria-pressed', newOnly);
         visibleCount = PAGE_SIZE;
         renderTable();
     });
