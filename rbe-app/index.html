@@ -730,7 +730,8 @@
                     <span class="bg-slate-800 text-slate-300 text-xs font-bold px-2.5 py-1 rounded font-mono-display">2 mins</span>
                 </div>
                 <p class="text-base text-slate-300 mb-4">Lift your knees comfortably.</p>
-                <button onclick="completeWarmup('warmup-1')" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-base font-bold transition-colors">Done &#10003;</button>
+                <button id="wu1-btn" onclick="wuTimer()" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-lg font-bold transition-colors font-mono-display" aria-live="off">Start 2:00</button>
+                <button onclick="completeWarmup('warmup-1')" class="block mx-auto mt-2 min-h-[48px] px-4 text-base text-slate-300 hover:text-white underline underline-offset-4">Done</button>
             </div>
             <div id="warmup-2" class="glass-panel p-5 rounded-xl border border-slate-700 warmup-card">
                 <div class="flex justify-between items-center mb-3">
@@ -738,7 +739,8 @@
                     <span class="bg-slate-800 text-slate-300 text-xs font-bold px-2.5 py-1 rounded font-mono-display">15 reps</span>
                 </div>
                 <p class="text-base text-slate-300 mb-4">Rise onto toes, rock back to heels. Hold a wall if needed.</p>
-                <button onclick="completeWarmup('warmup-2')" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-base font-bold transition-colors">Done &#10003;</button>
+                <button id="wu2-btn" onclick="wuCount()" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-lg font-bold transition-colors font-mono-display">Tap each rep: 0 / 15</button>
+                <button onclick="completeWarmup('warmup-2')" class="block mx-auto mt-2 min-h-[48px] px-4 text-base text-slate-300 hover:text-white underline underline-offset-4">Done</button>
             </div>
             </div>
         </section>
@@ -2028,7 +2030,7 @@
         // a painful day, any other stop is ignored by the rules); pain counts once per day.
         // v0.13.1-alpha (23 Nov 2026): a day with only skipped-question sessions no longer breaks the
         // consecutive-pain run; the missed-weeks message shows again when the participant returns.
-        const APP_VERSION = 'v0.13.6-alpha'; // 9 Dec 2026: open access, start screen has no required fields
+        const APP_VERSION = 'v0.13.7-alpha'; // 9 Dec 2026: open access, start screen has no required fields
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
@@ -2564,7 +2566,40 @@
             }, ms);
         }
 
+        // Warm-up helpers: a 2 minute timer and a 15 rep counter. Reaching the end marks the card done.
+        let _wuEnd = 0, _wuTick = null, _wuReps = 0;
+        const WU_SECONDS = 120, WU_REPS = 15;
+        function wuShow(left) {
+            const b = document.getElementById('wu1-btn');
+            if (!b) return;
+            const m = Math.floor(left / 60), sec = String(left % 60).padStart(2, '0');
+            b.textContent = _wuTick ? m + ':' + sec + ' (tap to reset)' : 'Start ' + Math.floor(WU_SECONDS / 60) + ':00';
+        }
+        window.wuTimer = () => {
+            if (_wuTick) { clearInterval(_wuTick); _wuTick = null; wuShow(WU_SECONDS); return; }
+            _wuEnd = Date.now() + WU_SECONDS * 1000;
+            _wuTick = setInterval(() => {
+                const left = Math.max(0, Math.ceil((_wuEnd - Date.now()) / 1000));
+                wuShow(left);
+                if (left <= 0) {
+                    clearInterval(_wuTick); _wuTick = null;
+                    speak('Time.');
+                    window.completeWarmup('warmup-1');
+                }
+            }, 250);
+            wuShow(WU_SECONDS);
+        };
+        window.wuCount = () => {
+            _wuReps = Math.min(WU_REPS, _wuReps + 1);
+            const b = document.getElementById('wu2-btn');
+            if (b) b.textContent = 'Tap each rep: ' + _wuReps + ' / ' + WU_REPS;
+            if (_wuReps >= WU_REPS) window.completeWarmup('warmup-2');
+        };
+
         window.completeWarmup = (id) => {
+            if (id === 'warmup-1' && _wuTick) { clearInterval(_wuTick); _wuTick = null; }
+            const wb = document.getElementById(id === 'warmup-1' ? 'wu1-btn' : 'wu2-btn');
+            if (wb) wb.innerHTML = '&#10003; Done';
             warmupsComplete[id] = true;
             document.getElementById(id).classList.add('done');
             const allDone = Object.values(warmupsComplete).every(v => v);
