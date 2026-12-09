@@ -509,8 +509,8 @@
     
     <div id="questionnaire-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="questionnaire-title">
         <div class="modal-box">
-            <h2 id="questionnaire-title" class="text-xl font-bold text-white mb-1">Session Complete</h2>
-            <p class="text-xs text-green-400 font-bold uppercase tracking-widest mb-5">4 Quick Questions</p>
+            <h2 id="questionnaire-title" class="text-xl font-bold text-white mb-1">Done</h2>
+            <p class="text-xs text-green-400 font-bold uppercase tracking-widest mb-5">4 questions</p>
 
             <div class="mb-6">
                 <p class="text-sm font-bold text-white mb-1">How hard did that feel?</p>
@@ -551,11 +551,11 @@
 
             <button id="questionnaire-submit-btn" onclick="submitQuestionnaire()"
                 class="w-full bg-green-600 hover:bg-green-500 disabled:opacity-30 text-white font-bold py-4 rounded-xl transition-all" disabled>
-                Submit and Continue &#8594;
+                Submit &#8594;
             </button>
             <button onclick="skipQuestionnaire()"
                 class="w-full mt-3 text-sm text-slate-400 hover:text-slate-200 transition-colors py-2">
-                Skip feedback
+                Skip
             </button>
         </div>
     </div>
@@ -742,23 +742,18 @@
         </div>
         <div class="grid grid-cols-5 w-full bg-slate-900 text-[13px] md:text-sm font-bold text-slate-200">
             <button onclick="switchView('warmup')" id="nav-warmup" class="nav-tab active py-2 flex flex-col items-center justify-center gap-0.5">
-                <span class="text-xs text-slate-300 font-normal">Step 1</span>
                 <span>Warm up</span>
             </button>
             <button onclick="switchView('assess')" id="nav-assess" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
-                <span class="text-xs text-slate-300 font-normal">Step 2</span>
                 <span>Baseline</span>
             </button>
             <button onclick="switchView('workout')" id="nav-workout" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
-                <span class="text-xs text-slate-300 font-normal">Step 3</span>
                 <span>Training</span>
             </button>
             <button onclick="switchView('food')" id="nav-food" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
-                <span class="text-xs text-slate-300 font-normal">Optional</span>
                 <span>Protein</span>
             </button>
             <button onclick="switchView('home')" id="nav-home" class="nav-tab py-2 flex flex-col items-center justify-center gap-0.5">
-                <span class="text-xs text-slate-300 font-normal">Step 5</span>
                 <span>Progress</span>
             </button>
         </div>
@@ -773,77 +768,40 @@
 
         
         <section id="view-warmup" class="view-section active flex-col gap-5">
-            <div class="flex items-center gap-3 bg-orange-950/40 border border-orange-700/40 rounded-xl px-4 py-3">
-                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-orange-600 text-white text-xs font-black flex items-center justify-center">1</span>
-                <p class="text-sm text-orange-200">Complete both warm-up exercises, then tap <strong>Next</strong> to continue to your baseline calibration.</p>
-            </div>
-            <div>
-                <h2 class="text-2xl font-bold text-white">Mobility Prep</h2>
-                <p class="text-slate-400 text-sm mt-1">Complete both exercises before continuing.</p>
-            </div>
-
+            <h2 class="text-2xl font-bold text-white">Warm up</h2>
             <div class="warmup-cards-grid">
             <div id="warmup-1" class="glass-panel p-5 rounded-xl border border-slate-700 warmup-card">
                 <div class="flex justify-between items-center mb-3">
-                    <h3 class="text-lg font-bold text-white">1. Marching in Place</h3>
+                    <h3 class="text-lg font-bold text-white">March on the spot</h3>
                     <span class="bg-slate-800 text-slate-300 text-xs font-bold px-2.5 py-1 rounded font-mono-display">2 mins</span>
                 </div>
-                <p class="text-sm text-slate-400 mb-3">March gently on the spot, lifting knees to a comfortable height. Swing arms naturally.</p>
-                <div class="bg-slate-900/50 p-3 rounded-lg border border-slate-700/50 text-base text-slate-300 mb-3">
-                    <strong class="text-orange-300 block mb-1">Why we do this</strong>
-                    A gentle warm-up raises your heart rate and loosens your joints before you squat. It is standard practice; direct trial evidence in older adults is limited.
-                </div>
-                <button onclick="completeWarmup('warmup-1')" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-2.5 rounded-lg text-sm font-bold transition-colors">
-                    Mark Complete &#10003;
-                </button>
+                <p class="text-base text-slate-300 mb-4">Lift your knees comfortably.</p>
+                <button onclick="completeWarmup('warmup-1')" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-base font-bold transition-colors">Done &#10003;</button>
             </div>
-
             <div id="warmup-2" class="glass-panel p-5 rounded-xl border border-slate-700 warmup-card">
                 <div class="flex justify-between items-center mb-3">
-                    <h3 class="text-lg font-bold text-white">2. Heel & Toe Raises</h3>
+                    <h3 class="text-lg font-bold text-white">Heel and toe raises</h3>
                     <span class="bg-slate-800 text-slate-300 text-xs font-bold px-2.5 py-1 rounded font-mono-display">15 reps</span>
                 </div>
-                <p class="text-sm text-slate-400 mb-3">Rise onto toes, hold briefly, then rock back onto heels. Use a wall for balance if needed.</p>
-                <div class="bg-slate-900/50 p-3 rounded-lg border border-slate-700/50 text-base text-slate-300 mb-3">
-                    <strong class="text-orange-300 block mb-1">Why we do this</strong>
-                    Rising onto your toes and rocking back onto your heels gently warms up your ankles and calves before you squat. It is standard practice; direct trial evidence in older adults is limited.
-                </div>
-                <button onclick="completeWarmup('warmup-2')" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-2.5 rounded-lg text-sm font-bold transition-colors">
-                    Mark Complete &#10003;
-                </button>
+                <p class="text-base text-slate-300 mb-4">Rise onto toes, rock back to heels. Hold a wall if needed.</p>
+                <button onclick="completeWarmup('warmup-2')" class="warmup-btn w-full bg-slate-700 hover:bg-orange-600 text-white py-3 min-h-[48px] rounded-lg text-base font-bold transition-colors">Done &#10003;</button>
             </div>
             </div>
-
-            <button id="warmup-next-btn" disabled onclick="switchView('assess')" class="w-full bg-slate-800 hover:bg-blue-600 disabled:opacity-30 disabled:hover:bg-slate-800 text-white py-4 rounded-xl font-bold transition-all shadow-lg flex items-center justify-center gap-2 mt-2">
-                Next: Establish Baseline <span class="text-xl">&#8594;</span>
-            </button>
         </section>
 
         
         <section id="view-assess" class="view-section flex-col items-center gap-4">
 
-            <div class="flex items-center gap-3 bg-blue-950/40 border border-blue-700/40 rounded-xl px-4 py-3 w-full">
-                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-blue-600 text-white text-xs font-black flex items-center justify-center">2</span>
-                <p class="text-sm text-blue-200">Stand with your <strong>right side</strong> to the camera and tap <strong>Start Calibration</strong>. Do 3 squats to your comfortable maximum depth. This sets your personal target.</p>
-            </div>
-
-            <div class="glass-panel p-4 rounded-xl w-full text-center border-l-4 border-l-blue-500">
-                <h2 class="text-xl font-bold text-white mb-1">Calibration</h2>
-                <p class="text-slate-300 text-sm">Do <strong class="text-white">3 squats</strong> to your comfortable maximum depth. Your baseline is the middle of the three, so one odd squat won't skew it.</p>
-            </div>
-
             <div class="setup-card w-full rounded-xl border-2 border-blue-400/60 bg-slate-800/80 p-4">
-                <h3 class="text-lg font-bold text-white mb-2">Set up safely</h3>
+                <h3 class="text-lg font-bold text-white mb-2">Safety</h3>
                 <ul class="list-disc pl-5 space-y-1.5 text-base text-slate-100 mb-4">
-                    <li>Stand next to a sturdy worktop or chair back that you can hold. Keep it within easy reach, on the side away from the camera.</li>
-                    <li>Wear supportive, flat shoes.</li>
-                    <li>Make sure the floor is clear, dry and not slippery. Move any loose rugs.</li>
-                    <li>Have someone nearby for the first few times.</li>
-                    <li>If you feel unsteady, hold on or stop.</li>
+                    <li>Hold a sturdy worktop or chair back.</li>
+                    <li>Flat, supportive shoes. Clear, dry floor.</li>
+                    <li>Someone nearby. Hold on or stop if unsteady.</li>
                 </ul>
                 <label class="flex items-start gap-3 p-3 rounded-xl border-2 border-slate-500 bg-slate-900/60 cursor-pointer">
                     <input type="checkbox" class="setup-confirm w-6 h-6 mt-0.5 flex-shrink-0 accent-blue-500" onchange="onSetupConfirm(this.checked)">
-                    <span class="text-base font-bold text-white">I have set up safely. Unlock the Start button.</span>
+                    <span class="text-base font-bold text-white">I'm set up safely.</span>
                 </label>
             </div>
 
@@ -879,7 +837,7 @@
                         <div class="w-28 h-28 rounded-full border-4 border-blue-500 flex items-center justify-center mx-auto pulse-ring">
                             <span class="text-white text-lg font-bold">Hold Still</span>
                         </div>
-                        <p class="text-sm text-slate-300 mt-4">Stay still for <span id="assess-hold-timer" class="text-white font-bold font-mono-display">3</span> seconds...</p>
+                        <p class="text-sm text-slate-300 mt-4">Hold still <span id="assess-hold-timer" class="text-white font-bold font-mono-display">3</span> seconds...</p>
                     </div>
                 </div>
 
@@ -887,7 +845,7 @@
                 <div id="assess-overlay-countdown" class="hidden absolute inset-0 flex items-center justify-center z-20">
                     <div class="text-center">
                         <div class="text-8xl font-black text-white font-mono-display" id="assess-countdown-num">3</div>
-                        <p class="text-slate-300 text-sm mt-2">Get ready...</p>
+                        
                     </div>
                 </div>
 
@@ -914,7 +872,7 @@
                         <p class="text-slate-200 text-base" id="assess-complete-line">Your baseline: <span id="assess-final-angle" class="text-blue-300 font-bold font-mono-display">--&#176;</span></p>
                         <p class="text-slate-300 text-sm mt-2" id="assess-complete-detail"></p>
                         <button id="assess-continue-btn" onclick="switchView('workout')" class="mt-6 bg-green-600 hover:bg-green-500 text-white font-bold px-8 py-3 rounded-full transition-all active:scale-95">
-                            Continue to Training &#8594;
+                            Continue &#8594;
                         </button>
                         <button id="assess-retry-btn" onclick="retryCalibration()" class="hidden mt-6 bg-blue-600 hover:bg-blue-500 text-white font-bold px-8 py-3 rounded-full transition-all active:scale-95">
                             Try again
@@ -939,11 +897,6 @@
                         <div class="text-3xl font-bold text-blue-400 font-mono-display" id="assess-best-display">--&#176;</div>
                     </div>
                 </div>
-                
-                <div id="assess-desktop-tip" class="hidden glass-panel p-4 rounded-xl border border-blue-500/20 text-sm text-slate-300 leading-relaxed">
-                    <strong class="text-blue-400 block mb-1">&#128187; Laptop / Tablet Setup</strong>
-                    Position your device at roughly knee height, propped on a chair or low shelf. Stand 1.5 to 2 metres away with your right side towards it, so your whole body from head to foot is visible. The app measures your right knee, so it needs a clear view of your right side.
-                </div>
             </div>
         </section>
 
@@ -951,22 +904,16 @@
         <section id="view-workout" class="view-section flex-col items-center gap-4">
 
             <div class="w-full flex flex-col gap-4">
-            <div class="flex items-center gap-3 bg-green-950/40 border border-green-700/40 rounded-xl px-4 py-3 w-full">
-                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-600 text-white text-xs font-black flex items-center justify-center">3</span>
-                <p class="text-sm text-green-200">Stand with your <strong>right side</strong> to the camera and tap <strong>Start 5 Reps</strong>. Squat until the bar turns green, 5 times. Stop straight away if you feel chest pain, dizziness, severe breathlessness, or sharp or worsening pain.</p>
-            </div>
             <div class="setup-card w-full rounded-xl border-2 border-blue-400/60 bg-slate-800/80 p-4">
-                <h3 class="text-lg font-bold text-white mb-2">Set up safely</h3>
+                <h3 class="text-lg font-bold text-white mb-2">Safety</h3>
                 <ul class="list-disc pl-5 space-y-1.5 text-base text-slate-100 mb-4">
-                    <li>Stand next to a sturdy worktop or chair back that you can hold. Keep it within easy reach, on the side away from the camera.</li>
-                    <li>Wear supportive, flat shoes.</li>
-                    <li>Make sure the floor is clear, dry and not slippery. Move any loose rugs.</li>
-                    <li>Have someone nearby for the first few times.</li>
-                    <li>If you feel unsteady, hold on or stop.</li>
+                    <li>Hold a sturdy worktop or chair back.</li>
+                    <li>Flat, supportive shoes. Clear, dry floor.</li>
+                    <li>Someone nearby. Hold on or stop if unsteady.</li>
                 </ul>
                 <label class="flex items-start gap-3 p-3 rounded-xl border-2 border-slate-500 bg-slate-900/60 cursor-pointer">
                     <input type="checkbox" class="setup-confirm w-6 h-6 mt-0.5 flex-shrink-0 accent-blue-500" onchange="onSetupConfirm(this.checked)">
-                    <span class="text-base font-bold text-white">I have set up safely. Unlock the Start button.</span>
+                    <span class="text-base font-bold text-white">I'm set up safely.</span>
                 </label>
             </div>
             </div>
@@ -981,8 +928,7 @@
                         Start 5 Reps
                     </button>
                     <div id="train-needs-baseline" class="hidden max-w-xs">
-                        <p class="text-white font-bold text-lg mb-2">Today's baseline needed first</p>
-                        <p class="text-sm text-slate-300 mb-5">Your target depth comes from today's baseline, so do step 2 before training each day.</p>
+                        <p class="text-white font-bold text-lg mb-4">Baseline first</p>
                         <button onclick="switchView('assess')" class="bg-blue-600 hover:bg-blue-500 active:scale-95 text-white font-bold px-6 py-3 rounded-full transition-all">
                             Go to baseline
                         </button>
@@ -1010,7 +956,7 @@
                         <div class="w-28 h-28 rounded-full border-4 border-green-500 flex items-center justify-center mx-auto pulse-ring">
                             <span class="text-white text-lg font-bold">Hold Still</span>
                         </div>
-                        <p class="text-sm text-slate-300 mt-4">Stay still for <span id="train-hold-timer" class="text-white font-bold font-mono-display">3</span> seconds...</p>
+                        <p class="text-sm text-slate-300 mt-4">Hold still <span id="train-hold-timer" class="text-white font-bold font-mono-display">3</span> seconds...</p>
                     </div>
                 </div>
 
@@ -1018,7 +964,7 @@
                 <div id="train-overlay-countdown" class="hidden absolute inset-0 flex items-center justify-center z-20">
                     <div class="text-center">
                         <div class="text-8xl font-black text-white font-mono-display" id="train-countdown-num">3</div>
-                        <p class="text-slate-300 text-sm mt-2">Get ready...</p>
+                        
                     </div>
                 </div>
 
@@ -1059,7 +1005,7 @@
                         <p class="text-xl font-bold text-white mb-1">Session Complete!</p>
                         <p class="text-slate-300 text-sm" id="train-summary-text">Great work.</p>
                         <button onclick="showQuestionnaire(window._pendingSessionData || {})" class="mt-6 bg-yellow-600 hover:bg-yellow-500 text-white font-bold px-8 py-3 rounded-full transition-all active:scale-95">
-                            Answer Feedback Questions &#8594;
+                            Questions &#8594;
                         </button>
                     </div>
                 </div>
@@ -1082,24 +1028,15 @@
                     </div>
                 </div>
                 <p id="train-review-note" class="hidden text-base font-bold text-amber-200" role="status"></p>
-                <p class="text-base text-slate-200">Your target is a goal, not a requirement. Go only as deep as feels safe and comfortable.</p>
-                
-                <div id="train-desktop-tip" class="hidden glass-panel p-4 rounded-xl border border-green-500/20 text-sm text-slate-300 leading-relaxed">
-                    <strong class="text-green-400 block mb-1">&#128187; Laptop / Tablet Setup</strong>
-                    Position your device at roughly knee height. Stand 1.5 to 2 metres away with your right side towards it, so your whole body is in frame. The app measures your right knee, so it needs a clear view of your right side.
-                </div>
+                <p class="text-base text-slate-200">Target is a goal. Go only as deep as feels safe.</p>
             </div>
         </section>
 
         
         <section id="view-food" class="view-section flex-col gap-5">
-            <div class="flex items-center gap-3 bg-purple-950/40 border border-purple-700/40 rounded-xl px-4 py-3">
-                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-purple-600 text-white text-xs font-black flex items-center justify-center">4</span>
-                <p class="text-sm text-purple-200">Tick each meal where you had protein today. Aim for 25-30g per meal to support recovery.</p>
-            </div>
             <div>
-                <h2 class="text-2xl font-bold text-white">Protein Check</h2>
-                <p class="text-slate-300 text-sm mt-1">As we get older, muscles need more protein to respond to exercise. Aim for about 25 to 30 g at each meal. If you have kidney disease or have been told to limit protein, follow your doctor's advice instead.</p>
+                <h2 class="text-2xl font-bold text-white">Protein</h2>
+                <p class="text-slate-300 text-base mt-1">Tick each meal with protein. About 25 to 30 g each. If you have kidney disease, ask your doctor first.</p>
             </div>
 
             <div class="glass-panel p-5 rounded-xl space-y-3" id="food-checklist">
@@ -1118,29 +1055,23 @@
             </div>
 
             <button onclick="switchView('home')" class="w-full bg-slate-800 hover:bg-purple-600 text-white py-4 rounded-xl font-bold transition-all shadow-lg flex items-center justify-center gap-2 mt-2">
-                Finish: View Progress <span class="text-xl">&#8594;</span>
+                Done <span class="text-xl">&#8594;</span>
             </button>
         </section>
 
         
         <section id="view-home" class="view-section flex-col gap-5">
-            <div class="flex items-center gap-3 bg-slate-800/60 border border-slate-600/40 rounded-xl px-4 py-3">
-                <span class="flex-shrink-0 w-7 h-7 rounded-full bg-slate-500 text-white text-xs font-black flex items-center justify-center">5</span>
-                <p class="text-base text-slate-300">Your session history and progress are shown below. Your target depth moves gradually closer to your own comfortable depth. It is a goal, not a requirement.</p>
-            </div>
             <div>
                 <h2 class="text-2xl font-bold text-white">Your Progress</h2>
-                <p class="text-slate-400 text-sm mt-1">Overview of your training journey.</p>
             </div>
 
             <div class="bg-gradient-to-br from-blue-900/30 to-slate-900/30 border border-blue-500/20 p-5 rounded-2xl">
-                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-2">How your target progresses</h3>
+                <h3 class="text-blue-400 font-bold uppercase tracking-widest text-xs mb-2">Your target</h3>
                 <p class="text-slate-300 text-base leading-relaxed">
-                    Your target depth moves gradually closer to your own comfortable depth. You started with a <strong class="text-white">20% allowance</strong> in week 1. This usually goes down by 2 percentage points each week.
-                    Current allowance: <span id="stat-allowance" class="text-blue-400 font-bold font-mono-display">20%</span>.
-                    Week <span id="stat-week" class="text-white font-bold font-mono-display">1</span> of training.
+                    Allowance <span id="stat-allowance" class="text-blue-400 font-bold font-mono-display">20%</span>.
+                    Week <span id="stat-week" class="text-white font-bold font-mono-display">1</span>.
+                    It eases closer to your own depth over time. It is a goal, not a requirement.
                 </p>
-                <p class="text-slate-300 text-base leading-relaxed mt-3">If a session felt very hard, you felt unsure, or you had pain, your target stays the same or eases a little. Your target is a goal, not a requirement. Never push through pain.</p>
                 <p id="stat-progress-note" class="hidden mt-3 text-base font-bold text-amber-200" role="status"></p>
                 <p id="stat-review-note" class="hidden mt-3 text-base font-bold text-amber-200" role="status"></p>
             </div>
@@ -1162,7 +1093,7 @@
 
             <div class="glass-panel p-5 rounded-2xl hidden" id="depth-chart-card">
                 <h3 class="text-sm font-bold text-white mb-1">Squat depth over time</h3>
-                <p class="text-xs text-slate-400 mb-3">Your average knee angle each session. Higher on the chart means a deeper squat. Green dots: all 5 reps reached target. Dashes: that day's target.</p>
+                <p class="text-xs text-slate-400 mb-3">Higher = deeper. Green = all reps on target.</p>
                 <div id="depth-chart"></div>
             </div>
 
@@ -2171,7 +2102,7 @@
         // a painful day, any other stop is ignored by the rules); pain counts once per day.
         // v0.13.1-alpha (23 Nov 2026): a day with only skipped-question sessions no longer breaks the
         // consecutive-pain run; the missed-weeks message shows again when the participant returns.
-        const APP_VERSION = 'v0.13.4-alpha'; // 9 Dec 2026: open access, start screen has no required fields
+        const APP_VERSION = 'v0.13.5-alpha'; // 9 Dec 2026: open access, start screen has no required fields
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
@@ -2699,13 +2630,21 @@
         
         
         
+        // Moves on by itself after a step is finished, unless the person has already gone elsewhere.
+        function autoAdvance(from, to, ms, stillValid) {
+            setTimeout(() => {
+                const a = document.querySelector('.view-section.active');
+                if (a && a.id === 'view-' + from && (!stillValid || stillValid())) window.switchView(to);
+            }, ms);
+        }
+
         window.completeWarmup = (id) => {
             warmupsComplete[id] = true;
             document.getElementById(id).classList.add('done');
             const allDone = Object.values(warmupsComplete).every(v => v);
-            document.getElementById('warmup-next-btn').disabled = !allDone;
             if (allDone) {
-                speak('Well done. Warm up complete. Tap Next to begin your baseline calibration.');
+                speak('Well done. Warm up complete.');
+                autoAdvance('warmup', 'assess', 1200);
             }
         };
 
@@ -3346,6 +3285,7 @@ return '';
             document.getElementById('assess-retry-btn').classList.add('hidden');
             speak(`Calibration complete. Your baseline depth is ${degSay(baseline)} degrees. Well done.`);
             calibrationAttempt = 0;
+            autoAdvance('assess', 'workout', 3500, () => cameraState === 'complete');
             // S4: persisted at 1 dp. The standing angle is only saved when it was measured, so a
             // fallback value is never stored as if it were a measurement.
             if (window.saveBaseline) {
@@ -3932,7 +3872,13 @@ return '';
 
                         document.getElementById('train-summary-text').innerText = summaryText;
                         showOverlay('train', 'complete');
-                        speak(`Session complete. ${summaryText} Please answer 4 quick questions about how you found it.`);
+                        speak(`Session complete. ${summaryText} Please answer 4 quick questions.`);
+                        setTimeout(() => {
+                            // Opens the questions by itself, unless they are already open or the set was dealt with.
+                            if (window._pendingSessionData && document.getElementById('questionnaire-modal').classList.contains('hidden')) {
+                                window.showQuestionnaire(window._pendingSessionData);
+                            }
+                        }, 3500);
 
                         window._pendingSessionData = {
                             reps: 5,
@@ -4185,7 +4131,7 @@ return '';
             if (d && window.saveSession) {
                 window.saveSession(d.reps, d.avgAngle, d.allHitTarget, d.repAngles, false, { ...(d.extra || {}), ...reviewFieldsFor(d.extra, d.completedAt, false) }, d.completedAt);
             }
-            switchView('food');
+            switchView('home');
         };
 
         window.submitQuestionnaire = async () => {
@@ -4252,7 +4198,7 @@ return '';
                 const answered = { ...(d.extra || {}), ...answers };
                 window.saveSession(d.reps, d.avgAngle, d.allHitTarget, d.repAngles, true, { ...answered, ...reviewFieldsFor(answered, d.completedAt, true) }, d.completedAt);
             }
-            switchView('food');
+            switchView('home');
         };
 
     </script>
