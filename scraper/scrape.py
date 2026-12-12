@@ -822,17 +822,17 @@ def parse_closing(raw: str, ref: datetime.date = None):
 # authorisation). Matched on title + description; most sources only give a
 # snippet, so a missing flag is not a clean bill.
 GAP_FLAGS = [
-    (r"hcpc", "HCPC registration"),
-    (r"qts|qualified teacher status", "QTS"),
+    (r"\bhcpc\b", "HCPC registration"),
+    (r"\bqts\b|qualified teacher status", "QTS"),
     (r"phd in (computer science|machine learning|artificial intelligence|ai|statistics|health informatics|data science)"
      r"|(computer science|machine learning|ai) phd", "CS/AI PhD"),
-    (r"(bases|cases)[- ]accredit|accredited sport and exercise scientist", "BASES/CASES accreditation"),
-    (r"gmc|mbbs|medical degree|medically qualified", "Medical qualification"),
-    (r"security clearance|sc clearance|dv clearance", "Security clearance"),
+    (r"\b(bases|cases)[- ]accredit|accredited sport and exercise scientist", "BASES/CASES accreditation"),
+    (r"\bgmc\b|\bmbbs\b|medical degree|medically qualified", "Medical qualification"),
+    (r"security clearance|\bsc clearance|\bdv clearance", "Security clearance"),
     (r"(authori[sz]ed|eligible|authorization) to work in the (us|united states)|us work authori[sz]ation", "US work authorisation"),
     (r"(fluen\w+|proficien\w+) in (french|german|spanish|dutch|italian|arabic|mandarin|welsh)"
      r"|welsh (language )?(is )?essential|bilingual", "Language requirement"),
-    (r"(nmc|hcpc)[- ]registered|registered (nurse|physiotherapist|dietitian)", "Professional registration"),
+    (r"\b(nmc|hcpc)[- ]registered|registered (nurse|physiotherapist|dietitian)", "Professional registration"),
 ]
 _GAP_RX = [(re.compile(rx, re.I), label) for rx, label in GAP_FLAGS]
 
