@@ -17,7 +17,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "2192a066c4ab5227",
@@ -36,7 +39,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d34b5a882456512f",
@@ -55,7 +61,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "ff71a039e05f126f",
@@ -69,6 +78,489 @@
       "closing_date": "",
       "type": "",
       "description": "Assistant or Associate Professor in Mechatronics & Robotics Skip to main content Canadian Association of University Teachers Association canadienne des professeures et professeurs d'université Français CAUT’s online source for professionals looking for a job in higher education or trying to fill a position. Job Seeker Notification CAUT.ca Post a Job Post Commercial Ad Contact Back Print Assistant or Associate Professor in Mechatronics & Robotics University of Alberta Region Alberta Posting Date...",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
+    },
+    {
+      "id": "4efa61956ec8f63c",
+      "title": "Research Software Engineer",
+      "organisation": "The Rosalind Franklin Institute",
+      "location": "Chilton, Didcot",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6001263561?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Salary: £28,000 - 53,000 per year Requirements: Ability to clean and analyse clinical data, run SADIE, and identify potential areas for algorithm improvement Ability to develop, implement and test biophysical modelling approaches Ability to plan and conduct experiments, analyse and interpret results, and contribute to research outputs Ability to communicate appropriately in a research context and develop search and discovery skills Willingness to undertake an initial in-person visit of 2–4 mont…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "74313ea86bc747e6",
+      "title": "TSO - Technician",
+      "organisation": "University of Exeter",
+      "location": "Penryn, Cornwall",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000598733?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "About The Role Technician This part-time 14.6 hours per week post is available from 1/12/2026 till 31/08/2028. Salary will be £30,986 per annum pro rata on Grade D subject to knowledge, skills and experience. The University wishes to recruit a Research Technician to take a key role in an ARIA-funded initiative to develop genetic tools to help protect butterfly species from insecticides. The successful candidate will have experience in general maintenance of lab equipment and support the wider r…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "6b8b3f9d61c7683b",
+      "title": "Head of Clinical Research",
+      "organisation": "Form Health",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000494471?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "A venture-backed startup building an internal research team to generate insights for clinical publications and decision-making. What you will do Design and lead clinical outcomes research unit Perform advanced data science analyses using clinical datasets Lead publication strategy and represent in professional forums Mentor junior analysts in methodological best practices What they look for Ph.D. in Data Science, Biostatistics, Health Economics… Full job description and one-click apply on Keywo…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "f837c15b32ef6c88",
+      "title": "First Team Physical Performance Placement 27/28",
+      "organisation": "EFL",
+      "location": "Booker, Marlow",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6000977014?se=JGbh6X728RGtX7yeciEipw&utm_medium=api&utm_source=8de31de0&v=168E532906F64A33F1F696CC3C73969B2B5A58B1",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "This is a season-long placement for a sports science or S&C student, working dayto day with our First Team performance staff. Working from our newly refurbished training ground, you will support the physical performance department across on-field training, gym-based S&C, sport science and monitoring. You will help manage training, fatigue and wellness data, learn how technology informs planning, and support training, rehab, and recovery. What we offer High performance sport experience Internal …",
+      "salary_text": "",
+      "categories": [
+        "academic_sport"
+      ],
+      "fit_score": 30,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "56386fdb9607af11",
+      "title": "PE Teacher (Part-time)",
+      "organisation": "Tradewind Recruitment",
+      "location": "Wembley, North West London",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000887051?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Part-Time PE Teacher - Supply | January 2027 Start Secondary Schools | Wembley, North West London Are you a confident, passionate and adaptable Physical Education (PE) Teacher looking for your next opportunity in education? Secondary schools in Wembley are seeking enthusiastic and dedicated PE Teachers to deliver engaging lessons and provide high-quality teaching across Key Stages 3 and 4, supporting students in developing their physical skills, fitness, teamwork and understanding of a range of…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "f4338dff64993e57",
+      "title": "PE Cover Supervisor",
+      "organisation": "Step Teachers",
+      "location": "Bicester, Oxfordshire",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000511761?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "PE Cover Supervisor A secondary school is seeking an energetic and enthusiastic PE Cover Supervisor to join its team. This is an excellent opportunity for a Sports Coach , Sports Science graduate , or someone currently studying a sports-related qualification who is passionate about encouraging participation, teamwork and healthy lifestyles among young people. The successful candidate will be required to supervise and deliver pre-planned PE lessons and activities, with particular emphasis on sup…",
+      "salary_text": "",
+      "categories": [
+        "academic_sport"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cb5143d7641e1b5e",
+      "title": "Technician (Sports and Exercise Science)",
+      "organisation": "Liverpool John Moores University",
+      "location": "Liverpool, Merseyside",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000470042?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Liverpool John Moores University (LJMU) is a distinctive, unique institution, rooted in the Liverpool City Region and with a global presence. Our students and staff, past, present, and future, are the beating heart of our city and can be found in every corner of every industry and community. We couldn't exist anywhere else and have shaped the city in which we belong. Working with the people of Liverpool to improve lives and support communities is at the heart of why we were founded and why we e…",
+      "salary_text": "",
+      "categories": [
+        "academic_sport"
+      ],
+      "fit_score": 30,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "c8825923c59475d0",
+      "title": "First Team Sports Therapy Placement 27/28",
+      "organisation": "EFL",
+      "location": "Booker, Marlow",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6000991984?se=0kG-7H728RGtX7yeciEipw&utm_medium=api&utm_source=8de31de0&v=F13451BF45A9257B07A3FC286ACBC5D2241F1E60",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "This is a season-long placement for a Sports Therapy or sport Rehabilitation student, working day to day with our First Team Medical and Performance staff. Working from our newly refurbished training ground, you will join the medical and performance teams across physiotherapy and recovery, helping care for and rehabilitate First Team players while building your practical skills as a therapist. You will assist with injury assessment, treatment and rehab, matchday support, medical records, player…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5b9bc486c7a1d233",
+      "title": "Deputy Head of Department - Apprenticeships (Engineering and Manufacturing, Sustainable Technologies and Motor Vehicle)",
+      "organisation": "Luminate Education Group",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6001477152?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "About the Role Do you have a passion for apprenticeships and developing the next generation of skilled professionals within the Sustainable Technologies Motor Vehicle (STMV) and Engineering and Manufacturing sectors? Do you have experience of delivering apprenticeships as a tutor, assessor or trainer, with a sound understanding of apprenticeship standards, funding requirements and national reforms? Are you an experienced leader who can inspire, motivate and develop a team to deliver high-qualit…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "c33194944d9924f3",
+      "title": "Block Management & Legal Assistant",
+      "organisation": "AMR - Specialist Property Recruiters",
+      "location": "Exeter, Devon",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6001151793?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Block Management & Legal Administration Assistant – Exeter Full-time, office-based | Monday to Friday 9.00 am–5.30 pm AMR is recruiting on behalf of a property firm in Exeter for a Block Management & Legal Administration Assistant to join its growing Residential Block & Estate Management team. This is a varied role combining property administration, leasehold and conveyancing support, and maintenance coordination. You’ll work closely with the Head of Department, Property Managers and Finance te…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "c5ecfa6b2accd56e",
+      "title": "Placement Officer (0.6 FTE)",
+      "organisation": "Sandwell College",
+      "location": "Lyng, West Bromwich",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6000992990?se=FDsd83728RGCer2aq2NRyw&utm_medium=api&utm_source=8de31de0&v=9C1BCADD20C2556F733B7D3551C14D1107183832",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "We are excited to be recruiting a highly organised and committed Placement Officer to join our Teaching and Learning team at Sandwell College. Reporting to the Head of Department, this permanent, part-time position (22 hours per week) is ideal for someone with strong employer engagement skills who is passionate about sourcing high-quality placements for Health and Social Care learners and supporting them throughout their learner journey. Key Responsibilities Source high-quality placements for H…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "65c23e9c000895aa",
+      "title": "Bank Media Lecturer",
+      "organisation": "The City of Liverpool College",
+      "location": "Liverpool, Merseyside",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6000992383?se=JIsb9H728RGtX7yeciEipw&utm_medium=api&utm_source=8de31de0&v=EF4A95F464441D095C14FB5375C442EB12C1AF45",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "contract",
+      "description": "Job Title: Media Main Grade Lecturer Department: Digital, Media & Expressive Arts Salary: £36.39 per hour Job Type: Temporary An exciting opportunity has arisen for a Media Production & Technology Lecturer at the City of Liverpool College. As part of the Digital, Media & Expressive Arts Academy, you will be an inspiration to your students and will contribute to achieving excellence in teaching and learning using innovative and emerging technologies. To contribute to achieving excellence in teac…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d3d10ba18bc2a864",
+      "title": "Head of School",
+      "organisation": "Ambitious about Autism",
+      "location": "Feltham, London",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000478879?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "Lead with ambition. Transform lives. Shape the future of autistic education. At The Rise School, we believe every autistic young person deserves the opportunity to thrive, achieve and live a fulfilling life. As part of Ambitious about Autism Schools Trust, we are proud to deliver an exceptional specialist education that places autistic learners at the heart of everything we do. Due to the retirement of our current postholder, we are now seeking an outstanding and inspirational Head of School to…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "125559e03373cb06",
+      "title": "Fitness Instructor, SMART Program - Casual",
+      "organisation": "VON Canada",
+      "location": "Barrie, Simcoe region",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001033735?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "Description Position at VON Canada (Ontario) Requisition Details: Employment Status: Casual Program Name: SMART Program Work Schedule: Days On Call: No Existing Vacancy: Yes – we’re currently hiring candidates for an existing vacancy in this position. Job Summary: The Fitness Instructor is responsible for providing client-centered, evidence based, efficient care to individuals in their homes and community. The Fitness Instructor delivers exercises to clients under the direction of the Program S…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4054a3dd2e01009b",
+      "title": "Exercise Specialist",
+      "organisation": "Sherwood Park Primary Care Network",
+      "location": "Sherwood Park, Edmonton region",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001032758?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Job Description Job Description Exercise Specialist - Primary Care Location: Sherwood Park / Fort Saskatchewan, Alberta Employment Type: Temporary, Part-Time (0.8 FTE) Salary: $38.57 to $51.53 per hour, based on experience Join Our Primary Care Team Sherwood Park-Strathcona County Primary Care Network (SPPCN) is seeking an experienced and patient-focused Exercise Specialist to work as part of an exercise program team in the busy central offices of the SPPCN with a cross-section of patients. The…",
+      "salary_text": "",
+      "categories": [
+        "industry_applied"
+      ],
+      "fit_score": 12,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "2544abad9c18b292",
+      "title": "Data Science Developer - Senior (RQ00758)",
+      "organisation": "Analyst Technical Solutions",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001640513?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description Job TitleRQ-2026-009857 - Senior Data Science Developer for the Mental Health & Addiction program Location: 3 days on-site as per manager's discretion (525 University Avenue, Toronto) Description Background Information: The Agency Mental Health & Addiction program requires technical analytics support to deliver the latest Provincial Data Set version 2.0 and other clinical area analytics. The position is required to support the advancement of our data, reporting, …",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "036657667f8c4508",
+      "title": "Software Engineer - Groups and Teams",
+      "organisation": "Verily",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001032735?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "About Verily Health Inc. At the intersection of technology, data science, and healthcare, Verily Health transforms complex health data into trusted intelligence, enabling health solutions that are more personal, predictive, and precise. Verily’s flagship Governed Health Intelligence platform, Verily Pre, enables healthcare organizations to responsibly govern, model, and securely activate their protected health data at scale, deploying intelligence with the scientific rigor, oversight, and audit…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "46bf2d46b82f1400",
+      "title": "RQ00740 - Sr. Technology Architect",
+      "organisation": "Ontario Health",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001439993?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "contract",
+      "description": "Job Description Job Description RQ00740 - Sr. Technology Architect 9-month contract(185 business days) - possible extension Up to 3 days onsite (subject to HM's discretion) - 525 University Avenue Must Haves: · 10 years of experience in software architecture with a track record of designing and delivering enterprise‑grade solutions. · 10 years Demonstrated experience within Ontario's healthcare ecosystem, including Ontario Health programs, eHealth integrations, EMR/HER/HIS systems, and adherenc…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "bd05d1b2334c0163",
+      "title": "RQ00804 - Business Analyst - Junior I Ontario Health I2 Year I Remote/ Hybrid",
+      "organisation": "Analyst Technical Solutions",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001434205?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description RQ00804 - Business Analyst – Junior I Ontario Health I2 Year I Remote/ Hybrid Location: Toronto ON ( upto 1 day onsite ) Ontario Health Duration: 2 year Pay rate: 55-62/hr incorp Job Title RQ-2026-010069 - Business Analyst - Junior - ONE ID Business Support Description Background Information: The ONE ID Business Support team seeks to procure 1 Business Analyst. ONE ID is foundational to a wide range of digital health solutions used by healthcare professionals acr…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "b0530edf147f7917",
+      "title": "RQ00786 Senior UX Designer Ontario Health I Hybrid I 1 year",
+      "organisation": "Analyst Technical Solutions",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001431806?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description RQ00786 Senior UX Designer Ontario Health Duration: Location: Toronto ON, Hybrid Pay rate:80-84/hr incorp for 7.25 hrs a day Project Description The Patients Before Paperwork (Pb4P) initiative is a comprehensive program aimed at reducing the administrative burden on Primary Care Providers in Ontario through the use of digital tools and processes. This initiative supports both new and existing digital health projects that work together to minimize traditional pape…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "944fb771aca2144e",
+      "title": "RQ00692 I Business Analyst - Jr for EHR Onboarding I Ontario Health",
+      "organisation": "Analyst Technical Solutions",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001430724?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description Job Description Requisition Title RQ-2026-009738 - Business Analyst - Jr for EHR Onboarding Location; Toronto ON ( Hybrid) Project Description The purpose of this request is to acquire 3 Junior Business Analyst contingent resources to support The Agency’s EHR Onboarding workstream and related digital health service access activities. Looking for someone who knows healthcare sector, Health Information custodian and PHIPHA, digital health and stakeholder engagement These resources…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "3fd8b9d8cfab310f",
+      "title": "RQ00783 - Project Manager/Leader - Senior",
+      "organisation": "Analyst Technical Solutions",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001430661?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description Senior Project Manager – Clinical Workflow & Documentation Client: Ontario Health Location: 525 University Avenue, Toronto, ON Work Model: Hybrid – up to 3 days onsite, subject to Hiring Manager discretion Role Overview Ontario Health is seeking a Senior Project Manager, Clinical Workflow & Documentation to support the Patients Before Paperwork (Pb4P) Program and large-scale provincial digital health initiatives. The successful candidate will lead complex project…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "0f3c5be4ffb42ef2",
+      "title": "RQ00738 - Software Developer - Full Stack - Senior",
+      "organisation": "Ontario Health",
+      "location": "Toronto, Ontario",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001430458?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "contract",
+      "description": "Job Description Job Description RQ00738 - Software Developer - Full Stack - Senior ﻿Location: Toronto (﻿525 University Avenue) - Hybrid ﻿Duration: 8 months contract (﻿164 Business Days) possible extension Must Haves: Senior Full Stack software development experience delivering complex healthcare, cloud, integration, or digital health modernization projects. Extensive Java and Spring Boot microservices development experience. Experience designing and developing REST APIs and FHIR APIs. Hands-on…",
+      "salary_text": "",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "bf26d497f4ee7641",
+      "title": "STEM Instructor | School Enrichment Programs",
+      "organisation": "Laurus Lifestyles",
+      "location": "Côte-Saint-Luc, Montréal",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/6001007900?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-12",
+      "closing_date": "",
+      "type": "contract",
+      "description": "←Back to all jobs at Laurus Lifestyles Inc STEM Instructor | School Enrichment Programs Work Environment: Elementary schools Target Audience: Kindergarten to Grade 6 About Laurus Laurus is a Montreal-based organization offering English-language day camps and educational enrichment programs for children. For over 15 years, we have provided engaging experiences that combine fun, learning, and personal development. Our programming encourages children to explore and develop their interests and skil…",
+      "salary_text": "",
       "categories": [
         "fe_he_teaching"
       ],
@@ -97,7 +589,9 @@
       "closing_iso": "2027-01-03",
       "flags": [],
       "advert_flags": [],
-      "advert_checked": "2026-12-12"
+      "advert_checked": "2026-12-12",
+      "salary_min": 38801,
+      "salary_max": 39956
     },
     {
       "id": "534691b9da9a7102",
@@ -118,7 +612,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 40178,
+      "salary_max": 42434
     },
     {
       "id": "07f7bd223b6e19e8",
@@ -138,7 +634,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": 41885,
+      "salary_max": 46970
     },
     {
       "id": "b84aca7c943b5afa",
@@ -158,7 +656,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 43099
     },
     {
       "id": "89e6b9139fb8652e",
@@ -178,7 +678,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 46970
     },
     {
       "id": "573b5875b344405c",
@@ -198,7 +700,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-17",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5f6254d9d560e6ab",
@@ -218,7 +722,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-05",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 38448
     },
     {
       "id": "cb0e20961e6ff1b8",
@@ -238,7 +744,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 46970
     },
     {
       "id": "02f4973f75eb90ae",
@@ -258,7 +766,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2026-12-23",
-      "flags": []
+      "flags": [],
+      "salary_min": 33662,
+      "salary_max": 46970
     },
     {
       "id": "3c9df9440450bb9b",
@@ -278,7 +788,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 36320,
+      "salary_max": 40704
     },
     {
       "id": "5af2126cd8b48462",
@@ -298,7 +810,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 66465,
+      "salary_max": 76178
     },
     {
       "id": "66727adb9cba968f",
@@ -318,7 +832,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-18",
-      "flags": []
+      "flags": [],
+      "salary_min": 66465,
+      "salary_max": 76178
     },
     {
       "id": "98dd57db095ccb04",
@@ -338,7 +854,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": 33662,
+      "salary_max": 46970
     },
     {
       "id": "8eec6e222dda2671",
@@ -358,7 +876,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 40178,
+      "salary_max": 48700
     },
     {
       "id": "edc74479744fb086",
@@ -378,7 +898,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 40178,
+      "salary_max": 48700
     },
     {
       "id": "f96e7872142330c1",
@@ -398,7 +920,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-01",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 44352
     },
     {
       "id": "205c28cd4603915c",
@@ -418,7 +942,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-14",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 46970
     },
     {
       "id": "89aa3cb7785e4721",
@@ -438,7 +964,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 34630,
+      "salary_max": 37369
     },
     {
       "id": "6ff43869d5a483a1",
@@ -458,7 +986,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "c858a007de02ba5b",
@@ -479,7 +1009,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 40178,
+      "salary_max": 48700
     },
     {
       "id": "78420a048b1d0ee4",
@@ -499,7 +1031,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-31",
-      "flags": []
+      "flags": [],
+      "salary_min": 114099,
+      "salary_max": 166585
     },
     {
       "id": "49d559ca55585d62",
@@ -520,7 +1054,9 @@
       ],
       "fit_score": 22,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 44352,
+      "salary_max": 59930
     },
     {
       "id": "8c44fe07d46bfd4b",
@@ -540,7 +1076,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 113565,
+      "salary_max": 150569
     },
     {
       "id": "fb155a0936d15dfb",
@@ -560,7 +1098,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 32722,
+      "salary_max": 32722
     },
     {
       "id": "33c9583239153b93",
@@ -580,7 +1120,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-22",
-      "flags": []
+      "flags": [],
+      "salary_min": 51258,
+      "salary_max": 80039
     },
     {
       "id": "4aa3dd1fbbd56789",
@@ -601,7 +1143,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-08",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 46970
     },
     {
       "id": "8a6f5920dcfd1b02",
@@ -621,7 +1165,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-12",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "f6210c8bfae00d99",
@@ -641,7 +1187,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-11",
-      "flags": []
+      "flags": [],
+      "salary_min": 41071,
+      "salary_max": 46050
     },
     {
       "id": "4a9a5e214d7fab90",
@@ -661,7 +1209,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 33680,
+      "salary_max": 41908
     },
     {
       "id": "15a04495aba5bd1f",
@@ -681,7 +1231,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 44861,
+      "salary_max": 55099
     },
     {
       "id": "b69fa6647e2004be",
@@ -701,7 +1253,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 40500,
+      "salary_max": 54000
     },
     {
       "id": "acd986b5642cd175",
@@ -721,7 +1275,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-11",
-      "flags": []
+      "flags": [],
+      "salary_min": 20780,
+      "salary_max": 20780
     },
     {
       "id": "533e82c50482ba96",
@@ -741,7 +1297,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-11",
-      "flags": []
+      "flags": [],
+      "salary_min": 20780,
+      "salary_max": 20780
     },
     {
       "id": "51ed4f5c5c86ced6",
@@ -762,7 +1320,9 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 49560,
+      "salary_max": 49560
     },
     {
       "id": "4a2d18364555a3d6",
@@ -782,7 +1342,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-06",
-      "flags": []
+      "flags": [],
+      "salary_min": 33680,
+      "salary_max": 38470
     },
     {
       "id": "f3ec013a2db7c424",
@@ -802,7 +1364,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-07",
-      "flags": []
+      "flags": [],
+      "salary_min": 38655,
+      "salary_max": 42942
     },
     {
       "id": "191c7d8eb669055d",
@@ -822,7 +1386,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 39560,
+      "salary_max": 41885
     },
     {
       "id": "f486578f65f1770d",
@@ -842,7 +1408,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-27",
-      "flags": []
+      "flags": [],
+      "salary_min": 26000,
+      "salary_max": 26000
     },
     {
       "id": "3a80ff55f1c84db3",
@@ -862,7 +1430,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 36320,
+      "salary_max": 37369
     },
     {
       "id": "bfd2b64752117e30",
@@ -882,7 +1452,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-15",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "12d8568eedf25fb9",
@@ -902,7 +1474,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-02-01",
-      "flags": []
+      "flags": [],
+      "salary_min": 21805,
+      "salary_max": 21805
     },
     {
       "id": "84ff3dd654630200",
@@ -922,7 +1496,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-03-11",
-      "flags": []
+      "flags": [],
+      "salary_min": 20780,
+      "salary_max": 20780
     },
     {
       "id": "6cddfa083d45c6de",
@@ -942,7 +1518,9 @@
       ],
       "fit_score": 10,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_min": 33662,
+      "salary_max": 46970
     },
     {
       "id": "b38ac34d4e6d73e2",
@@ -962,7 +1540,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "3fd75603beadec94",
@@ -982,7 +1562,9 @@
       ],
       "fit_score": 14,
       "closing_iso": "2026-12-29",
-      "flags": []
+      "flags": [],
+      "salary_min": 38448,
+      "salary_max": 46970
     },
     {
       "id": "b130338a81134f30",
@@ -1002,7 +1584,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2026-12-20",
-      "flags": []
+      "flags": [],
+      "salary_min": 44352,
+      "salary_max": 46970
     },
     {
       "id": "7e26365609e21652",
@@ -1022,7 +1606,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-04",
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "cf90dd07552b2ae7",
@@ -1042,7 +1628,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-10",
-      "flags": []
+      "flags": [],
+      "salary_min": 46970,
+      "salary_max": 57666
     },
     {
       "id": "5bea1b659447474d",
@@ -1063,7 +1651,9 @@
       ],
       "fit_score": 72,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "51f5e37a02dae962",
@@ -1084,7 +1674,9 @@
       ],
       "fit_score": 42,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "be0ed8c2a49a227d",
@@ -1105,7 +1697,9 @@
       ],
       "fit_score": 30,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "927a66f21561a341",
@@ -1125,7 +1719,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-22",
-      "flags": []
+      "flags": [],
+      "salary_min": 60619,
+      "salary_max": 68619
     },
     {
       "id": "0caf9ffd9351faab",
@@ -1144,7 +1740,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "76e5a432a17dfcb2",
@@ -1163,7 +1762,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "77953cbee6aea88f",
@@ -1182,7 +1784,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "c380c69b81990938",
@@ -1201,7 +1806,10 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "def5c153b7ff4a39",
@@ -1220,7 +1828,10 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5a1d2641f6fc96d6",
@@ -1239,7 +1850,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "a8b81264d1ef835a",
@@ -1258,7 +1872,10 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-03",
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "d2bd47a5bb334b6e",
@@ -1277,7 +1894,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "01e339fae6be13c8",
@@ -1296,7 +1916,10 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "533dd9df6b9c6c37",
@@ -1315,7 +1938,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "74bf33440b1187e2",
@@ -1334,7 +1960,10 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "4a8d41f6170af6d8",
@@ -1353,7 +1982,10 @@
       ],
       "fit_score": 25,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "5bfd4692a5cc3249",
@@ -1371,6 +2003,317 @@
         "fe_he_teaching"
       ],
       "fit_score": 25,
+      "closing_iso": null,
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
+    },
+    {
+      "id": "ac9da2f3186581ff",
+      "title": "AI Engineer - SC Cleared",
+      "organisation": "Searchability Ltd",
+      "location": "Newcastle Upon Tyne, Tyne & Wear",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999696905?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Newcastle - on-site role, expensed wider travel required Up to £105,000 DoE package Active SC or DV Clearance required 2-stage virtual interview process Experience required in AI/ML, LLMs, Python, Customer Consultancy We're supporting a fast-growing, high-performing technical consultancy specialising in AI, data and software solutions across Defence and financial services. The business brings together high-calibre technical talent to solve complex problems in demanding environments. Headquarte…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": [
+        "Security clearance"
+      ]
+    },
+    {
+      "id": "80b5cbc1a3c6c447",
+      "title": "Senior/Lead Health Data Scientist – Statistical Genetics",
+      "organisation": "Optima Partners",
+      "location": "Fleet Street, Central London",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000049674?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "",
+      "description": "Who we are We are an advanced data and business consultancy headquartered in Edinburgh, UK. We are a practitioner-led organisation that collaborates with top consumer brands to drive transformation and foster customer-centricity through our expertise in customer strategy, innovative design, and advanced data science and engineering. In late 2023, we proudly launched our new division, bioXcelerate AI, which stands at the forefront of revolutionising life sciences and healthcare research. bioXcel…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "edbbfd7e9a8b909c",
+      "title": "Postdoctoral Research Associate in Epidemiology and Health Data Science",
+      "organisation": "Queen Mary University of London",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999961373?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Postdoctoral Research Associate in Epidemiology and Health Data Science Opportunity ID 12029 Faculty Medicine & Dentistry Location QM London Contract Type Fixed Term Duration 12 months Working Patterns Full Time Full Time Equivalent (FTE) 1.00 Working Hours (Per Week) 35.00 Salary Range £38,419 - £51,755 per annum Job Pack Contact Details Daniel Stow, Lecturer in Applied Epidemiology About the Role About the Role We are seeking a Postdoctoral Research Associate to join a Barts Charity-funded pr…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent",
+        "data_science",
+        "fe_he_teaching",
+        "research_postdoc"
+      ],
+      "fit_score": 47,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "ebf49bf58f60c64d",
+      "title": "Teacher of Physical Education – Well-Renowned Secondary School in Plymouth",
+      "organisation": "Marchant Recruitment",
+      "location": "Plymouth, South West England",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000049758?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "A well-renowned secondary school in Plymouth, Devon, is seeking an energetic Teacher of Physical Education to join its Sport & Health faculty on a full-time, permanent basis starting in April 2027. Job Overview Physical Education is a celebrated part of this school’s curriculum and extra-curricular life, supported by a multi-court sports hall, floodlit all-weather pitches, and an indoor fitness suite. You will deliver Core PE across Key Stages 3 and 4 alongside GCSE Physical Education and Level…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "6d122613348f3a1c",
+      "title": "Teacher of Physical Education (January Start) – Merton",
+      "organisation": "Marchant Recruitment",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000049705?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Teacher of Physical Education (January Start) – Merton Location: Merton, South-West London School Type: Secondary School & Sixth Form (Co-educational, Ages 11–18) Contract: Full-Time, Permanent Start Date: January 2027 Salary: MPS/UPS An ambitious and inclusive secondary school in Merton is seeking an energetic, versatile and committed Teacher of Physical Education to join its thriving PE department this January. The school places considerable emphasis on developing healthy lifestyles, sporting…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5569493a9d109d68",
+      "title": "Assistant Professor (Grade 8) or Associate Professor (Grade 9) in Sport Business - School of Sport, Exercise and Rehabilitation Sciences, College of Life and Environmental Sciences - 108438",
+      "organisation": "University of Birmingham",
+      "location": "UK",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999962046?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Description Area: School of Sport, Exercise and Rehabilitation Sciences, College of Life and Environmental Sciences Location: University of Birmingham, Edgbaston, Birmingham UK Grade: Grade 8 and Grade 9 Grade 8 Salary: Full time starting salary is normally in the range £48,337 to £57,666, with potential progression once in post to £64,878 Grade 9 Salary: Full time starting salary is normally in the range £59,390 to £68,817, with potential progression once in post to £89,734 Contract Type: …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 55,
+      "closing_iso": "2027-01-11",
+      "flags": [],
+      "advert_flags": [],
+      "advert_checked": "2026-12-12"
+    },
+    {
+      "id": "de9e9323ffda5bed",
+      "title": "FREELANCE FITNESS INSTRUCTOR",
+      "organisation": "OUR PARKS LTD",
+      "location": "Wembley, North West London",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999767878?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "FREELANCE FITNESS INSTRUCTOR No fees for job seekers Location: King Edward Park, Wembley, HA9 7QS Rate of Pay: £30 per hour Hours: 1 hour per week Session: Saturday or Sunday 10am any fitness session Organisation: Our Parks Ltd About Our Parks At Our Parks, we do more than just help people get fit for free – we change the way people think about exercise and fitness. We are one of the UK's largest outdoor fitness providers, delivering free outdoor and online exercise classes in partnership with …",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "3c7b19d3b915b7b6",
+      "title": "Lecturer - Computer Science",
+      "organisation": "Study Group",
+      "location": "Stratford, East London",
+      "country": "UK",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000231457?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "permanent",
+      "description": "​ ​ Contract type: Variable hours, Permanent Location: The University of Huddersfield - London Campus, Stratford, Greater London (On-Site) Salary: up to £45.78 per hour. Study Group will deliver a selection of postgraduate, undergraduate, and pathway programme courses on behalf of the University of Huddersfield (UoH) at a campus in London. The campus is designed to attract a diverse international student body looking for the high-quality teaching of UoH with an industry-focussed learning experi…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "ef6fa0a92631f2ee",
+      "title": "Lecturer _ Health",
+      "organisation": "First Nations University of Canada",
+      "location": "Regina region, Saskatchewan",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999400600?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "",
+      "description": "Faculty Position – Indigenous Health Studies Regina Campus One Year Term Lecturer The First Nations University of Canada (FNUniv) allows students of all nations to learn in an environment of First Nations cultures and values. The University continues to uphold its mission of enhancing the quality of life and preserving, protecting, and interpreting First Nations people's history, language, culture, and artistic heritage. FNUniv is a unique learning place specializing in Indigenous knowledge and…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5bc495e328092058",
+      "title": "Course Lecturer EDKP 394 W27",
+      "organisation": "McGill University",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999400489?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Please refer to the How to Apply for a Job (for External Candidates) job aid for instructions on how to apply. If you are an active McGill employee (ie: currently in an active contract or position at McGill University), do not apply through this Career Site. Login to your McGill Workday account and apply to this posting using the Find Jobs report (type Find Jobs in the search bar). The Department of Kinesiology & Physical Education is inviting applications to teach a course in Winter 2027 Pleas…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent",
+        "fe_he_teaching"
+      ],
+      "fit_score": 35,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "6c8c706c77e8ee05",
+      "title": "ATPUO - Winter 2027 - APA2180 M00 - Research Methods in Human Kinetics",
+      "organisation": "University of Ottawa",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999386242?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Posting Reason: New Position Location: Ottawa, ON Academic Period: 2027 Winter Semester Faculty: Faculté des sciences de la santé / Faculty of Health Sciences Academic Unit: École des sciences de l’activité physique \\\\ School of Human Kinetics Course Title: Research Methods in Human Kinetics Course Code: APA2580 Section: M00 Course Description: Research methods and terminology to enable the evaluation of research literature. Quantitative and qualitative research. Posting limited to: Professeur …",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "f927aed51181944d",
+      "title": "ATPUO - Winter 2027 - APA2180 N00 - Research Methods in Human Kinetics",
+      "organisation": "University of Ottawa",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999385032?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "part_time",
+      "description": "Posting Reason: New Position Location: Ottawa, ON Academic Period: 2027 Winter Semester Faculty: Faculté des sciences de la santé / Faculty of Health Sciences Academic Unit: École des sciences de l’activité physique \\\\ School of Human Kinetics Course Title: Méthodes de recherche en sciences de l'activité physique Course Code: APA2580 Section: N00 Course Description: Research methods and terminology to enable the evaluation of research literature. Quantitative and qualitative research. Posting l…",
+      "salary_text": "",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "6d86d1a0c5fcf7e5",
+      "title": "Research Assistant/Technician 4",
+      "organisation": "University of British Columbia",
+      "location": "Greater Vancouver, British Columbia",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999394664?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Job Title Research Assistant/Technician 4 Job Category Non Union Technicians and Research Assistants Job Profile Non Union Salaried - Research Assistant /Technician 4 Job Family Group Staff - Non Union Department Wang | James Hogg Research Centre | Faculty of Medicine Compensation Range $5,538.94 - $6,497.44 CAD Monthly Job End Date December 31, 2027 Posting End Date December 16, 2026 Note: Applications will be accepted until 11:59 PM on the Posting End Date. This position is expected to be fil…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "104c5659785cfb7b",
+      "title": "Assistant Professor - Computational Multi-omics and Integrative Biosciences",
+      "organisation": "University of Ottawa",
+      "location": "Canada",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999398942?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Posting Reason: New Position Job Family: Academic Leadership and Faculty Union affiliation: APUO Faculty/Department: Faculty of Health Sciences_Full Time Professors Campus: Main Campus Date Posted (YYYY/MM/DD): 2026/12/10 Applications must be received BEFORE (YYYY/MM/DD): As part of a strategic expansion of its research programs in integrative biosciences, the Faculty of Health Sciences and the Interdisciplinary School of Health Sciences at the University of Ottawa invite applications for a ten…",
+      "salary_text": "",
+      "categories": [
+        "fe_he_teaching"
+      ],
+      "fit_score": 25,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "1eb942361481ba3b",
+      "title": "Intermediate Hydrogeologist/Hydrogeological Engineer - Modeller - All Canadian Locations",
+      "organisation": "BGC Engineering",
+      "location": "Vancouver, Greater Vancouver",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5999396944?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-11",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description This position can be based at one of our BGC office locations in Canada listed here. About Us BGC Engineering Inc. (BGC) is an international applied earth sciences professional services firm. We are proud of our talented team of over 800 employees, spanning the fields of Engineering, Geoscience, Software, Geomatics, Data Science, Accounting, Administration, Health & Safety and Human Resources. Alongside our clients and industry partners, BGC works collaboratively…",
+      "salary_text": "",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
       "closing_iso": null,
       "flags": []
     },
@@ -3098,7 +4041,9 @@
       ],
       "fit_score": 12,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "7103f7474a44db1a",
@@ -3117,7 +4062,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "ef252ea37af1efe6",
@@ -3136,7 +4084,10 @@
       ],
       "fit_score": 6,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "c9dfd34ea1d4f196",
@@ -3155,7 +4106,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "e5c750050e7b71a2",
@@ -3174,7 +4128,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "37a689d93cd203a6",
@@ -3190,6 +4147,733 @@
       "description": "A position exists, for a full-time Research Assistant/Associate in the Department of Engineering, University of Cambridge, to work on multiple cross-disciplinary projects within the context of sustainable and resilient infrastructure. The successful candidate will join a large dynamic team of researchers working on different challenges. The key responsibilities are driving, planning and conducting innovative research within own area of expertise as well as broader areas in collaboration with oth...",
       "categories": [
         "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
+    },
+    {
+      "id": "2348e01b85141a08",
+      "title": "Postdoctoral Fellow",
+      "organisation": "CUSM",
+      "location": "Montréal, Québec",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5997319108?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "full_time",
+      "description": "Do you want to work for a world-renowned research institute that pushes the boundaries of biomedical science and health research? Right here in Montreal! At the Research Institute of the McGill University Health Centre (RI-MUHC), you can be part of an organization focused on scientific discovery and innovation in patient-centered medicine. Join us today and make a difference! Job Description RESEARCH INSTITUTE OF THE MUHC The Research Institute of the McGill University Health Centre (RI-MUHC) i…",
+      "salary_text": "",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "754044e813ed7c22",
+      "title": "Laboratory Technician (Brantford)",
+      "organisation": "Sika",
+      "location": "Brantford, Brant region",
+      "country": "Canada",
+      "source": "Adzuna",
+      "url": "https://www.adzuna.ca/details/5998547813?utm_medium=api&utm_source=8de31de0",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "Job Description Job Description Company Description Sika is a specialty chemicals company with a globally leading position in the development and production of systems and products for bonding, sealing, damping, reinforcing, and protection in the building sector and industrial manufacturing. Sika has subsidiaries in 103 countries around the world and, in over 400 factories, produces innovative technologies for customers worldwide. In doing so, it plays a crucial role in enabling the transformat…",
+      "salary_text": "",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "11859a890f4df7b1",
+      "title": "Data Scientist",
+      "organisation": "Peloton",
+      "location": "New York, New York",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<h4> </h4> <h3><strong>About the Role</strong></h3> <p>Peloton is evolving from a pioneer in connected fitness into a comprehensive wellness ecosystem powered by innovation and data. We are looking for a Data Scientist to join our Product Analytics team and spearhead strategic initiatives focused on member engagement and retention. Partnering closely with Product, Engineering, and Design, you will turn complex behavioral data into clear, actionable strategies that elevate the member experience,...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "eddafebe1212bcb5",
+      "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About Beneficial Deployments</strong> </p> <p>Beneficial Deployments ensures AI reache...",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4f7096f265a17605",
+      "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+      "organisation": "Anthropic",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About Anthropic</strong></p> <p>Anthropic's mission is to create reliable, interpretab...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cbc84c6c8e5e2516",
+      "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
+      "organisation": "Anthropic",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About Anthropic</strong></p> <p>Anthropic's mission is to create reliable, interpretab...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5c7141a1e1d1dadc",
+      "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437172008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><strong>About Beneficial Deployments</strong> </p> <p>Beneficial Deployments ensures AI reache...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "c6348c7ede76d59a",
+      "title": "Applied AI Engineer, Commercial",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer on the Commercial team at A...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "407c9f9e136b73f9",
+      "title": "Applied AI Engineer, Public Sector",
+      "organisation": "Anthropic",
+      "location": "Washington, DC",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As a member of the Applied AI team at Anthropic, you...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d4a94f991d898435",
+      "title": "Applied AI Engineer, Startups",
+      "organisation": "Anthropic",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer at Anthropic, you will be a...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "f95db6b4d72b6c37",
+      "title": "Applied AI Engineer, Startups (Physical AI)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As an Applied AI Engineer on the Startups team at Ant...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "68b54b771f4de572",
+      "title": "Applied Scientist, Engineering",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468939008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 data-lfile-container=\"8ef30c43-ab32-4541-a717-ad7fc0db1513\" data-pm-slice=\"1 3 []\">About the...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4a51c553828703dd",
+      "title": "[Expression of Interest] Research Engineer / Scientist, Alignment - London",
+      "organisation": "Anthropic",
+      "location": "London, UK",
+      "country": "UK",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4610158008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role:</h2> <p>You want to build and run elegant and thorough machine learning exper...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a59e1b1621162f9f",
+      "title": "[Expression of Interest] Research Manager, Interpretability",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4980436008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p><em>Note: we don't have open Research Manager positions on the Interpretability team at this t...",
+      "categories": [
+        "research_mgmt"
+      ],
+      "fit_score": 6,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "2c778220ed84e1be",
+      "title": "Hardware Lab Manager",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5378092008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the Team</strong></h2> <p>Foragers is a new Field Services team within our phys...",
+      "categories": [
+        "technician"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "2da17d8b8b85e03a",
+      "title": "Machine Learning Infrastructure Engineer, Safeguards Research",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Anthropic's Safeguards team builds the systems that d...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a30ad425714cc0a1",
+      "title": "Manager, Enterprise Sales - MedTech",
+      "organisation": "Anthropic",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5138289008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>As the Sales Manager for Life Sciences at Anthropic,...",
+      "categories": [
+        "health_tech"
+      ],
+      "fit_score": 15,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "20af89299e1f493a",
+      "title": "Partnerships Manager, US Public Health",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5418748008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About Anthropic</strong></h2> <p>Anthropic's mission is to create reliable, interpret...",
+      "categories": [
+        "academic_adjacent"
+      ],
+      "fit_score": 20,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "25a43ad8f3a95bd4",
+      "title": "People Research Scientist, Recruiting",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5362838008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>We are seeking a Recruiting Research Scientist to joi...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "1a49c8dcab5cbb15",
+      "title": "Performance Engineer",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4020350008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><div> <div> <h2>About the role:</h2> </div> <div>Running machine learning (ML) algorithms at our...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "bcbf79fc05203f23",
+      "title": "Recruiting Analytics Data Engineer",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>We are seeking a Recruiting Analytics Data Engineer t...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a712b30361b4ace1",
+      "title": "Research Associate, Biology",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285248008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">About the team</h2> <p class=\"font...",
+      "categories": [
+        "research_postdoc"
+      ],
+      "fit_score": 14,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "9506dbb78b3c46da",
+      "title": "Research Engineer / Research Scientist, RL Frontiers",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438044008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Reinforcement learning is how Claude learns to reason, write code, and...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "fbb9a9f9575c7485",
+      "title": "Research Engineer / Research Scientist, Tokens",
+      "organisation": "Anthropic",
+      "location": "New York City, NY; New York City, NY | Seattle, WA; San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4951814008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><div>You want to build large scale ML systems from the ground up. You care about making safe, ste...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8f957f7ba505218c",
+      "title": "Research Operations, External Artifacts",
+      "organisation": "Anthropic",
+      "location": "Remote-Friendly, United States",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490492008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Every time Anthropic releases a model, we publish a s...",
+      "categories": [
+        "research_mgmt"
+      ],
+      "fit_score": 0,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "d085719e1bff4cd1",
+      "title": "Research Operations Lead, Biology",
+      "organisation": "Anthropic",
+      "location": "Boston, MA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467690008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the team</h2> <p>Anthropic's Life Sciences team is building a world-class research grou...",
+      "categories": [
+        "research_mgmt"
+      ],
+      "fit_score": 6,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "65edd58d529abe8f",
+      "title": "Research Scientist, Discovery (Engineering & Applied Sciences)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 data-lfile-container=\"1ce32211-d6ec-4469-b6c1-aef738b09b30\" data-pm-slice=\"1 3 []\">About the...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "ef11bd50fc5cd20c",
+      "title": "Research Scientist/Engineer, Biological Safety",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066977008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h3><strong>About the role</strong></h3> <p>We are looking for research engineers to build the sa...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "eac5cfada51acfa0",
+      "title": "Research Scientist, Interpretability",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=\"heading\">About the role:</h2> <p>When you see what modern language models are capable...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "9575fea7ad16b339",
+      "title": "Research Scientist, Life Sciences",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5239733008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p>We're seeking an exceptional Research Scientist to join our Life Sciences team at Anthropic. O...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "a800d8d52b5ce75b",
+      "title": "Research Scientist, Life Sciences (Chemistry)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5387564008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic's Life Sciences team is building a research group focused on...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "4a6af4bacbe95a06",
+      "title": "Research Scientist, Life Sciences (Computational)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5357739008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=\"text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold\">About the team</h2> <p class=\"font...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "7ecf702ee0713d19",
+      "title": "Research Scientist, Life Sciences (Computational Chemistry)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461863008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic's Life Sciences team is building a research group focused on...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cd575bcd148a7137",
+      "title": "Research Scientist, Life Sciences (Large Molecules, Antibody Design)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467092008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic's Life Sciences team is building a research group focused on...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "84ac157145e05bf7",
+      "title": "Research Scientist, Life Sciences (Large Molecules, Process Development)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5467099008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic's Life Sciences team is building a research group focused on...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "5f5b7f59a8fcba60",
+      "title": "Security Data Engineer",
+      "organisation": "Anthropic",
+      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Claude is trained and served on hardware in data cent...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "044d765dde2388ae",
+      "title": "Staff+ Research Scientist, Multi-Agent",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4017544008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role:</h2> <p>Multi-Agent systems are becoming an increasingly important part of ho...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "cb7a2cd73d22ce16",
+      "title": "Staff+ Software Engineer, Account Abuse (Machine Learning)",
+      "organisation": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436293008",
+      "date_posted": "2026-12-10",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>The Account Abuse team is tasked with ensuring Anthro...",
+      "categories": [
+        "data_science"
       ],
       "fit_score": 10,
       "closing_iso": null,
@@ -5743,7 +7427,9 @@
       ],
       "fit_score": 14,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "07a8cf0a8b5cc264",
@@ -8090,7 +9776,9 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-19",
-      "flags": []
+      "flags": [],
+      "salary_min": 28000,
+      "salary_max": 40000
     },
     {
       "id": "c67774b842a58e11",
@@ -8110,6 +9798,65 @@
       ],
       "fit_score": 25,
       "closing_iso": "2027-01-19",
+      "flags": [],
+      "salary_min": 30000,
+      "salary_max": 38000
+    },
+    {
+      "id": "7724c2dd3e1df128",
+      "title": "Senior Human Factors Researcher, 3D Anthropometry",
+      "organisation": "Oura",
+      "location": "Hybrid - San Francisco, California",
+      "country": "",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/oura/jobs/4509399009",
+      "date_posted": "2026-12-08",
+      "closing_date": "",
+      "type": "",
+      "description": "<div class=\"content-intro\"><p>Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles.</p> <p>Empowering the world starts with living <a href=\"https://ouraring....",
+      "categories": [
+        "industry_applied"
+      ],
+      "fit_score": 12,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "b535eac3dd983475",
+      "title": "Senior Data Scientist, Customer Value Forecasting",
+      "organisation": "HelloFresh",
+      "location": "Toronto, Ontario, Canada",
+      "country": "Canada",
+      "source": "Greenhouse",
+      "url": "https://careers.hellofresh.com/global/en/job/8324491?gh_jid=8324491",
+      "date_posted": "2026-12-08",
+      "closing_date": "",
+      "type": "",
+      "description": "<p><strong>S'more about the team</strong></p> <p>We are hiring a Senior Data Scientist in our Customer Value Forecasting Squad inside the Customer Value Optimization Tribe to help build scalable machine learning models and predictive frameworks that drive value forecasting products at HelloFresh. As a Senior Data Scientist, your work will be pivotal in enabling our team to derive actionable insights, develop production-grade predictive models, and advance our customer valuation capabilities. Add...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
+      "flags": []
+    },
+    {
+      "id": "8848300a7822f019",
+      "title": "Staff Machine Learning Product Engineer, AdTech",
+      "organisation": "HelloFresh",
+      "location": "Toronto, Ontario, Canada",
+      "country": "Canada",
+      "source": "Greenhouse",
+      "url": "https://careers.hellofresh.com/global/en/job/8265299?gh_jid=8265299",
+      "date_posted": "2026-12-08",
+      "closing_date": "",
+      "type": "",
+      "description": "<p><strong>S'more about the team</strong></p> <p>The Growth Tech Alliance's goal is to enable HelloFresh to drive smarter marketing through AI-powered automation, intelligent systems, and advanced optimization. We've pioneered cutting-edge approaches to programmatic campaign optimization using state-of-the-art AI/ML technologies and are now scaling these capabilities across our global marketing operations. Our team’s key responsibilities include designing, building, maintaining autonomous decisi...",
+      "categories": [
+        "data_science"
+      ],
+      "fit_score": 10,
+      "closing_iso": null,
       "flags": []
     },
     {
@@ -13449,7 +15196,10 @@
       ],
       "fit_score": 10,
       "closing_iso": null,
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "1296702d39cb327c",
@@ -13469,7 +15219,10 @@
       ],
       "fit_score": 19,
       "closing_iso": "2027-01-07",
-      "flags": []
+      "flags": [],
+      "salary_text": "",
+      "salary_min": null,
+      "salary_max": null
     },
     {
       "id": "df30fbf67272481f",
@@ -14551,7 +16304,10 @@
       ],
       "fit_score": 20,
       "closing_iso": null,
-      "flags": [],
+      "flags": [
+        "HCPC registration",
+        "Professional registration"
+      ],
       "salary_min": null,
       "salary_max": null
     },
@@ -15249,5 +17005,5 @@
       "salary_max": null
     }
   ],
-  "last_updated": "2026-12-12T00:08:17.089133Z"
+  "last_updated": "2026-12-12T22:57:38.183620Z"
 }
