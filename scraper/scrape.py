@@ -1784,7 +1784,7 @@ def scrape_lever() -> list:
                     created = item.get("createdAt")
                     if created:
                         try:
-                            date_str = datetime.datetime.utcfromtimestamp(created / 1000).date().isoformat()
+                            date_str = datetime.datetime.fromtimestamp(created / 1000, datetime.timezone.utc).date().isoformat()
                         except Exception:
                             date_str = datetime.date.today().isoformat()
                     else:
@@ -2348,9 +2348,7 @@ def scrape_indeed() -> list:
                     pub = item.get("pubDate")
                     if isinstance(pub, (int, float)):
                         try:
-                            date_str = datetime.datetime.utcfromtimestamp(
-                                pub / 1000
-                            ).date().isoformat()
+                            date_str = datetime.datetime.fromtimestamp(pub / 1000, datetime.timezone.utc).date().isoformat()
                         except Exception:
                             date_str = datetime.date.today().isoformat()
                     else:
