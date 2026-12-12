@@ -1,8 +1,8 @@
-const CACHE_NAME = 'consultation-v1';
+const CACHE_NAME = 'consultation-v2';
 const ASSETS = [
   './app.html',
   './manifest.json',
-  './assets/tailwind.cdn.js',
+  './assets/css/tailwind.css',
   'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap'
 ];
 
