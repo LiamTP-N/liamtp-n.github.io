@@ -179,7 +179,8 @@
         { id: 'media', label: 'Media', href: '/media.html' },
         { id: 'cv', label: 'CV', href: '/cv.html' },
         { id: 'jobs', label: 'Jobs', href: '/jobs.html' },
-        { id: 'live-research', label: 'Research', href: '/live-research.html' },
+        // Hidden 12 Dec 2026 (feed and form broken): see the note at the top of live-research.html to bring it back.
+        // { id: 'live-research', label: 'Research', href: '/live-research.html' },
         // The Older Adult Strength Resource is its own GitLab project, served at this path on the same domain.
         { id: 'strength', label: '<em>"Just Enough"</em>', href: '/older-adult-strength-resource/' },
     ];
@@ -257,6 +258,7 @@
     // for 10 minutes per tab.
     (function initLiveNav() {
         if (window.top !== window.self) return; // inside the hidden copy: do nothing
+        if (!document.querySelector('[data-live-nav]')) return; // no Research link in the menu (page hidden): load nothing
         var CACHE_KEY = 'liveResearchNav';
         var CACHE_MS = 10 * 60 * 1000;
 
