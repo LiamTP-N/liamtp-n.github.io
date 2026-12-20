@@ -90,7 +90,7 @@ function buildRow(p, nowMs, sinceMs) {
     });
 
     const start = R.programmeStartOf(ud);
-    const r = R.weeksAndAllowance(start, sessions, nowMs);
+    const r = R.weeksAndAllowance(start, sessions.filter(s => { const t = s && s.date ? new Date(s.date).getTime() : NaN; return !isFinite(t) || t <= nowMs; }), nowMs);
     const triggers = r.reviewTriggers
         .filter(x => TRIGGER_TYPES.indexOf(x.type) >= 0 && inPeriod(new Date(x.at).getTime()))
         .map(x => ({ type: x.type, at: new Date(x.at).toISOString(), programmeWeek: finiteOrNull(x.programmeWeek) }));

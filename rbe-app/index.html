@@ -3331,7 +3331,7 @@ return '';
             document.getElementById('assess-retry-btn').classList.add('hidden');
             speak(`Calibration complete. Your baseline depth is ${degSay(baseline)} degrees. Well done.`);
             calibrationAttempt = 0;
-            autoAdvance('assess', 'workout', 3500, () => cameraState === 'complete');
+            autoAdvance('assess', 'workout', 3500, () => !document.getElementById('assess-overlay-complete').classList.contains('hidden'));
             // S4: persisted at 1 dp. The standing angle is only saved when it was measured, so a
             // fallback value is never stored as if it were a measurement.
             if (window.saveBaseline) {
@@ -3943,7 +3943,6 @@ return '';
                         storePendingSession(window._pendingSessionData);
 
                         stopCamera();
-                        setTimeout(() => showQuestionnaire(window._pendingSessionData), 1800);
                     }
                 }
             } else if (isSquatting && kneeAngle <= SQUAT_EXIT_ANGLE) {
