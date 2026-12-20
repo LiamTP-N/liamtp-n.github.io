@@ -1,7 +1,7 @@
 // Cache versioning: bump CACHE_NAME whenever a shipping change must invalidate
 // old installs. fitness.html now uses network-first so users get fresh code
 // when online; everything else (manifest, fonts) stays cache-first for speed.
-const CACHE_NAME = 'fitness-v178-5b34a22';
+const CACHE_NAME = 'fitness-v178-e401783';
 const ASSETS = [
   './fitness.html',
   './manifest.json',
