@@ -194,7 +194,7 @@
         nav.innerHTML = `
         <div class="max-w-7xl mx-auto px-4">
             <div class="flex justify-between items-center">
-                <a href="/index.html" class="font-bold text-xl tracking-tight text-slate-100 hover:text-blue-400 transition">
+                <a href="/index.html"${page === 'index' ? ' aria-label="Home"' : ''} class="font-bold text-xl tracking-tight text-slate-100 hover:text-blue-400 transition">
                     ${page === 'index' ? '' : 'Dr. Liam T. Pearson-Noseworthy'}
                 </a>
                 <div class="hidden md:flex gap-6 text-sm font-medium text-slate-400 items-center">
@@ -403,9 +403,12 @@
         
         var overlay = document.createElement('div');
         overlay.id = 'site-search-overlay';
+        overlay.setAttribute('role', 'dialog');
+        overlay.setAttribute('aria-modal', 'true');
+        overlay.setAttribute('aria-label', 'Search site');
         overlay.innerHTML = `
             <div id="site-search-box">
-                <input type="text" id="site-search-input" placeholder="Search pages..." autocomplete="off" />
+                <input type="text" id="site-search-input" aria-label="Search site" placeholder="Search pages..." autocomplete="off" />
                 <div id="site-search-results"></div>
                 <div class="search-hint">Esc to close &middot; &uarr;&darr; to navigate &middot; Enter to open</div>
             </div>`;
@@ -491,7 +494,8 @@
             }
 
             resultsDiv.innerHTML = scored.map(function (s, i) {
-                return '<a href="' + s.item.url + '" class="search-result-item" data-idx="' + i + '">' +
+                var u = String(s.item.url || ''); if (!/^(\/|https?:|#)/.test(u)) u = '/' + u;   // root-relative, so it works from sub-folder pages too
+                return '<a href="' + escHtml(u) + '" class="search-result-item" data-idx="' + i + '">' +
                     '<div class="sr-title">' + escHtml(s.item.title) + '</div>' +
                     '<div class="sr-desc">' + escHtml(s.item.description) + '</div>' +
                     '</a>';

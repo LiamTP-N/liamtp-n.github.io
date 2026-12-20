@@ -35,6 +35,7 @@
         .source-workable    { background: #1a3a2a; color: #6ee7b7; }
         .source-orc         { background: #2a1f3a; color: #c4b5fd; }
         .source-cambridge   { background: #1f2a3a; color: #93c5fd; }
+        .source-uksport     { background: #3a1f1f; color: #fca5a5; }
         .country-badge { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; margin-left: 4px; }
         .country-uk     { background: #1e3050; color: #93c5fd; }
         .country-ca     { background: #2d1818; color: #fca5a5; }
@@ -106,6 +107,7 @@
                 <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-country="all">All</button>
                 <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="uk">UK</button>
                 <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="canada">Canada</button>
+                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="unknown">Unknown</button>
             </div>
 
             
@@ -128,6 +130,7 @@
                     <option value="HigherEdJobs">HigherEdJobs</option>
                     <option value="AcademicWork">AcademicWork.ca (CAUT)</option>
                     <option value="Bluesky">Bluesky</option>
+                    <option value="UK Sport">UK Sport</option>
                 </select>
                 <select id="minfit-filter" aria-label="Minimum fit score" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 bg-slate-800 text-slate-300 focus:outline-none focus:border-blue-500">
                     <option value="0">Any fit score</option>
@@ -327,7 +330,8 @@
         if (filter === 'all') return true;
         const c = (j.country || '').toLowerCase();
         if (filter === 'canada') return c === 'canada';
-        return c === 'uk' || c === '' || !j.country;
+        if (filter === 'unknown') return c === '';
+        return c === 'uk';
     }
 
     function deduplicateJobs(jobs) {
@@ -401,6 +405,7 @@
         if (l.includes('workable'))            return 'source-workable';
         if (l.includes('oracle') || l.includes('orc')) return 'source-orc';
         if (l.includes('cambridge'))           return 'source-cambridge';
+        if (l.includes('uk sport'))            return 'source-uksport';
         return '';
     }
 

@@ -41,7 +41,10 @@ def main(old_p, new_p, out_p):
     for j in new:
         c = j.get("closing_iso")
         if c and (j.get("fit_score") or 0) >= DIGEST_MIN_FIT:
-            days = (datetime.date.fromisoformat(c) - today).days
+            try:
+                days = (datetime.date.fromisoformat(c) - today).days
+            except ValueError:
+                continue  # malformed closing_iso: skip it, do not abort the digest
             if 0 <= days <= 3:
                 closing.append(j)
     fresh.sort(key=lambda j: -(j.get("fit_score") or 0))

@@ -928,7 +928,7 @@ def passes_filter(job: dict) -> bool:
 def load_existing() -> dict:
     if OUTPUT_FILE.exists():
         try:
-            return json.loads(OUTPUT_FILE.read_text())
+            return json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
         except Exception:
             pass
     return {"last_updated": None, "jobs": []}
@@ -936,7 +936,7 @@ def load_existing() -> dict:
 
 def save(data: dict):
     data["last_updated"] = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z"
-    OUTPUT_FILE.write_text(json.dumps(data, indent=2, ensure_ascii=False))
+    OUTPUT_FILE.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Saved {len(data['jobs'])} jobs to {OUTPUT_FILE}")
 
 
@@ -1550,7 +1550,7 @@ def scrape_adzuna(country_code: str, country_label: str) -> list:
                     # estimated it rather than the employer stating it, and an
                     # estimate is not an advertised salary, so it is dropped.
                     salary_text = ""
-                    if country_code == "uk" and str(item.get("salary_is_predicted", "")) != "1":
+                    if country_code == "gb" and str(item.get("salary_is_predicted", "")) != "1":
                         s_lo = item.get("salary_min")
                         s_hi = item.get("salary_max")
                         if s_lo or s_hi:
@@ -2732,6 +2732,9 @@ def main():
 
     print(f"\nTotal jobs: {len(all_jobs)} ({len(new_jobs)} new)")
     for j in all_jobs:
+        if "salary_min" not in j:  # jobs scraped this run: normalise the salary now, not on the next run
+            j.setdefault("salary_text", "")
+            attach_salary(j)
         if "closing_iso" not in j or "flags" not in j:
             enrich(j)
     check_full_adverts(all_jobs)  # Phase 9
