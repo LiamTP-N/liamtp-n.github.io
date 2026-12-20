@@ -490,7 +490,7 @@ async function showRewardModal(streak){
     const msg=document.getElementById('done-msg');
 
     bigNum.innerText=streak;
-    label.innerText=streak===1?'Day 1 done!':streak+'day streak!';
+    label.innerText=streak===1?'Day 1 done!':streak+' day streak!';
 
     const isDogDay=(streak%3===0);
     if(isDogDay){
