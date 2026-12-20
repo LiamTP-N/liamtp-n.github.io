@@ -349,7 +349,7 @@
                         <li>Each training session: the date, the number of reps, the knee angle of each rep, your target for the day, and whether you reached it.</li>
                         <li>Details about your device, so we can check the app works well on different phones and tablets: the type of device and browser, screen size, camera size and speed, and how fast the app ran.</li>
                         <li>Your answers after each session: how hard it felt (0 to 10), whether you had pain or discomfort, and how confident you felt. If you say you had pain, you can type where it was and what type. You can also type other comments. We keep whatever you type.</li>
-                        <li>Your food log: which meals you ticked as having protein, for each day.</li>
+                        <li>Only if you used the protein check in an earlier version of the app (removed in December 2026): which meals you ticked as having protein, for each day. The app no longer asks for this.</li>
                         <li>Anything you send with the Feedback button, including what you type.</li>
                         <li>The date you last answered the "Before you start" questions. If any answer was yes, we keep that fact and the date, but not which question it was.</li>
                     </ul>
@@ -363,7 +363,7 @@
                 <section>
                     <h3 class="text-lg font-bold text-white mb-2">Where your data goes</h3>
                     <ul class="list-disc pl-5 space-y-1.5">
-                        <li>You can start without an account. If you do, the sign-in service gives your phone an anonymous ID. If you give your email address, we send you a sign-in link by email, and you can use that link to sign in again. If you already have an account, you can still sign in with your email address and password. Your account, the details you gave on the start screen, baseline, training sessions, food log and the date of your "Before you start" answers are stored in Google Firebase, a Google cloud database, in London (UK).</li>
+                        <li>You can start without an account. If you do, the sign-in service gives your phone an anonymous ID. If you give your email address, we send you a sign-in link by email, and you can use that link to sign in again. If you already have an account, you can still sign in with your email address and password. Your account, the details you gave on the start screen, baseline, training sessions, any food log from the earlier protein check, and the date of your "Before you start" answers are stored in Google Firebase, a Google cloud database, in London (UK).</li>
                         <!-- Until the Firestore rules allow session_responses and feedback, those writes are refused, so the full answers and feedback go only to Apps Script. Update this item when the rules are published. -->
                         <li>When you send your answers after a session, or send feedback, the full answers go to a Google Apps Script web address set up for this app. <strong>This includes anything you typed about pain or discomfort, your other comments, your user ID, the phone or tablet you named, and your email address if you gave one.</strong> Your effort, pain (yes or no) and confidence answers are also saved with that session in Firebase. [TO CONFIRM: where the Apps Script copy is kept, for example in a Google Sheet, and who can open it.]</li>
                         <li>To load, the app fetches code and fonts from Google, jsDelivr and Tailwind CSS. These companies can see your device's internet address when that happens. They do not receive your answers.</li>
@@ -469,6 +469,9 @@
             </button>
             <p id="feedback-success" class="hidden text-center text-green-400 text-sm font-bold mt-3">
                 &#10003; Thank you. Your feedback has been saved.
+            </p>
+            <p id="feedback-failed" class="hidden text-center text-amber-300 text-sm font-bold mt-3" role="alert">
+                Sorry, your feedback couldn't be saved. Please check your connection and press Send again.
             </p>
         </div>
     </div>
@@ -2046,7 +2049,11 @@
         // timer runs; the camera stops if the app goes into the background; larger small print; the
         // welcome, feedback and questions dialogs are keyboard and screen-reader friendly; home-screen
         // icon. Nothing measured, stored or computed changed.
-        const APP_VERSION = 'v0.13.8-alpha'; // 9 Dec 2026: screen kept on, camera stops in background, accessibility
+        // v0.13.9-alpha (20 Dec 2026): wording and failure handling only. The privacy notice says the food
+        // log exists only for people who used the removed protein check; feedback that can't be saved says
+        // so instead of "saved"; a tracker that hasn't started after 90 s stops with a try-again message.
+        // Nothing measured, stored or computed changed.
+        const APP_VERSION = 'v0.13.9-alpha'; // 20 Dec 2026: privacy wording, honest feedback save, tracker start timeout
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
@@ -3120,6 +3127,16 @@ return '';
                 }
                 sendFrame();
 
+                // 20 Dec 2026: if the tracker's files stall on the way down, pose.send never
+                // returns and "Starting the movement tracker" stayed forever. The first load can
+                // take up to a minute (the on-screen text says so), so give up after 90 s.
+                setTimeout(() => {
+                    if (myGen !== cameraGen || firstResultSeen || currentMode === 'none' || cameraState === 'off') return;
+                    stopAllCameras();
+                    showStartMessage(mode, 'The movement tracker did not start. Check your internet connection, then press Start to try again.');
+                    speak('The movement tracker did not start. Please check your internet connection and try again.');
+                }, 90000);
+
             } catch (err) {
                 if (myGen !== cameraGen) return;
                 console.error('Camera start failed:', err);
@@ -3999,6 +4016,7 @@ return '';
             const txt = document.getElementById('feedback-text');
             if (txt) txt.value = '';
             document.getElementById('feedback-success')?.classList.add('hidden');
+            document.getElementById('feedback-failed')?.classList.add('hidden');
             document.getElementById('feedback-submit-btn').disabled = true;
             showDialog('feedback-modal', window.closeFeedbackModal, 'feedback-title');
         };
@@ -4051,10 +4069,17 @@ return '';
             
             // v0.10: wait at most 4 s for the server, so this screen cannot hang offline; the
             // offline cache still sends the report when the connection returns.
+            // 20 Dec 2026: a write that is refused (or a database module that can't load) no longer
+            // says "saved". Still waiting after 4 s means it is queued offline, which is saved.
             const write = import("https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js")
                 .then(({ collection, addDoc }) => addDoc(collection(window.firebaseDb, 'feedback'), payload))
-                .catch(e => console.warn('Firestore feedback write failed:', e));
-            await Promise.race([write, new Promise(r => setTimeout(r, 4000))]);
+                .then(() => true, e => { console.warn('Firestore feedback write failed:', e); return false; });
+            const saved = await Promise.race([write, new Promise(r => setTimeout(() => r(true), 4000))]);
+            if (!saved) {
+                if (btn) btn.disabled = false;
+                document.getElementById('feedback-failed')?.classList.remove('hidden');
+                return;
+            }
 
             
             if (APPS_SCRIPT_URL) {
@@ -4071,6 +4096,7 @@ return '';
             }
 
             
+            document.getElementById('feedback-failed')?.classList.add('hidden');
             document.getElementById('feedback-success')?.classList.remove('hidden');
             setTimeout(() => closeFeedbackModal(), 2000);
         };
