@@ -328,6 +328,8 @@ function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms||50);}catch(e)
 // =====================================================================
 // RENDER
 // =====================================================================
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
 function renderExerciseCard(e,label){
     const c=document.createElement('div');
     c.className='exercise-card flex flex-col';
@@ -336,9 +338,9 @@ function renderExerciseCard(e,label){
     row.innerHTML=`
         <div class="rehab-card-num"><span class="font-mono">${label}</span></div>
         <div class="flex-1 min-w-0">
-            <span class="rehab-card-name block">${e.name}</span>
-            <span class="rehab-card-muscle block">${e.muscle}</span>
-            <span class="rehab-card-dose block">${e.dose}</span>
+            <span class="rehab-card-name block">${esc(e.name)}</span>
+            <span class="rehab-card-muscle block">${esc(e.muscle)}</span>
+            <span class="rehab-card-dose block">${esc(e.dose)}</span>
         </div>
         ${e.mw?`<a href="https://musclewiki.com/exercise/${e.mw}?model=f" target="_blank" rel="noopener" class="rehab-card-mw-btn" title="Watch on MuscleWiki" onclick="event.stopPropagation()">&#9654;</a>`:''}
         <button class="rehab-card-info-btn" title="How to do this">?</button>
