@@ -500,9 +500,15 @@ async function showRewardModal(streak){
         try{
             const r=await fetch('https://dog.ceo/api/breeds/image/random');
             const data=await r.json();
-            if(data.status==='success'){
-                dogWrap.innerHTML=`<img src="${data.message}" alt="A good dog" class="done-dog">`;
+            if(data.status==='success'&&typeof data.message==='string'&&data.message.startsWith('https://images.dog.ceo/')){
+                const img=document.createElement('img');
+                img.src=data.message;
+                img.alt='A good dog';
+                img.className='done-dog';
+                dogWrap.replaceChildren(img);
                 msg.innerText=`${streak} days in a row — you earned this good dog. 🐾`;
+            }else{
+                throw new Error('Unexpected dog image URL');
             }
         }catch(e){
             dogWrap.innerHTML='<div style="font-size:48px;margin-bottom:16px;">🐶</div>';
