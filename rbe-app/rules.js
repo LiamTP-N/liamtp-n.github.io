@@ -20,7 +20,8 @@ const PROGRESSION = {
     easeStep: 5,          // points it rises for each painful DAY (v0.13; before, each painful session)
     missedStep: 2,        // points it rises per missed week, from the second in a row
     borgHold: 7,          // Borg CR-10 of 7 ("very strong") or more: hold
-    confidenceHold: 2     // confidence of 2 ("unlikely") or less out of 5: hold
+    confidenceHold: 2,    // confidence of 2 ("unlikely") or less out of 5: hold
+    programmeWeeks: 16    // v0.13.10 (Liam, 21 Dec 2026): the programme ends after 16 weeks even if the allowance is above 0
 };
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -181,9 +182,11 @@ function weeksAndAllowance(baselineDate, sessions, now) {
     // end-of-programme review is flagged. At 0 the target is the day's baseline (see
     // calculateDailyTarget: buffer 0), so it already holds there. The flag stays raised
     // even if later pain lifts the allowance again.
+    // v0.13.10 (Liam, 21 Dec 2026): it is also flagged when week 16 (programmeWeeks) is completed
+    // with the allowance still above 0, so the programme's 16-week limit always ends in a review.
     let endOfProgramme = null;
     const noteEnd = k => {
-        if (!endOfProgramme && allowance === 0) {
+        if (!endOfProgramme && (allowance === 0 || k + 1 >= PROGRESSION.programmeWeeks)) {
             endOfProgramme = { programmeWeek: k + 2, at: new Date(start + (k + 1) * WEEK_MS).toISOString() };
         }
     };
