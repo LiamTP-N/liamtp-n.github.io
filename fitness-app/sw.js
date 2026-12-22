@@ -1,7 +1,7 @@
 // Cache versioning: bump CACHE_NAME whenever a shipping change must invalidate
 // old installs. fitness.html now uses network-first so users get fresh code
 // when online; everything else (manifest, fonts) stays cache-first for speed.
-const CACHE_NAME = 'fitness-v178-ec1b0af';
+const CACHE_NAME = 'fitness-v179-e809af6';
 const ASSETS = [
   './fitness.html',
   './manifest.json',
@@ -12,7 +12,12 @@ const ASSETS = [
   'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js',
   // The favicon, written out as a file by the deploy build (27 Sep 2026; it was the same PNG
   // inlined twice in fitness.html). Absent in a local preview, where the precache just skips it.
-  './icon.png'
+  './icon.png',
+  // The Firebase SDK the page imports, so a new cache has it before the next online launch: the
+  // sign-in gate only hides once these load. Same versions as the imports in fitness.html.
+  'https://www.gstatic.com/firebasejs/10.13.2/firebase-app.js',
+  'https://www.gstatic.com/firebasejs/10.13.2/firebase-auth.js',
+  'https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js'
 ];
 // Tailwind is compiled at deploy time and inlined into fitness.html (27 Sep 2026), so it now
 // arrives with the app shell. The Play CDN script, and the no-cors precache it needed, are gone.
@@ -25,8 +30,13 @@ const CACHEABLE_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'www.gstat
 self.addEventListener('install', e => {
   e.waitUntil(
     caches.open(CACHE_NAME)
+      // The app itself is required: if it can't be fetched, the install fails and the old worker
+      // and its cache stay. 'reload' skips the HTTP cache so an old copy can't be stored.
+      // Everything else is optional.
       .then(cache => Promise.all(
-        ASSETS.map(url => cache.add(url).catch(err => console.warn('SW cache skip:', url, err)))
+        ASSETS.map(url => url === './fitness.html'
+          ? cache.add(new Request(url, { cache: 'reload' }))
+          : cache.add(url).catch(err => console.warn('SW cache skip:', url, err)))
       ))
       .then(() => self.skipWaiting())
   );
@@ -67,7 +77,12 @@ self.addEventListener('fetch', e => {
       Promise.race([
         net,
         new Promise((_, reject) => setTimeout(() => reject(new Error('net-timeout')), 3000))
-      ]).catch(() => caches.match(e.request).then(cached => cached || net))
+      ])
+        // A 404 or 5xx also falls back to the cached copy. Redirects pass through untouched.
+        .then(response => response.ok || response.type === 'opaqueredirect'
+          ? response
+          : caches.match(e.request).then(cached => cached || response))
+        .catch(() => caches.match(e.request).then(cached => cached || net))
     );
     return;
   }
