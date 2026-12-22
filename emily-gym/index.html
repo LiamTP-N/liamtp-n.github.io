@@ -48,8 +48,11 @@
         .day-btn .day-sub{font-size:12px;color:#94a3b8;margin-top:2px;}
         .day-btn:active .day-title{color:var(--band-teal);}
 
+        /* Home and cardio: keep clear of the status bar in Home Screen mode. */
+        #main-wrap.p-4{padding-top:max(1rem, env(safe-area-inset-top));}
+
         /* ---- WORKOUT SCREEN ---- */
-        #gym-workout-screen{height:100vh;height:100dvh;padding:1.5dvh 0.75rem calc(2dvh + env(safe-area-inset-bottom));overflow:hidden;display:flex;flex-direction:column;gap:clamp(4px,0.8dvh,8px);}
+        #gym-workout-screen{height:100vh;height:100dvh;padding:max(1.5dvh, env(safe-area-inset-top)) 0.75rem calc(2dvh + env(safe-area-inset-bottom));overflow:hidden;display:flex;flex-direction:column;gap:clamp(4px,0.8dvh,8px);}
         .gym-header p{font-size:clamp(9px,1.3dvh,12px);}
         .gym-header h1{font-size:clamp(1rem,2.5dvh,1.5rem);}
 
@@ -161,6 +164,7 @@
             position:fixed;inset:0;z-index:100;
             background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);
             display:flex;align-items:center;justify-content:center;padding:24px;
+            padding-top:max(24px, env(safe-area-inset-top));
         }
         .done-card{
             background:linear-gradient(160deg,rgba(15,23,42,0.98),rgba(5,10,20,0.98));
@@ -436,6 +440,11 @@ const CARDIO_CIRCUITS=[
 // =====================================================================
 // STREAK LOGIC (localStorage, calendar-day based)
 // =====================================================================
+// Storage can be blocked (for example Safari "Block All Cookies"): keep working in memory.
+const memStore={};
+function lsGet(k){try{return localStorage.getItem(k);}catch(e){return k in memStore?memStore[k]:null;}}
+function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){memStore[k]=String(v);}}
+
 const LS_STREAK='eg_streak';
 const LS_LAST='eg_last_workout';
 
@@ -443,8 +452,8 @@ function getTodayKey(){
     const d=new Date();
     return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 }
-function getStreak(){return parseInt(localStorage.getItem(LS_STREAK)||'0',10);}
-function getLastKey(){return localStorage.getItem(LS_LAST)||'';}
+function getStreak(){return parseInt(lsGet(LS_STREAK)||'0',10);}
+function getLastKey(){return lsGet(LS_LAST)||'';}
 
 function logWorkout(){
     const today=getTodayKey();
@@ -454,8 +463,8 @@ function logWorkout(){
     const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
     const yKey=`${yesterday.getFullYear()}-${String(yesterday.getMonth()+1).padStart(2,'0')}-${String(yesterday.getDate()).padStart(2,'0')}`;
     streak=(last===yKey)?streak+1:1;
-    localStorage.setItem(LS_STREAK,streak);
-    localStorage.setItem(LS_LAST,today);
+    lsSet(LS_STREAK,streak);
+    lsSet(LS_LAST,today);
     return streak;
 }
 
@@ -535,7 +544,7 @@ document.getElementById('done-close-btn').onclick=()=>{
 let audioCtx=null,masterGain=null;
 function initAudio(){
     if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();
-    if(audioCtx.state==='suspended')audioCtx.resume();
+    if(audioCtx.state!=='running')audioCtx.resume();   // 'suspended', or 'interrupted' on iOS
     if(!masterGain){masterGain=audioCtx.createGain();masterGain.gain.value=3.0;masterGain.connect(audioCtx.destination);}
 }
 function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms||50);}catch(e){}}
@@ -561,6 +570,7 @@ function showScreen(name){
     const wrap=document.getElementById('main-wrap');
     if(name==='workout'){wrap.classList.remove('p-4','min-h-screen','justify-center');wrap.classList.add('p-0');}
     else{wrap.classList.remove('p-0');wrap.classList.add('p-4','min-h-screen','justify-center');}
+    if(name==='home')refreshDay();
 }
 
 // =====================================================================
@@ -697,7 +707,32 @@ document.querySelectorAll('.gym-rest-pick').forEach(b=>{
     };
 });
 
+// Keep the screen on while the rest timer counts down, so the bell rings on time.
+let wakeLock=null,wakeLockPending=false;
+async function syncWakeLock(){
+    if(!('wakeLock' in navigator))return;
+    const wanted=()=>gymRestRunning&&!gymRestPaused;
+    if(!wanted()){
+        if(wakeLock){const l=wakeLock;wakeLock=null;l.release().catch(()=>{});}
+        return;
+    }
+    if(wakeLock||wakeLockPending||document.visibilityState!=='visible')return;
+    wakeLockPending=true;
+    try{
+        const l=await navigator.wakeLock.request('screen');
+        if(!wanted())l.release().catch(()=>{});
+        else{wakeLock=l;l.addEventListener('release',()=>{if(wakeLock===l)wakeLock=null;});}
+    }catch(e){}   // refused (for example battery saver): the screen may sleep, as before
+    finally{wakeLockPending=false;}
+}
+document.addEventListener('visibilitychange',()=>{
+    if(document.visibilityState!=='visible')return;
+    if(audioCtx&&gymRestRunning&&audioCtx.state!=='running')audioCtx.resume().catch(()=>{});
+    syncWakeLock();
+});
+
 function updateGymRestButtons(){
+    syncWakeLock();
     btnGymRestStart.classList.toggle('hidden',gymRestRunning);
     btnGymRestPause.classList.toggle('hidden',!gymRestRunning);
     btnGymRestReset.classList.toggle('hidden',!gymRestRunning);
@@ -823,7 +858,7 @@ const LS_NUTR='eg_nutrition';
 function getNutritionState(){
     const today=getTodayKey();
     try{
-        const raw=localStorage.getItem(LS_NUTR);
+        const raw=lsGet(LS_NUTR);
         if(!raw)return{date:'',protein:false,supps:false};
         const parsed=JSON.parse(raw);
         // Auto-reset if it's a new day
@@ -834,7 +869,7 @@ function getNutritionState(){
 
 function saveNutritionState(state){
     state.date=getTodayKey();
-    localStorage.setItem(LS_NUTR,JSON.stringify(state));
+    lsSet(LS_NUTR,JSON.stringify(state));
 }
 
 function renderNutrition(){
@@ -856,6 +891,20 @@ window.toggleNutrition=function(key){
     haptic(30);
     renderNutrition();
 };
+
+// =====================================================================
+// NEW DAY (app resumed from memory)
+// =====================================================================
+// Only the home screen holds dated state, so it is redrawn there: at once if it
+// is showing, otherwise when the person goes back to it.
+let shownDay=getTodayKey();
+function refreshDay(){
+    if(getTodayKey()===shownDay||document.getElementById('home-screen').classList.contains('hidden'))return;
+    shownDay=getTodayKey();
+    updateStreakDisplay();
+    renderNutrition();
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshDay();});
 
 // =====================================================================
 // INIT
