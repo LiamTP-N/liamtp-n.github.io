@@ -35,7 +35,7 @@
         .streak-badge .streak-num{font-family:'Space Mono',monospace;font-size:17px;color:#38bdf8;}
 
         /* ---- WORKOUT SCREEN ---- */
-        #rehab-screen{height:100vh;height:100dvh;padding:1.5dvh 0.75rem calc(2dvh + env(safe-area-inset-bottom));overflow:hidden;display:flex;flex-direction:column;gap:clamp(4px,0.8dvh,8px);}
+        #rehab-screen{height:100vh;height:100dvh;padding:max(1.5dvh, env(safe-area-inset-top)) 0.75rem calc(2dvh + env(safe-area-inset-bottom));overflow:hidden;display:flex;flex-direction:column;gap:clamp(4px,0.8dvh,8px);}
         .rehab-header p{font-size:clamp(9px,1.3dvh,12px);}
         .rehab-header h1{font-size:clamp(1rem,2.5dvh,1.5rem);}
 
@@ -108,6 +108,7 @@
             position:fixed;inset:0;z-index:100;
             background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);
             display:flex;align-items:center;justify-content:center;padding:24px;
+            padding-top:max(24px, env(safe-area-inset-top));
         }
         .done-card{
             background:linear-gradient(160deg,rgba(15,23,42,0.98),rgba(5,10,20,0.98));
@@ -199,6 +200,11 @@ const EXERCISES=[
 // DAILY SELECTION - deterministic per calendar day
 // Same 5 all day; new 5 tomorrow. Manual reshuffle adds a salt offset.
 // =====================================================================
+// Storage can be blocked (for example Safari "Block All Cookies"): keep working in memory.
+const memStore={};
+function lsGet(k){try{return localStorage.getItem(k);}catch(e){return k in memStore?memStore[k]:null;}}
+function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){memStore[k]=String(v);}}
+
 const LS_SALT='tsr_shuffle_salt';   // per-day manual reshuffle counter
 const LS_SALT_DATE='tsr_salt_date';
 
@@ -237,18 +243,18 @@ function seededShuffle(arr,seed){
 
 function getSalt(){
     const today=getTodayKey();
-    if(localStorage.getItem(LS_SALT_DATE)!==today){
-        localStorage.setItem(LS_SALT_DATE,today);
-        localStorage.setItem(LS_SALT,'0');
+    if(lsGet(LS_SALT_DATE)!==today){
+        lsSet(LS_SALT_DATE,today);
+        lsSet(LS_SALT,'0');
         return 0;
     }
-    return parseInt(localStorage.getItem(LS_SALT)||'0',10);
+    return parseInt(lsGet(LS_SALT)||'0',10);
 }
 function bumpSalt(){
     const today=getTodayKey();
     const next=getSalt()+1;
-    localStorage.setItem(LS_SALT_DATE,today);
-    localStorage.setItem(LS_SALT,String(next));
+    lsSet(LS_SALT_DATE,today);
+    lsSet(LS_SALT,String(next));
     return next;
 }
 
@@ -263,8 +269,8 @@ function pickTodaysFive(){
 const LS_STREAK='tsr_streak';
 const LS_LAST='tsr_last_workout';
 
-function getStreak(){return parseInt(localStorage.getItem(LS_STREAK)||'0',10);}
-function getLastKey(){return localStorage.getItem(LS_LAST)||'';}
+function getStreak(){return parseInt(lsGet(LS_STREAK)||'0',10);}
+function getLastKey(){return lsGet(LS_LAST)||'';}
 
 function logWorkout(){
     const today=getTodayKey();
@@ -274,8 +280,8 @@ function logWorkout(){
     const yesterday=new Date();yesterday.setDate(yesterday.getDate()-1);
     const yKey=`${yesterday.getFullYear()}-${String(yesterday.getMonth()+1).padStart(2,'0')}-${String(yesterday.getDate()).padStart(2,'0')}`;
     streak=(last===yKey)?streak+1:1;
-    localStorage.setItem(LS_STREAK,streak);
-    localStorage.setItem(LS_LAST,today);
+    lsSet(LS_STREAK,streak);
+    lsSet(LS_LAST,today);
     return streak;
 }
 
@@ -318,6 +324,7 @@ function showRewardModal(streak){
 document.getElementById('done-close-btn').onclick=()=>{
     document.getElementById('done-modal').classList.add('hidden');
     updateStreakDisplay();
+    refreshDay();
 };
 
 // =====================================================================
@@ -329,6 +336,8 @@ function haptic(ms){try{if(navigator.vibrate)navigator.vibrate(ms||50);}catch(e)
 // RENDER
 // =====================================================================
 function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+let lastTick=0;   // time of the last card tap; 0 once Done is pressed
 
 function renderExerciseCard(e,label){
     const c=document.createElement('div');
@@ -358,6 +367,7 @@ function renderExerciseCard(e,label){
     row.onclick=(ev)=>{
         if(ev.target.closest('.rehab-card-info-btn')||ev.target.closest('.rehab-card-mw-btn'))return;
         c.classList.toggle('done');haptic(30);
+        lastTick=Date.now();
     };
     return c;
 }
@@ -382,8 +392,24 @@ document.getElementById('btn-rehab-shuffle').onclick=()=>{
 document.getElementById('btn-rehab-done').onclick=()=>{
     haptic([100,50,100]);
     const streak=logWorkout();
+    lastTick=0;
     showRewardModal(streak);
 };
+
+// =====================================================================
+// NEW DAY (app resumed from memory)
+// =====================================================================
+// A workout in progress (a card ticked in the last hour, Done not yet pressed)
+// is never reshuffled; the new day is picked up once it ends.
+let shownDay=getTodayKey();
+function refreshDay(){
+    if(getTodayKey()===shownDay)return;
+    if(Date.now()-lastTick<3600000&&document.querySelector('#rehab-exercise-list .exercise-card.done'))return;
+    shownDay=getTodayKey();
+    updateStreakDisplay();
+    renderToday();
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refreshDay();});
 
 // =====================================================================
 // INIT
