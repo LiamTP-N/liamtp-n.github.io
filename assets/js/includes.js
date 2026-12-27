@@ -43,6 +43,7 @@
             50% { text-shadow: 0 0 14px rgba(250, 204, 21, 0.9), 0 0 28px rgba(250, 204, 21, 0.5), 0 0 40px rgba(250, 204, 21, 0.2); opacity: 0.88; }
         }
         .just-enough-glow { color: #fde68a; font-weight: 700; animation: justEnoughGlow 2.8s ease-in-out infinite; }
+        @media (prefers-reduced-motion: reduce) { .just-enough-glow { animation: none; } }
 
         
         #back-to-top {
@@ -154,7 +155,7 @@
         .search-hint {
             padding: 0.5rem 1rem 0.75rem;
             text-align: center;
-            color: #475569;
+            color: #94a3b8;
             font-size: 0.75rem;
             border-top: 1px solid #334155;
         }
