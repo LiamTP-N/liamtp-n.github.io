@@ -2544,7 +2544,7 @@
 
         function clearSpeech() {
             speechQueue.length = 0;
-            window.speechSynthesis.cancel();
+            if ('speechSynthesis' in window) window.speechSynthesis.cancel();
             isSpeaking = false;
         }
 
@@ -4244,7 +4244,7 @@ return '';
             // until it can be sent, and the screen no longer waits for the server.
             import("https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js")
                 .then(({ collection, addDoc }) => addDoc(collection(window.firebaseDb, 'session_responses'), payload))
-                .catch(e => console.warn('Firestore session_responses write failed:', e));
+                .catch(e => { console.warn('Firestore session_responses write failed:', e); document.getElementById('save-banner')?.classList.remove('hidden'); });
 
             if (APPS_SCRIPT_URL) {
                 try {
@@ -4253,7 +4253,7 @@ return '';
                         mode: 'no-cors',
                         headers: { 'Content-Type': 'application/json' },
                         body: JSON.stringify(payload)
-                    });
+                    }).catch(e => console.warn('Apps Script POST failed:', e));
                 } catch (e) {
                     console.warn('Apps Script POST failed:', e);
                 }
