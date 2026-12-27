@@ -108,7 +108,7 @@
 
         /* ---- EXERCISE CARD ---- */
         .exercise-card{
-            animation:slideIn 0.3s ease forwards;opacity:0;
+            animation:slideIn 0.3s ease backwards;
             padding:clamp(5px,0.8dvh,10px) clamp(6px,1vw,10px);
             gap:clamp(4px,0.8vw,10px);border-radius:clamp(6px,1dvh,12px);
             cursor:pointer;flex-shrink:0;
@@ -475,7 +475,9 @@ function updateStreakDisplay(){
     const el=document.getElementById('streak-display');
     const numEl=document.getElementById('streak-num');
     const labelEl=document.getElementById('streak-label');
-    if(streak>0){
+    const y=new Date();y.setDate(y.getDate()-1);
+    const yKey=`${y.getFullYear()}-${String(y.getMonth()+1).padStart(2,'0')}-${String(y.getDate()).padStart(2,'0')}`;
+    if(streak>0&&(last===today||last===yKey)){
         el.classList.remove('hidden');
         el.style.display='flex';
         numEl.innerText=streak;
@@ -676,9 +678,13 @@ document.querySelectorAll('.day-btn[data-day]').forEach(b=>{
     };
 });
 
-document.getElementById('btn-gym-shuffle').onclick=()=>{if(currentGymDay)renderGymWorkout(currentGymDay);};
+document.getElementById('btn-gym-shuffle').onclick=()=>{
+    if(document.querySelector('.exercise-card.done')&&!confirm('Shuffle and clear your ticks?'))return;
+    if(currentGymDay)renderGymWorkout(currentGymDay);
+};
 document.getElementById('btn-gym-workout-back').onclick=()=>{clearGymRest();showScreen('home');};
 document.getElementById('btn-gym-done').onclick=async()=>{
+    clearGymRest();
     haptic([100,50,100]);
     const streak=logWorkout();
     await showRewardModal(streak);
