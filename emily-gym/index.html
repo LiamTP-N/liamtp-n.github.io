@@ -442,8 +442,14 @@ const CARDIO_CIRCUITS=[
 // =====================================================================
 // Storage can be blocked (for example Safari "Block All Cookies"): keep working in memory.
 const memStore={};
-function lsGet(k){try{return localStorage.getItem(k);}catch(e){return k in memStore?memStore[k]:null;}}
-function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){memStore[k]=String(v);}}
+function lsGet(k){
+    if(k in memStore)return memStore[k];
+    try{return localStorage.getItem(k);}catch(e){return null;}
+}
+function lsSet(k,v){
+    const s=String(v);
+    try{localStorage.setItem(k,s);delete memStore[k];}catch(e){memStore[k]=s;}
+}
 
 const LS_STREAK='eg_streak';
 const LS_LAST='eg_last_workout';
@@ -452,7 +458,7 @@ function getTodayKey(){
     const d=new Date();
     return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 }
-function getStreak(){return parseInt(lsGet(LS_STREAK)||'0',10);}
+function getStreak(){const n=parseInt(lsGet(LS_STREAK)||'0',10);return Number.isFinite(n)&&n>=0?n:0;}
 function getLastKey(){return lsGet(LS_LAST)||'';}
 
 function logWorkout(){
@@ -619,9 +625,79 @@ function pickExercises(day){
 
 function pickCore(){return shuffle([...CORE_EXERCISES]).slice(0,2);}
 
-function renderExerciseCard(e,label,isCore){
+const LS_WORKOUT='eg_daily_workouts';
+const WORKOUT_SCHEMA_VERSION=1;
+
+function loadWorkoutStore(){
+    const today=getTodayKey();
+    try{
+        const raw=lsGet(LS_WORKOUT);
+        if(!raw)return{v:WORKOUT_SCHEMA_VERSION,date:today,days:{}};
+        const parsed=JSON.parse(raw);
+        if(parsed&&typeof parsed==='object'&&parsed.v===WORKOUT_SCHEMA_VERSION&&parsed.date===today&&parsed.days&&typeof parsed.days==='object'&&!Array.isArray(parsed.days)){
+            return parsed;
+        }
+    }catch(e){}
+    return{v:WORKOUT_SCHEMA_VERSION,date:today,days:{}};
+}
+
+function saveWorkoutStore(store){
+    store.v=WORKOUT_SCHEMA_VERSION;
+    store.date=getTodayKey();
+    lsSet(LS_WORKOUT,JSON.stringify(store));
+}
+
+function resolveDayPlan(day,entry){
+    if(!entry||typeof entry!=='object'||!Array.isArray(entry.ex)||!Array.isArray(entry.core))return null;
+    const pool=EXERCISES[day]||[];
+    const exMap=new Map(pool.map(e=>[e.name,e]));
+    const coreMap=new Map(CORE_EXERCISES.map(e=>[e.name,e]));
+    const expectedEx=day==='fullbody'?7:5;
+    if(entry.ex.length!==expectedEx||entry.core.length!==2)return null;
+    const ex=[],seenEx=new Set();
+    for(const name of entry.ex){
+        if(typeof name!=='string'||seenEx.has(name)||!exMap.has(name))return null;
+        seenEx.add(name);ex.push(exMap.get(name));
+    }
+    const core=[],seenCore=new Set();
+    for(const name of entry.core){
+        if(typeof name!=='string'||seenCore.has(name)||!coreMap.has(name))return null;
+        seenCore.add(name);core.push(coreMap.get(name));
+    }
+    const validNames=new Set([...seenEx,...seenCore]);
+    const doneSet=new Set();
+    if(Array.isArray(entry.done)){
+        for(const name of entry.done){
+            if(typeof name==='string'&&validNames.has(name))doneSet.add(name);
+        }
+    }
+    return{ex,core,doneSet};
+}
+
+function getOrCreateDayPlan(day,forceFresh=false){
+    const store=loadWorkoutStore();
+    if(!forceFresh){
+        const saved=resolveDayPlan(day,store.days[day]);
+        if(saved)return saved;
+    }
+    const ex=pickExercises(day);
+    const core=pickCore();
+    const doneSet=new Set();
+    store.days[day]={ex:ex.map(e=>e.name),core:core.map(e=>e.name),done:[]};
+    saveWorkoutStore(store);
+    return{ex,core,doneSet};
+}
+
+function saveDayDone(day,doneSet){
+    const store=loadWorkoutStore();
+    if(!store.days[day])return;
+    store.days[day].done=[...doneSet];
+    saveWorkoutStore(store);
+}
+
+function renderExerciseCard(e,label,isCore,isDone,onToggle){
     const c=document.createElement('div');
-    c.className='exercise-card flex flex-col'+(isCore?' core-card':'');
+    c.className='exercise-card flex flex-col'+(isCore?' core-card':'')+(isDone?' done':'');
     const row=document.createElement('div');
     row.className='flex items-center gap-2';
     row.innerHTML=`
@@ -645,25 +721,29 @@ function renderExerciseCard(e,label,isCore){
     };
     row.onclick=(ev)=>{
         if(ev.target.closest('.gym-card-info-btn')||ev.target.closest('.gym-card-mw-btn'))return;
-        c.classList.toggle('done');haptic(30);
+        const done=c.classList.toggle('done');haptic(30);
+        if(onToggle)onToggle(e.name,done);
     };
     return c;
 }
 
-function renderGymWorkout(day){
+function renderGymWorkout(day,forceFresh=false){
     currentGymDay=day;
     const label=document.getElementById('gym-day-label');
     label.innerText=DAY_LABELS[day];
     label.style.color=DAY_COLORS[day];
-    const ex=pickExercises(day);
-    const core=pickCore();
+    const{ex,core,doneSet}=getOrCreateDayPlan(day,forceFresh);
     const all=[...ex,...core];
     const list=document.getElementById('gym-exercise-list');
     list.innerHTML='';
+    const onToggle=(name,done)=>{
+        if(done)doneSet.add(name);else doneSet.delete(name);
+        saveDayDone(day,doneSet);
+    };
     all.forEach((e,i)=>{
         const isCore=i>=ex.length;
         const lbl=isCore?'C'+(i-ex.length+1):(i+1);
-        const card=renderExerciseCard(e,lbl,isCore);
+        const card=renderExerciseCard(e,lbl,isCore,doneSet.has(e.name),onToggle);
         card.style.animationDelay=`${i*0.07}s`;
         list.appendChild(card);
     });
@@ -680,7 +760,7 @@ document.querySelectorAll('.day-btn[data-day]').forEach(b=>{
 
 document.getElementById('btn-gym-shuffle').onclick=()=>{
     if(document.querySelector('.exercise-card.done')&&!confirm('Shuffle and clear your ticks?'))return;
-    if(currentGymDay)renderGymWorkout(currentGymDay);
+    if(currentGymDay)renderGymWorkout(currentGymDay,true);
 };
 document.getElementById('btn-gym-workout-back').onclick=()=>{clearGymRest();showScreen('home');};
 document.getElementById('btn-gym-done').onclick=async()=>{
