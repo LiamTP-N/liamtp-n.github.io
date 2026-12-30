@@ -212,6 +212,11 @@
     
     
     
+    // Skip link for keyboard users, unless the page already has its own.
+    if (document.getElementById('main') && !document.querySelector('a[href="#main"]')) {
+        document.body.insertAdjacentHTML('afterbegin', '<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-blue-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to main content</a>');
+    }
+
     const nav = document.getElementById('main-nav');
     if (nav) {
         nav.className = 'fixed w-full z-50';  // look and scrolled state: assets/css/flow.css
@@ -357,7 +362,7 @@
                 <p class="text-slate-400 text-sm">Get in touch to discuss how I can help.</p>
             </div>
             <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-                <a href="mailto:LiamTPearson@gmail.com?subject=Website%20Query" class="flex items-center justify-center bg-blue-500 hover:bg-blue-600 text-white px-6 py-2.5 rounded-lg text-sm font-medium transition-all shadow-md hover:shadow-blue-500/20">
+                <a href="mailto:LiamTPearson@gmail.com?subject=Website%20Query" class="flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-2.5 rounded-lg text-sm font-medium transition-all shadow-md hover:shadow-blue-500/20">
                     Email Me
                     <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.8 5.2a2 2 0 002.4 0L21 8"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8V6a2 2 0 012-2h14a2 2 0 012 2v2"></path></svg>
                 </a>
@@ -372,10 +377,10 @@
             </div>
             <div class="pt-6 border-t border-slate-700/50">
                 <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
-                    <div class="flex flex-wrap justify-center sm:justify-start gap-x-5 gap-y-1 text-xs text-slate-500">
+                    <div class="flex flex-wrap justify-center sm:justify-start gap-x-5 gap-y-1 text-xs text-slate-400">
                         ${links.map(l => `<a href="${l.href}" class="hover:text-slate-300 transition-colors">${l.label}</a>`).join('\n                        ')}
                     </div>
-                    <div class="text-slate-500 text-xs">
+                    <div class="text-slate-400 text-xs">
                         &copy; ${year} Dr. Liam T. Pearson-Noseworthy. All rights reserved.
                     </div>
                 </div>

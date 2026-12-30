@@ -52,7 +52,7 @@
         .fit-score { font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 4px; display: inline-block; min-width: 36px; text-align: center; }
         .fit-high   { background: #064e3b; color: #6ee7b7; }
         .fit-med    { background: #1e3a5f; color: #93c5fd; }
-        .fit-low    { background: #374151; color: #9ca3af; }
+        .fit-low    { background: #374151; color: #d1d5db; }
         th.sortable { cursor: pointer; user-select: none; }
         th.sortable button { font: inherit; color: inherit; text-transform: inherit; letter-spacing: inherit; background: transparent; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 0.25rem; white-space: nowrap; }
         th.sortable:hover { color: #60a5fa; }
@@ -85,7 +85,7 @@
             <h1 class="text-3xl md:text-4xl font-extrabold text-slate-100 tracking-tight mb-2">
                 <span class="bg-gradient-to-r from-blue-500 to-cyan-500 text-transparent bg-clip-text">Job Tracker</span>
             </h1>
-            <p class="text-slate-400 text-sm mb-6">UK &amp; Canada &middot; broadened across sport science, biomechanics, data science, health tech, FE/HE teaching, research management, and lab technician roles &middot; scraped twice daily at 07:00 and 13:00 UTC. Showing roles posted in the last 10 days, newest first.</p>
+            <p class="text-slate-400 text-sm mb-6">UK &amp; Canada &middot; broadened across sport science, biomechanics, data science, health tech, FE/HE teaching, research management, and lab technician roles &middot; updated once a day. Showing roles posted in the last 10 days, newest first.</p>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-6">
                 <div class="bg-slate-800 border border-slate-700 rounded-lg p-4">
@@ -106,10 +106,10 @@
             
             <div class="flex flex-wrap gap-2 items-center mb-3">
                 <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold mr-1">Country:</span>
-                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-country="all">All</button>
-                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="uk">UK</button>
-                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="canada">Canada</button>
-                <button class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="unknown">Unknown</button>
+                <button type="button" aria-pressed="true" class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-country="all">All</button>
+                <button type="button" aria-pressed="false" class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="uk">UK</button>
+                <button type="button" aria-pressed="false" class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="canada">Canada</button>
+                <button type="button" aria-pressed="false" class="country-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-country="unknown">Unknown</button>
             </div>
 
             
@@ -161,22 +161,22 @@
             
             <div class="flex flex-wrap gap-2 items-center mb-2">
                 <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold mr-1">Category:</span>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-cat="all">All</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="academic_sport">Academic - Sport/Biomech</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="academic_adjacent">Academic - Adjacent</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="research_postdoc">Postdoc / Fellow</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="technician">Technician / RSE</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="data_science">Data / ML</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="health_tech">Health Tech</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="fe_he_teaching">FE/HE Teaching</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="research_mgmt">Research Mgmt</button>
-                <button class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="industry_applied">Industry / Applied</button>
+                <button type="button" aria-pressed="true" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition filter-active" data-cat="all">All</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="academic_sport">Academic - Sport/Biomech</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="academic_adjacent">Academic - Adjacent</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="research_postdoc">Postdoc / Fellow</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="technician">Technician / RSE</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="data_science">Data / ML</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="health_tech">Health Tech</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="fe_he_teaching">FE/HE Teaching</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="research_mgmt">Research Mgmt</button>
+                <button type="button" aria-pressed="false" class="cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-600 text-slate-300 hover:border-blue-500 hover:text-blue-400 transition" data-cat="industry_applied">Industry / Applied</button>
             </div>
             <p class="text-xs text-slate-400 mb-4">Fit score is weighted to past shortlists: sport and exercise lecturer posts rank highest. Default sort is newest first; tap Fit to sort by score.</p>
         </div>
     </header>
 
-    <main class="flex-1 px-4 py-6">
+    <main id="main" tabindex="-1" class="flex-1 px-4 py-6">
         <div class="max-w-6xl mx-auto">
             <div class="jobs-wrap overflow-x-auto rounded-lg border border-slate-700">
                 <table class="w-full text-sm">
@@ -271,9 +271,9 @@
 
     function closingHtml(j) {
         const d = daysToClose(j);
-        if (d === null) return '<span class="text-slate-500 text-xs">-</span>';
+        if (d === null) return '<span class="text-slate-400 text-xs">-</span>';
         const label = fmtDate(j.closing_iso);
-        if (d < 0) return `<span class="text-slate-500 text-xs line-through" title="Closed">${label}</span>`;
+        if (d < 0) return `<span class="text-slate-400 text-xs line-through" title="Closed">${label}</span>`;
         let cls = 'text-slate-400';
         if (d <= 3) cls = 'text-red-400 font-semibold';
         else if (d <= 7) cls = 'text-amber-400 font-semibold';
@@ -595,7 +595,7 @@
             const recent = allJobs.filter(j => isRecent(j.date_posted));
             if (!recent.length) {
                 document.getElementById('jobs-body').innerHTML =
-                    `<tr><td colspan="7" class="px-4 py-12 text-center text-slate-400 text-sm">No jobs in the last ${MAX_AGE_DAYS} days - check back after the next scrape (07:00 / 13:00 UTC).</td></tr>`;
+                    `<tr><td colspan="7" class="px-4 py-12 text-center text-slate-400 text-sm">No jobs in the last ${MAX_AGE_DAYS} days - check back after the next daily update.</td></tr>`;
             } else {
                 renderTable();
             }
@@ -653,7 +653,7 @@
 
     document.querySelectorAll('.country-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-            document.querySelectorAll('.country-btn').forEach(b => b.classList.remove('filter-active'));
+            document.querySelectorAll('.country-btn').forEach(b => { b.classList.remove('filter-active'); b.setAttribute('aria-pressed', b === btn); });
             btn.classList.add('filter-active');
             countryFilter = btn.dataset.country;
             visibleCount = PAGE_SIZE;
@@ -663,7 +663,7 @@
 
     document.querySelectorAll('.cat-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('filter-active'));
+            document.querySelectorAll('.cat-btn').forEach(b => { b.classList.remove('filter-active'); b.setAttribute('aria-pressed', b === btn); });
             btn.classList.add('filter-active');
             categoryFilter = btn.dataset.cat;
             visibleCount = PAGE_SIZE;

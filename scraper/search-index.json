@@ -21,7 +21,7 @@
         "title": "CV & Credentials",
         "url": "cv.html",
         "description": "Professional CV featuring expertise in Applied Health and Exercise Science, Data Analysis, University Lecturing, and Sports Consultancy.",
-        "keywords": "CV qualifications PhD MRes BSc Northumbria employment experience awards grants SFHEA phlebotomy coaching"
+        "keywords": "CV qualifications PhD MRes BSc Northumbria employment experience awards grants SFHEA coaching"
     },
     {
         "title": "Jobs Board",
@@ -30,8 +30,14 @@
         "keywords": "jobs careers vacancies sport science exercise physiology physiotherapy lecturing research assistant PhD"
     },
     {
+        "title": "Just Enough",
+        "url": "older-adult-strength-resource/",
+        "description": "A starter strength programme for older adults, planned for January 2027.",
+        "keywords": "just enough older adult strength resource resistance training leg press gym beginner"
+    },
+    {
         "title": "ROM-Based Exercise App",
-        "url": "app.html",
+        "url": "rbe-app/",
         "description": "Free home exercise tool that adapts to your mobility in real time using pose estimation. Built on doctoral research.",
         "keywords": "app ROM range of motion exercise home training older adults squat pose estimation"
     }
