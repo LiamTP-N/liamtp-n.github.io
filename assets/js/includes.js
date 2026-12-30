@@ -31,6 +31,14 @@
     const sharedCSS = document.createElement('style');
     sharedCSS.textContent = `
         html { scroll-behavior: smooth; }
+        a:focus-visible, button:focus-visible, [tabindex]:focus-visible, input:focus-visible, select:focus-visible {
+            outline: 2px solid #60a5fa;
+            outline-offset: 2px;
+        }
+        #site-search-input:focus-visible {
+            outline: 2px solid #60a5fa;
+            outline-offset: -2px;
+        }
         .animate-fade-in { animation: fadeIn 0.6s ease-out forwards; opacity: 0; }
         .animate-fade-in.loaded { opacity: 1; }
         @keyframes fadeIn {
@@ -107,17 +115,32 @@
             from { opacity: 0; transform: translateY(-10px); }
             to { opacity: 1; transform: translateY(0); }
         }
+        .site-search-header {
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+        }
         #site-search-input {
-            width: 100%;
+            flex: 1;
+            min-width: 0;
             padding: 1rem 1.25rem;
             background: transparent;
             border: none;
             outline: none;
             color: #f1f5f9;
             font-size: 1rem;
-            border-bottom: 1px solid #334155;
         }
-        #site-search-input::placeholder { color: #64748b; }
+        #site-search-close {
+            padding: 0.75rem 1rem;
+            background: transparent;
+            border: none;
+            color: #94a3b8;
+            font-size: 1.5rem;
+            line-height: 1;
+            cursor: pointer;
+        }
+        #site-search-close:hover { color: #f1f5f9; }
+        #site-search-input::placeholder { color: #94a3b8; }
         #site-search-results {
             max-height: 50vh;
             overflow-y: auto;
@@ -127,7 +150,7 @@
             content: 'Start typing to search...';
             display: block;
             padding: 1rem;
-            color: #64748b;
+            color: #94a3b8;
             text-align: center;
             font-size: 0.875rem;
         }
@@ -202,7 +225,12 @@
                     ${links.map(l => `<a href="${l.href}" class="${linkClass(l.id)}"${l.id === 'live-research' ? ' data-live-nav' : ''}>${l.label}</a>`).join('\n                    ')}
                 </div>
                 <div class="md:hidden flex items-center gap-3">
-                    <button id="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu" class="text-slate-300 hover:text-white focus:outline-none">
+                    <button id="mobile-search-btn" type="button" aria-label="Search site" class="text-slate-300 hover:text-white">
+                        <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+                        </svg>
+                    </button>
+                    <button id="mobile-menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu" class="text-slate-300 hover:text-white">
                         <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
@@ -409,18 +437,24 @@
         overlay.setAttribute('aria-label', 'Search site');
         overlay.innerHTML = `
             <div id="site-search-box">
-                <input type="text" id="site-search-input" aria-label="Search site" placeholder="Search pages..." autocomplete="off" />
+                <div class="site-search-header">
+                    <input type="text" id="site-search-input" aria-label="Search site" placeholder="Search pages..." autocomplete="off" />
+                    <button type="button" id="site-search-close" aria-label="Close search">&times;</button>
+                </div>
                 <div id="site-search-results"></div>
                 <div class="search-hint">Esc to close &middot; &uarr;&darr; to navigate &middot; Enter to open</div>
             </div>`;
         document.body.appendChild(overlay);
 
         var input = document.getElementById('site-search-input');
+        var closeBtn = document.getElementById('site-search-close');
         var resultsDiv = document.getElementById('site-search-results');
         var searchIndex = null;
         var activeIdx = -1;
+        var lastTrigger = null;
 
-        function openSearch() {
+        function openSearch(trigger) {
+            lastTrigger = trigger || document.activeElement;
             overlay.classList.add('open');
             input.value = '';
             resultsDiv.innerHTML = '';
@@ -431,6 +465,18 @@
         function closeSearch() {
             overlay.classList.remove('open');
             activeIdx = -1;
+            if (lastTrigger && typeof lastTrigger.focus === 'function') {
+                lastTrigger.focus();
+            }
+            lastTrigger = null;
+        }
+
+        if (closeBtn) closeBtn.addEventListener('click', closeSearch);
+        var mobileSearchBtn = document.getElementById('mobile-search-btn');
+        if (mobileSearchBtn) {
+            mobileSearchBtn.addEventListener('click', function () {
+                openSearch(mobileSearchBtn);
+            });
         }
 
         

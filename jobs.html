@@ -54,6 +54,7 @@
         .fit-med    { background: #1e3a5f; color: #93c5fd; }
         .fit-low    { background: #374151; color: #9ca3af; }
         th.sortable { cursor: pointer; user-select: none; }
+        th.sortable button { font: inherit; color: inherit; text-transform: inherit; letter-spacing: inherit; background: transparent; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 0.25rem; white-space: nowrap; }
         th.sortable:hover { color: #60a5fa; }
         th.sorted { color: #60a5fa; }
         .filter-active { background: #1e40af !important; color: #fff !important; border-color: #1e40af !important; }
@@ -180,13 +181,13 @@
                 <table class="w-full text-sm">
                     <thead>
                         <tr class="bg-slate-800 text-slate-400 text-xs uppercase tracking-wider">
-                            <th class="sortable px-4 py-3 text-left" data-col="fit_score">Fit <span class="sort-arrow">&#8597;</span></th>
-                            <th class="sortable px-4 py-3 text-left" data-col="title">Role <span class="sort-arrow">&#8597;</span></th>
-                            <th class="sortable px-4 py-3 text-left hidden md:table-cell" data-col="organisation">Organisation <span class="sort-arrow">&#8597;</span></th>
-                            <th class="sortable px-4 py-3 text-left hidden sm:table-cell" data-col="salary_max">Salary <span class="sort-arrow">&#8597;</span></th>
-                            <th class="sortable px-4 py-3 text-left" data-col="source">Source <span class="sort-arrow">&#8597;</span></th>
-                            <th class="sortable px-4 py-3 text-left" data-col="closing_iso">Closes <span class="sort-arrow">&#8597;</span></th>
-                            <th class="sortable px-4 py-3 text-left sorted" data-col="date_posted">Posted <span class="sort-arrow">&#8595;</span></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left" data-col="fit_score" aria-sort="none"><button type="button">Fit <span class="sort-arrow" aria-hidden="true">&#8597;</span></button></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left" data-col="title" aria-sort="none"><button type="button">Role <span class="sort-arrow" aria-hidden="true">&#8597;</span></button></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left hidden md:table-cell" data-col="organisation" aria-sort="none"><button type="button">Organisation <span class="sort-arrow" aria-hidden="true">&#8597;</span></button></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left hidden sm:table-cell" data-col="salary_max" aria-sort="none"><button type="button">Salary <span class="sort-arrow" aria-hidden="true">&#8597;</span></button></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left" data-col="source" aria-sort="none"><button type="button">Source <span class="sort-arrow" aria-hidden="true">&#8597;</span></button></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left" data-col="closing_iso" aria-sort="none"><button type="button">Closes <span class="sort-arrow" aria-hidden="true">&#8597;</span></button></th>
+                            <th scope="col" class="sortable px-4 py-3 text-left sorted" data-col="date_posted" aria-sort="descending"><button type="button">Posted <span class="sort-arrow" aria-hidden="true">&#8595;</span></button></th>
                         </tr>
                     </thead>
                     <tbody id="jobs-body">
@@ -679,12 +680,15 @@
             const col = th.dataset.col;
             sortDir = sortCol === col ? sortDir * -1 : 1;
             sortCol = col;
+            const isAsc = col === 'closing_iso' ? sortDir === 1 : sortDir === -1;
             document.querySelectorAll('th.sortable').forEach(t => {
                 t.classList.remove('sorted');
+                t.setAttribute('aria-sort', 'none');
                 t.querySelector('.sort-arrow').innerHTML = '&#8597;';
             });
             th.classList.add('sorted');
-            th.querySelector('.sort-arrow').innerHTML = sortDir === 1 ? '&#8595;' : '&#8593;';
+            th.setAttribute('aria-sort', isAsc ? 'ascending' : 'descending');
+            th.querySelector('.sort-arrow').innerHTML = isAsc ? '&#8593;' : '&#8595;';
             visibleCount = PAGE_SIZE;
             renderTable();
         });
