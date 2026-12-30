@@ -2053,7 +2053,7 @@
         // log exists only for people who used the removed protein check; feedback that can't be saved says
         // so instead of "saved"; a tracker that hasn't started after 90 s stops with a try-again message.
         // Nothing measured, stored or computed changed.
-        const APP_VERSION = 'v0.13.10-alpha'; // 21 Dec 2026: end-of-programme review also flagged on completing week 16
+        const APP_VERSION = 'v0.13.11-alpha'; // 30 Dec 2026: knee angle corrected for the shape of the camera frame
         // v0.13: shared rules from rules.js (loaded in the head, before this script).
         const { PROGRESSION, WEEK_MS, progressionStepFor, weeksAndAllowance, programmeStartOf, isCompletedSession, reviewNoteShown } = RBERules;
 
@@ -3566,8 +3566,11 @@ return '';
         // Rounding now happens ONLY at the display and speech layer, via degStr() below.
         // Comparisons against SQUAT_ENTRY_ANGLE / SQUAT_EXIT_ANGLE / dailyTarget are all
         // inequalities and are unaffected by the change.
-        function calcAngle(a, b, c) {
-            let radians = Math.atan2(c.y - b.y, c.x - b.x) - Math.atan2(a.y - b.y, a.x - b.x);
+        // v0.13.11: the pose model gives x as a share of the frame's width and y as a share of its
+        // height, so on a frame that isn't square the raw values bend every angle (a true 90 degrees
+        // read about 74 to 106). frameAspect (width / height) puts both on one scale first.
+        function calcAngle(a, b, c, frameAspect) {
+            let radians = Math.atan2(c.y - b.y, (c.x - b.x) * frameAspect) - Math.atan2(a.y - b.y, (a.x - b.x) * frameAspect);
             let angle = Math.abs(radians * 180.0 / Math.PI);
             if (angle > 180.0) angle = 360 - angle;
             return angle;
@@ -3604,6 +3607,9 @@ return '';
             // reallocated the canvas each time; drawing and results are unaffected.
             const vw = videoEl.videoWidth || 640;
             const vh = videoEl.videoHeight || 480;
+            // v0.13.11: from the frame these results belong to; the video's own size can already have turned with the phone.
+            const img = results.image;
+            const frameAspect = img && img.width && img.height ? img.width / img.height : vw / vh;
             if (canvasEl.width !== vw || canvasEl.height !== vh) {
                 canvasEl.width = vw;
                 canvasEl.height = vh;
@@ -3665,7 +3671,7 @@ return '';
                 // S8c: collect the quiet-stance angles, in both modes. checkStability restarts its
                 // 3 s window whenever the person moves, and this buffer restarts with it, so what
                 // is left at the end is only the still part.
-                const kneeAngleStab = calcAngle(hip, knee, ankle);
+                const kneeAngleStab = calcAngle(hip, knee, ankle, frameAspect);
                 const windowStart = stabiliseStartTime;
                 const stable = checkStability(lm);
                 if (stabiliseStartTime !== windowStart) quietBuf = [];
@@ -3688,7 +3694,7 @@ return '';
             
             if (cameraState === 'tracking' && isVisible) {
                 drawSkeleton(ctx, canvasEl, shoulder, hip, knee, ankle);
-                const kneeAngle = calcAngle(hip, knee, ankle);
+                const kneeAngle = calcAngle(hip, knee, ankle, frameAspect);
 
                 if (currentMode === 'assess') {
                     processAssessment(kneeAngle);
