@@ -202,11 +202,19 @@ const EXERCISES=[
 // =====================================================================
 // Storage can be blocked (for example Safari "Block All Cookies"): keep working in memory.
 const memStore={};
-function lsGet(k){try{return localStorage.getItem(k);}catch(e){return k in memStore?memStore[k]:null;}}
-function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){memStore[k]=String(v);}}
+function lsGet(k){
+    if(k in memStore)return memStore[k];
+    try{return localStorage.getItem(k);}catch(e){return null;}
+}
+function lsSet(k,v){
+    const s=String(v);
+    try{localStorage.setItem(k,s);delete memStore[k];}catch(e){memStore[k]=s;}
+}
 
 const LS_SALT='tsr_shuffle_salt';   // per-day manual reshuffle counter
 const LS_SALT_DATE='tsr_salt_date';
+const LS_PLAN='tsr_daily_plan';
+const PLAN_SCHEMA_VERSION=1;
 
 function getTodayKey(){
     const d=new Date();
@@ -248,7 +256,8 @@ function getSalt(){
         lsSet(LS_SALT,'0');
         return 0;
     }
-    return parseInt(lsGet(LS_SALT)||'0',10);
+    const n=parseInt(lsGet(LS_SALT)||'0',10);
+    return Number.isFinite(n)&&n>=0?n:0;
 }
 function bumpSalt(){
     const today=getTodayKey();
@@ -269,7 +278,7 @@ function pickTodaysFive(){
 const LS_STREAK='tsr_streak';
 const LS_LAST='tsr_last_workout';
 
-function getStreak(){return parseInt(lsGet(LS_STREAK)||'0',10);}
+function getStreak(){const n=parseInt(lsGet(LS_STREAK)||'0',10);return Number.isFinite(n)&&n>=0?n:0;}
 function getLastKey(){return lsGet(LS_LAST)||'';}
 
 function logWorkout(){
@@ -341,9 +350,41 @@ function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt
 
 let lastTick=0;   // time of the last card tap; 0 once Done is pressed
 
-function renderExerciseCard(e,label){
+function loadDailyPlan(){
+    const today=getTodayKey();
+    try{
+        const raw=lsGet(LS_PLAN);
+        if(!raw)return null;
+        const parsed=JSON.parse(raw);
+        if(!parsed||typeof parsed!=='object'||parsed.v!==PLAN_SCHEMA_VERSION||parsed.date!==today||!Array.isArray(parsed.names)||parsed.names.length!==5)return null;
+        const byName=new Map(EXERCISES.map(e=>[e.name,e]));
+        const five=[],seen=new Set();
+        for(const name of parsed.names){
+            if(typeof name!=='string'||seen.has(name)||!byName.has(name))return null;
+            seen.add(name);five.push(byName.get(name));
+        }
+        const doneSet=new Set();
+        if(Array.isArray(parsed.done)){
+            for(const name of parsed.done){
+                if(typeof name==='string'&&seen.has(name))doneSet.add(name);
+            }
+        }
+        return{five,doneSet};
+    }catch(e){return null;}
+}
+
+function saveDailyPlan(five,doneSet,date){
+    lsSet(LS_PLAN,JSON.stringify({
+        v:PLAN_SCHEMA_VERSION,
+        date:date,
+        names:five.map(e=>e.name),
+        done:[...doneSet]
+    }));
+}
+
+function renderExerciseCard(e,label,isDone,onToggle){
     const c=document.createElement('div');
-    c.className='exercise-card flex flex-col';
+    c.className='exercise-card flex flex-col'+(isDone?' done':'');
     const row=document.createElement('div');
     row.className='flex items-center gap-2';
     row.innerHTML=`
@@ -368,18 +409,29 @@ function renderExerciseCard(e,label){
     };
     row.onclick=(ev)=>{
         if(ev.target.closest('.rehab-card-info-btn')||ev.target.closest('.rehab-card-mw-btn'))return;
-        c.classList.toggle('done');haptic(30);
+        const done=c.classList.toggle('done');haptic(30);
         lastTick=Date.now();
+        if(onToggle)onToggle(e.name,done);
     };
     return c;
 }
 
-function renderToday(){
-    const five=pickTodaysFive();
+function renderToday(forceFresh=false){
+    const planDate=getTodayKey(); // a tick after midnight stays with the day the plan was made for
+    let plan=!forceFresh?loadDailyPlan():null;
+    if(!plan){
+        plan={five:pickTodaysFive(),doneSet:new Set()};
+        saveDailyPlan(plan.five,plan.doneSet,planDate);
+    }
+    const{five,doneSet}=plan;
     const list=document.getElementById('rehab-exercise-list');
     list.innerHTML='';
+    const onToggle=(name,done)=>{
+        if(done)doneSet.add(name);else doneSet.delete(name);
+        saveDailyPlan(five,doneSet,planDate);
+    };
     five.forEach((e,i)=>{
-        const card=renderExerciseCard(e,i+1);
+        const card=renderExerciseCard(e,i+1,doneSet.has(e.name),onToggle);
         card.style.animationDelay=`${i*0.07}s`;
         list.appendChild(card);
     });
@@ -388,7 +440,7 @@ function renderToday(){
 document.getElementById('btn-rehab-shuffle').onclick=()=>{
     if(document.querySelector('.exercise-card.done')&&!confirm('Shuffle and clear your ticks?'))return;
     bumpSalt();
-    renderToday();
+    renderToday(true);
     haptic(40);
 };
 
