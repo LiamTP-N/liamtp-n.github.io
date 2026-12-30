@@ -214,7 +214,7 @@
     
     const nav = document.getElementById('main-nav');
     if (nav) {
-        nav.className = 'fixed w-full z-50 transition-all duration-300 bg-transparent py-4';
+        nav.className = 'fixed w-full z-50';  // look and scrolled state: assets/css/flow.css
         nav.innerHTML = `
         <div class="max-w-7xl mx-auto px-4">
             <div class="flex justify-between items-center">
@@ -247,13 +247,7 @@
         
         let scrollTick = false;
         const handleScroll = () => {
-            if (window.scrollY > 50) {
-                nav.classList.remove('bg-transparent', 'py-4');
-                nav.classList.add('bg-slate-900/95', 'backdrop-blur-sm', 'shadow-md', 'py-3', 'border-b', 'border-slate-700');
-            } else {
-                nav.classList.add('bg-transparent', 'py-4');
-                nav.classList.remove('bg-slate-900/95', 'backdrop-blur-sm', 'shadow-md', 'py-3', 'border-b', 'border-slate-700');
-            }
+            nav.classList.toggle('scrolled', window.scrollY > 50);
         };
         window.addEventListener('scroll', () => {
             if (!scrollTick) {

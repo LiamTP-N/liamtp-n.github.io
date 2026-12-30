@@ -1,0 +1,39 @@
+/* Soft touches on the site's own look (30 Dec 2026): pill buttons, a floating menu, a curve between sections, quiet fades.
+   Colours come from Tailwind as before. Screen only, so the CV prints unchanged. */
+@media screen {
+  body { -webkit-font-smoothing: antialiased; }
+  body a.rounded-lg.inline-flex, body a.rounded-lg.flex, body a.btn-research { border-radius: 999px; }
+  body .rounded-xl { border-radius: 1.1rem; }
+  body .rounded-2xl { border-radius: 1.5rem; }
+
+  /* Menu: floats as a soft pill once you scroll */
+  #main-nav { padding: .6rem .75rem 0; pointer-events: none; }
+  #main-nav > div {
+    pointer-events: auto; padding: .7rem 1.25rem; border: 1px solid transparent; border-radius: 1.6rem;
+    transition: background-color .35s ease, border-color .35s ease, box-shadow .35s ease;
+  }
+  #main-nav.scrolled > div, #main-nav:has(#mobile-menu:not(.hidden)) > div {
+    background-color: rgba(15, 23, 42, .92); border-color: #334155; box-shadow: 0 10px 30px -12px rgba(0, 0, 0, .6);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  }
+  #main-nav #mobile-menu { background: none; border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+  /* Homepage */
+  .name-light { font-weight: 300; }
+  .portrait-soft { border-radius: 2rem 6rem 2rem 6rem !important; }
+  .curve { position: relative; height: clamp(30px, 3.6vw, 46px); margin-bottom: -1px; background: #1e293b; }
+  .curve + section { padding-top: .5rem; }
+  .app-shot { max-height: 16rem; object-position: 50% 25%; }
+  .curve svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .curve .above { fill: #0f172a; }
+  .curve .line { fill: none; stroke: url(#curve-colour); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  @media (prefers-reduced-motion: no-preference) {
+    .curve .line { animation: curve-draw 2.4s .4s cubic-bezier(.4, 0, .2, 1) both; }
+    @keyframes curve-draw { from { clip-path: inset(-10px 100% -10px 0); } to { clip-path: inset(-10px 0 -10px 0); } }
+    @supports (animation-timeline: view()) {
+      .settle { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+      @keyframes settle { from { opacity: .25; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    }
+  }
+  @media (prefers-reduced-motion: reduce) { .btn-research, .queen-glow { animation: none !important; } }
+}
